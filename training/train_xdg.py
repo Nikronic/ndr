@@ -37,7 +37,8 @@ parser.add_argument('--jid', help='Slurm job id to name experiment dirs with it'
 parser.add_argument('--grid', help='grid dimension in a list of int e.g. "[40, 20, 10]"')
 parser.add_argument('--prob', help='problem BCs and other arguments in a JSON file')
 parser.add_argument('--v0', help='Volume constraint as a float')
-parser.add_argument('--mgl', help='Multigrid solver levels (grid size must be divisible by mgl^2)', default=2)
+parser.add_argument('--mgl', help='Multigrid levels. Use 0 for direct Cholesky. Grid axes must be divisible by 2**levels.', default=2)
+parser.add_argument('--device', choices=['cpu', 'cuda'], default='cpu')
 
 # EDRN conf
 parser.add_argument('--vcs', help='volume constraint satisfier', default='maxed_barrier')
@@ -49,9 +50,13 @@ parser.add_argument('--lr', help='learning rate of Adam optim', default=3e-4)
 parser.add_argument('--iter', help='maximum number of iteration as a explicit stopping criterion', default=5000)
 parser.add_argument('--cs', help='checkpoint size (an instance will be saved by iter/cs)', default=100)
 parser.add_argument('--sigma', help='Scale (sigma) of the Fourier features Gaussian distribution')
+parser.add_argument('--volume-cap', default='1500',
+                    help='Soft volume penalty weight cap, or "paper" for the first-step estimate')
 
 
 args=parser.parse_args()
+if args.volume_cap == 'paper' and args.vcs != 'maxed_barrier':
+    parser.error('--volume-cap paper requires --vcs maxed_barrier')
 
 experiment_id = args.jid
 sys.stderr.write('Experiment ID: {}\n'.format(experiment_id))
@@ -59,14 +64,18 @@ sys.stderr.write('Experiment ID: {}\n'.format(experiment_id))
 # debug codes
 def GPU_OFF():
     return False
-torch.cuda.is_available = GPU_OFF
+if args.device == 'cpu':
+    torch.cuda.is_available = GPU_OFF
+elif not torch.cuda.is_available():
+    parser.error('--device cuda requires a working CUDA-enabled PyTorch installation')
 if experiment_id is None:
     sys.stderr.write = print
 
 # PyTorch related global variables
 torch.autograd.set_detect_anomaly(False)
-parallelism.set_max_num_tbb_threads(psutil.cpu_count(logical=False))
-parallelism.set_gradient_assembly_num_threads(min(psutil.cpu_count(logical=False), 8))
+fem_threads = int(os.environ.get('MESHFEM_NUM_THREADS', psutil.cpu_count(logical=False)))
+parallelism.set_max_num_tbb_threads(fem_threads)
+parallelism.set_gradient_assembly_num_threads(min(fem_threads, 8))
 
 # global variables that control visualizing/saving problem domain, losses, etc.
 visualize = True
@@ -114,7 +123,8 @@ epoch_mode = 'constant'
 
 # hyper parameter of positional encoding in NeRF
 scale = [float(args.sigma)]  # TODO
-use_multigrid = True
+use_multigrid = multigrid_levels > 0
+volume_cap = None if args.volume_cap == 'paper' else float(args.volume_cap)
 SIMPExponent = 3
 resolutions = multires_utils.prepare_resolutions(interval=0, start=0, end=1, order='ftc', repeat_res=1)[:-1]  
 epoch_sizes = multires_utils.prepare_epoch_sizes(n_resolutions=len(resolutions),
@@ -129,7 +139,7 @@ sys.stderr.write('scale: {}, fourier embedding size: {}\n'.format(scale, embeddi
 sys.stderr.write('Multigrid solver coarse levels: {}\n'.format(multigrid_levels))
 
 # create experiments folders for each run  
-log_base_path = 'logs/'
+log_base_path = os.environ.get('NDR_LOG_DIR', 'logs').rstrip('/') + '/'
 log_image_path = '{}images/ff/'.format(log_base_path)
 log_loss_path =  '{}loss/ff/'.format(log_base_path)
 log_weights_path = '{}weights/ff/'.format(log_base_path)
@@ -183,15 +193,16 @@ np.random.seed(seed)
 if torch.cuda.is_available():
     maxVolume = maxVolume.cuda()
 
-domain = np.array([[0., 1.], [0., 1.], [0., 1.]])
+dimension = len(gridDimensions)
+domain = np.tile([0., 1.], (dimension, 1))
 sys.stderr.write('Domain: {}\n'.format(domain))
 
 # deep learning modules
 if is_volume_constraint_satisfier_hard:
-    nerf_model = MLP(in_features=3, out_features=1, n_neurons=n_neurons, n_layers=n_layers, embedding_size=embedding_size,
+    nerf_model = MLP(in_features=dimension, out_features=1, n_neurons=n_neurons, n_layers=n_layers, embedding_size=embedding_size,
                      scale=scale[0], hidden_act=nn.ReLU(), output_act=None)
 else:
-    nerf_model = MLP(in_features=3, out_features=1, n_neurons=n_neurons, n_layers=n_layers, embedding_size=embedding_size,
+    nerf_model = MLP(in_features=dimension, out_features=1, n_neurons=n_neurons, n_layers=n_layers, embedding_size=embedding_size,
                      scale=scale[0], hidden_act=nn.ReLU(), output_act=nn.Sigmoid())
 model = nerf_model
 if torch.cuda.is_available():
@@ -242,7 +253,8 @@ for idx, res in enumerate(resolutions):
         maxVolume = maxVolume.cuda()
 
     # deep learning modules
-    dataset = MeshGrid(sidelen=gridDimensions, domain=domain, flatten=False)
+    sample_domain = utils.cell_center_domain(gridDimensions) if dimension == 2 else domain
+    dataset = MeshGrid(sidelen=gridDimensions, domain=sample_domain, flatten=False)
     dataloader = DataLoader(dataset, batch_size=1, pin_memory=True, num_workers=0)
     model_input = next(iter(dataloader))
 
@@ -251,8 +263,8 @@ for idx, res in enumerate(resolutions):
         model_input = model_input.cuda()
 
     # topopt (via VoxelFEM-Optimization-Problem)
-    constraints = [pyVoxelFEM.TotalVolumeConstraint(maxVolume)]
-    uniformDensity = maxVolume
+    constraints = [pyVoxelFEM.TotalVolumeConstraint(maxVolume.item())]
+    uniformDensity = maxVolume.item()
     tps = initializeTensorProductSimulator(
         orderFEM, domainCorners, gridDimensions, uniformDensity, E0, Emin, SIMPExponent, MATERIAL_PATH, BC_PATH)                                                                                  
     if use_multigrid:
@@ -275,7 +287,7 @@ for idx, res in enumerate(resolutions):
     # save loss values for plotting
     compliance_loss_array_res = []
 
-    ckp_step = epoch_sizes[idx] // checkpoint_size
+    ckp_step = max(1, epoch_sizes[idx] // checkpoint_size)
     # training of xPhys
     for step in tqdm(range(init_step, epoch_sizes[idx]), desc='Training: '):
 
@@ -299,33 +311,36 @@ for idx, res in enumerate(resolutions):
                 filtering.update_adaptive_filtering(iteration=step, filters=filters, configs=adaptive_filtering_configs)
 
             # compliance for predicted xPhys
-            if torch.cuda.is_available():
-                density = density.cpu()
-            compliance_loss = voxelfem_engine(density.flatten(), top)
-            if torch.cuda.is_available():
-                compliance_loss.cuda()
+            compliance_loss = voxelfem_engine(density.flatten().cpu(), top).to(density.device)
+            continuous_compliance = compliance_loss.detach().item()
 
-            global actual_steps
+            global actual_steps, volume_cap
             actual_steps += 1
 
             # for 'soft' volume constraint 
             # TODO: #62 make it adaptive, first use small values then after 100, 200 iterations, use the larger recommended value
             if not is_volume_constraint_satisfier_hard:
+                if volume_cap is None:
+                    initial_volume_loss = -torch.log1p(maxVolume - density.detach().mean()).item()
+                    if initial_volume_loss <= 0:
+                        raise ValueError('The paper volume cap requires a positive initial volume loss')
+                    volume_cap = continuous_compliance / (3.0 * initial_volume_loss)
+                    sys.stderr.write('Initial volume penalty cap: {:.6f}\n'.format(volume_cap))
                 volume_loss = fem.satisfy_volume_constraint(density=density, max_volume=maxVolume,
                                                             compliance_loss=compliance_loss, 
-                                                            scaler_mode='clip', constant=1500,
+                                                            scaler_mode='clip', constant=volume_cap,
                                                             mode=volume_constraint_satisfier)
-                sys.stderr.write('\n{} with mode: {} with constant: {} -> v-loss={}\n'.format(volume_constraint_satisfier,
-                                                                            'clip', 1500, volume_loss.clone().detach().item()))
                 compliance_loss = compliance_loss + volume_loss
 
             compliance_loss.backward()
 
             # save loss values for plotting
             compliance_loss = compliance_loss.detach().item()
-            compliance_loss_array_res.append(compliance_loss)
-            sys.stderr.write('Total Steps: {:d}, Resolution Steps: {:d}, Compliance loss {:.6f}\n'.format(actual_steps,
-                                                                                                    step, compliance_loss))
+            compliance_loss_array_res.append(continuous_compliance)
+            sys.stderr.write('Total Steps: {:d}, Resolution Steps: {:d}, Compliance loss {:.6f}, '
+                             'Training loss {:.6f}, Volume {:.7f}\n'.format(
+                                 actual_steps, step, continuous_compliance, compliance_loss,
+                                 density.detach().mean().item()))
             return compliance_loss
 
         optim.step(closure)
@@ -351,7 +366,8 @@ for idx, res in enumerate(resolutions):
                 else: 
                     density = torch.clamp(density, min=0., max=1.)
                 utils.save_for_interactive_vis(density, gridDimensions, title_, visualize, path=log_image_path)
-                utils.save_densities(tps, gridDimensions, title_, save_density, True, path=log_densities_path)
+                utils.save_densities(density if dimension == 2 else tps, gridDimensions, title_,
+                                     save_density, True, path=log_densities_path)
 
     compliance_loss_array.extend(compliance_loss_array_res)
 
@@ -382,17 +398,18 @@ sys.stderr.write('Overall runtime: {}\n'.format(execution_time))
 
 # now query for max resolution after training finished
 test_resolution = max_resolution
-dataset = MeshGrid(sidelen=test_resolution, domain=domain, flatten=False)
+sample_domain = utils.cell_center_domain(test_resolution) if dimension == 2 else domain
+dataset = MeshGrid(sidelen=test_resolution, domain=sample_domain, flatten=False)
 dataloader = DataLoader(dataset, batch_size=1, pin_memory=True, num_workers=0)
 model_input = next(iter(dataloader))
 if torch.cuda.is_available():
     model_input = model_input.cuda()
 
 # topopt (via VoxelFEM-Optimization-Problem)
-constraints = [pyVoxelFEM.TotalVolumeConstraint(maxVolume)]
-uniformDensity = maxVolume
+constraints = [pyVoxelFEM.TotalVolumeConstraint(maxVolume.item())]
+uniformDensity = maxVolume.item()
 tps = initializeTensorProductSimulator(
-    orderFEM, domainCorners, gridDimensions, uniformDensity, E0, Emin, SIMPExponent, MATERIAL_PATH, BC_PATH)                                                                                  
+    orderFEM, domainCorners, test_resolution, uniformDensity, E0, Emin, SIMPExponent, MATERIAL_PATH, BC_PATH)
 if use_multigrid:
     objective = pyVoxelFEM.MultigridComplianceObjective(tps.multigridSolver(multigrid_levels))
     objective.tol = 1e-4
@@ -423,14 +440,20 @@ binary_compliance_loss = utils.compute_binary_compliance_loss(density=density, t
 if torch.cuda.is_available():
     density = density.cpu()
 compliance_loss = voxelfem_engine(density.flatten(), top)
+sys.stderr.write('Final step, Compliance loss {:.6f}, Binary Compliance loss {:.6f}, Volume {:.7f}\n'.format(
+    compliance_loss.item(), binary_compliance_loss.item(), density.mean().item()))
 maxVolume_np = maxVolume.detach().cpu().numpy()
 grid_title = ''.join(str(i)+'x' for i in test_resolution)[:-1]
 title = str(experiment_id)+'_FF(HC'+str(is_volume_constraint_satisfier_hard)+'_test)_s'+str(scale)+'_'+grid_title+'_'+str(actual_steps)
 title += problem_name+'_Vol'+str(maxVolume_np)
-utils.save_densities(tps, gridDimensions, title, save_density, True, path=log_densities_path)
-utils.save_for_interactive_vis(density, gridDimensions, title, visualize, path=log_image_path)
+utils.save_densities(density if dimension == 2 else tps, test_resolution, title,
+                     save_density, True, path=log_densities_path)
+utils.save_for_interactive_vis(density, test_resolution, title, visualize, path=log_image_path)
 title = title.replace('test', 'overall')
 compliance_loss_array.append(compliance_loss)
 title = visualizations.loss_vis(compliance_loss_array, title, True, path=log_loss_path,
                                 ylim=np.max(compliance_loss_array) if np.max(compliance_loss_array) < 1000 else 1000)
 utils.save_weights(model, append_path[:-1] if args.jid is None else args.jid, save_model, path=log_weights_path)
+if torch.cuda.is_available():
+    sys.stderr.write('CUDA peak allocated {:.1f} MiB, peak reserved {:.1f} MiB\n'.format(
+        torch.cuda.max_memory_allocated() / 2**20, torch.cuda.max_memory_reserved() / 2**20))

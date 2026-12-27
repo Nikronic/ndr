@@ -1,0 +1,78 @@
+Command /tmp/ndr-paper-cuda/bin/python training/train_xdg.py --jid smoke-cantilever3d-endr --prob problems/3d/cantilever_flexion.json --grid \[16\,8\,8\] --v0 .5 --device cuda --sigma 4 --cs 1 --mgl 3 --iter 10 --nn 32 --es 64
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-cantilever3d-endr
+epoch mode: constant, adaptive filtering configs: {'projection_filter': False, 'beta_init': 1, 'beta_interval': 0.1, 'beta_scaler': -1, 'smoothing_filter': False, 'radius_init': 1, 'radius_interval': 0.1, 'radius_scaler': -1, 'gaussian_filter': False, 'sigma_init': 1, 'sigma_interval': 0.1, 'sigma_scaler': -1} 
+Volume constraint satisfier: maxed_barrier (hard: False)
+scale: [4.0], fourier embedding size: 64
+Multigrid solver coarse levels: 3
+image path: /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-cantilever3d-endr/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/ff/smoke-cantilever3d-endr/
+VoxelFEM problem configs: {'problem_name': 'cantilever_flexion_ES88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/3d/cantilever_flexion.bc', 'orderFEM': [1, 1, 1], 'domainCorners': [[0, 0, 0], [2, 1, 1]], 'gridDimensions': [16, 8, 8], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.5], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Domain: [[0. 1.]
+ [0. 1.]
+ [0. 1.]]
+Homogenization has been applied on model with constant value: 0.5
+Deep learning model config: MLP(
+  (net): Sequential(
+    (0): Linear(in_features=128, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=32, out_features=32, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=32, out_features=32, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=32, out_features=1, bias=True)
+    (7): Sigmoid()
+  )
+)
+DL optim: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    eps: 1e-08
+    lr: 0.0003
+    weight_decay: 0.0
+), LR scheduler: None
+L2 Regularization: 0.0
+New resolution within multires loop: (16, 8, 8)
+Adaptive filtering has been reset to their defaults. 
+Training:   0%|          | 0/10 [00:00<?, ?it/s]Total Steps: 1, Resolution Steps: 0, Compliance loss 196.582870, Training loss 392.573669, Volume 0.6224845
+Total Steps: 2, Resolution Steps: 1, Compliance loss 196.938324, Training loss 392.295593, Volume 0.6221138
+Total Steps: 3, Resolution Steps: 2, Compliance loss 197.296951, Training loss 392.011353, Volume 0.6217375
+Total Steps: 4, Resolution Steps: 3, Compliance loss 197.664017, Training loss 391.719086, Volume 0.6213514
+Total Steps: 5, Resolution Steps: 4, Compliance loss 198.040833, Training loss 391.418182, Volume 0.6209543
+Total Steps: 6, Resolution Steps: 5, Compliance loss 198.427887, Training loss 391.108154, Volume 0.6205457
+Total Steps: 7, Resolution Steps: 6, Compliance loss 198.826202, Training loss 390.788208, Volume 0.6201245
+Total Steps: 8, Resolution Steps: 7, Compliance loss 199.236038, Training loss 390.458191, Volume 0.6196904
+Total Steps: 9, Resolution Steps: 8, Compliance loss 199.659134, Training loss 390.117798, Volume 0.6192422
+Total Steps: 10, Resolution Steps: 9, Compliance loss 200.095261, Training loss 389.766418, Volume 0.6187797
+Checkpoint saved at step 9.
+smoke-cantilever3d-endr_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-cantilever3d-endr/.
+Training: 100%|██████████| 10/10 [00:00<00:00, 137.34it/s]
+Compliance loss of binary densities for "torch.Size([1, 16, 8, 8, 1])": 47.43131637573242, b-vol=1.0000000
+Overall runtime: 3.605675503999919
+Compliance loss of binary densities for "torch.Size([1, 16, 8, 8, 1])": 47.43132781982422, b-vol=1.0000000
+Final step, Compliance loss 200.547440, Binary Compliance loss 47.431328, Volume 0.6183016
+smoke-cantilever3d-endr_FF(HCFalse_test)_s[4.0]_16x8x8_10cantilever_flexion_ES88_Vol[0.5].vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-cantilever3d-endr/.
+CUDA peak allocated 1.5 MiB, peak reserved 2.0 MiB
+	Command being timed: "/tmp/ndr-paper-cuda/bin/python -u training/train_xdg.py --jid smoke-cantilever3d-endr --prob problems/3d/cantilever_flexion.json --grid [16,8,8] --v0 .5 --device cuda --sigma 4 --cs 1 --mgl 3 --iter 10 --nn 32 --es 64"
+	User time (seconds): 3.25
+	System time (seconds): 1.59
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4542328
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 156
+	Minor (reclaiming a frame) page faults: 830595
+	Voluntary context switches: 3026
+	Involuntary context switches: 523
+	Swaps: 0
+	File system inputs: 11808
+	File system outputs: 824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

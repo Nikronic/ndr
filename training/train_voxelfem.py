@@ -1,5 +1,6 @@
 import sys, os
 import numpy as np
+import math
 
 import matplotlib as mpl
 mpl.use('Agg')
@@ -26,17 +27,25 @@ parser.add_argument('--jid', help='Slurm job id to name experiment dirs with it'
 parser.add_argument('--grid', help='grid dimension in a list of int e.g. "[40, 20, 10]"')
 parser.add_argument('--prob', help='problem BCs and other arguments in a JSON file')
 parser.add_argument('--v0', help='Volume constraint as a float')
-parser.add_argument('--mgl', help='Multigrid solver levels (grid size must be divisible by mgl^2)', default=2)
+parser.add_argument('--mgl', help='Multigrid levels. Use 0 for direct Cholesky. Grid axes must be divisible by 2**levels.', default=2)
 parser.add_argument('--iter', help='maximum number of iteration as a explicit stopping criterion', default=5000)
 parser.add_argument('--optim', help='optimizer used for VoxelFEM ("OC" or "LBFGS")', default='OC')
+parser.add_argument('--radius', type=int, default=1, help='Voxel smoothing radius')
+parser.add_argument('--target-compliance', type=float, help='Stop OC when continuous compliance reaches this value')
 parser.add_argument('--af', help='adaptive filtering as a list of int (Experimental)', default="[1, 1, 1, 1]")
 
 args=parser.parse_args()
+if args.radius < 0:
+    parser.error('--radius must be nonnegative')
+if args.target_compliance is not None:
+    if args.optim != 'OC' or not math.isfinite(args.target_compliance) or args.target_compliance <= 0:
+        parser.error('--target-compliance requires OC and a finite positive value')
 experiment_id = args.jid
 sys.stderr.write('Experiment ID: {}\n'.format(experiment_id))
 
-parallelism.set_max_num_tbb_threads(psutil.cpu_count(logical=False))
-parallelism.set_gradient_assembly_num_threads(min(psutil.cpu_count(logical=False), 8))
+fem_threads = int(os.environ.get('MESHFEM_NUM_THREADS', psutil.cpu_count(logical=False)))
+parallelism.set_max_num_tbb_threads(fem_threads)
+parallelism.set_gradient_assembly_num_threads(min(fem_threads, 8))
 
 visualize = False
 save_density = False
@@ -58,7 +67,7 @@ adaptive_filtering = ast.literal_eval(args.af)  # TODO
 sys.stderr.write('adaptive filtering configs: {}\n'.format(adaptive_filtering))
 
 # create experiments folders for each run  
-log_base_path = 'logs/'
+log_base_path = os.environ.get('NDR_LOG_DIR', 'logs').rstrip('/') + '/'
 log_image_path = '{}images/gt/'.format(log_base_path)
 log_loss_path = '{}loss/gt/'.format(log_base_path)
 log_densities_path = '{}densities/gt/'.format(log_base_path)
@@ -107,14 +116,18 @@ gt_tps, gt_loss, binary_gt_loss, gt_loss_array = fem.ground_truth_topopt(MATERIA
                                                           gridDimensions, SIMPExponent, maxVolume, use_multigrid=use_multigrid,
                                                           init=None, optimizer=optim, multigrid_levels=multigrid_levels,
                                                           adaptive_filtering=adaptive_filtering, 
-                                                          max_iter=max_iter, obj_history=True, title=title,
+                                                          max_iter=max_iter, obj_history=True, filter_radius=args.radius, title=title,
+                                                          target_compliance=args.target_compliance,
                                                           log_image_path=log_image_path, log_densities_path=log_densities_path)
-sys.stderr.write('Final step, Compliance loss {:.6f}, Binary Compliance loss {:.6f} \n'.format(gt_loss, binary_gt_loss))
+final_density = gt_tps if len(gridDimensions) == 2 else gt_tps.getDensities()
+sys.stderr.write('Final step, Compliance loss {:.6f}, Binary Compliance loss {:.6f}, Volume {:.7f}\n'.format(
+    gt_loss, binary_gt_loss, final_density.mean()))
 
 # visualization and saving model
 visualizations.loss_vis(gt_loss_array, title, visualize, path=log_loss_path, 
                         ylim=np.max(gt_loss_array)+0.1*np.max(gt_loss_array))
 utils.save_for_interactive_vis(gt_tps, gridDimensions, title, visualize, path=log_image_path)
-utils.save_densities(gt_tps, gridDimensions, title, save_density, False, path=log_densities_path)
+utils.save_densities(gt_tps, gridDimensions, title, save_density or len(gridDimensions) == 2,
+                     False, path=log_densities_path)
 execution_time = time.perf_counter() - start_time
 sys.stderr.write('\nOverall runtime: {}\n'.format(execution_time))

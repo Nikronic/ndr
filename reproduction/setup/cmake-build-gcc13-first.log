@@ -1,0 +1,40 @@
+[1/80] Preprocessing tbbmalloc.def
+[2/80] Preprocessing tbb.def
+[3/80] Building C object 3rdparty/MeshFEM/CMakeFiles/meshfem_tinyexpr.dir/3rdparty/tinyexpr/tinyexpr.c.o
+[4/80] Linking C static library 3rdparty/MeshFEM/libmeshfem_tinyexpr.a
+[5/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbbmalloc.dir/src/tbbmalloc/backref.cpp.o
+[6/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbbmalloc.dir/src/tbbmalloc/tbbmalloc.cpp.o
+[7/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbbmalloc.dir/src/tbbmalloc/large_objects.cpp.o
+[8/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbbmalloc.dir/src/tbbmalloc/backend.cpp.o
+[9/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbbmalloc.dir/src/tbb/itt_notify.cpp.o
+[10/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/concurrent_queue_v2.cpp.o
+[11/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/concurrent_vector_v2.cpp.o
+FAILED: 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/concurrent_vector_v2.cpp.o 
+/usr/bin/c++ -DDO_ITT_NOTIFY -DTBB_SUPPRESS_DEPRECATED_MESSAGES=1 -DUSE_PTHREAD -D__TBB_BUILD=1 -Dtbb_EXPORTS -I../3rdparty/MeshFEM/3rdparty/tbb/include -I../3rdparty/MeshFEM/3rdparty/tbb/src -I../3rdparty/MeshFEM/3rdparty/tbb/src/rml/include -I3rdparty/MeshFEM/tbb -I. -fdiagnostics-color=always -O3 -DNDEBUG -fPIC   -fdiagnostics-color=always -fdiagnostics-color=always -frtti -fexceptions  -mrtm -flifetime-dse=1 -std=c++11 -MD -MT 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/concurrent_vector_v2.cpp.o -MF 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/concurrent_vector_v2.cpp.o.d -o 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/concurrent_vector_v2.cpp.o -c ../3rdparty/MeshFEM/3rdparty/tbb/src/old/concurrent_vector_v2.cpp
+In file included from ../3rdparty/MeshFEM/3rdparty/tbb/src/old/concurrent_vector_v2.cpp:20:
+../3rdparty/MeshFEM/3rdparty/tbb/include/tbb/task.h:300:20: error: declaration of ‘tbb::task& tbb::internal::task_prefix::task()’ changes meaning of ‘task’ [-Wchanges-meaning]
+  300 |         tbb::task& task() {return *reinterpret_cast<tbb::task*>(this+1);}
+      |                    ^~~~
+../3rdparty/MeshFEM/3rdparty/tbb/include/tbb/task.h:252:9: note: used here to mean ‘class tbb::task’
+  252 |         task* next_offloaded;
+      |         ^~~~
+../3rdparty/MeshFEM/3rdparty/tbb/include/tbb/task.h:43:7: note: declared here
+   43 | class task;
+      |       ^~~~
+[12/80] Building C object 3rdparty/MeshFEM/triangle/CMakeFiles/triangle.dir/triangle.c.o
+[13/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbbmalloc.dir/src/tbbmalloc/frontend.cpp.o
+[14/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/spin_rw_mutex_v2.cpp.o
+[15/80] Building CXX object 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/task_v2.cpp.o
+FAILED: 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/task_v2.cpp.o 
+/usr/bin/c++ -DDO_ITT_NOTIFY -DTBB_SUPPRESS_DEPRECATED_MESSAGES=1 -DUSE_PTHREAD -D__TBB_BUILD=1 -Dtbb_EXPORTS -I../3rdparty/MeshFEM/3rdparty/tbb/include -I../3rdparty/MeshFEM/3rdparty/tbb/src -I../3rdparty/MeshFEM/3rdparty/tbb/src/rml/include -I3rdparty/MeshFEM/tbb -I. -fdiagnostics-color=always -O3 -DNDEBUG -fPIC   -fdiagnostics-color=always -fdiagnostics-color=always -frtti -fexceptions  -mrtm -flifetime-dse=1 -std=c++11 -MD -MT 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/task_v2.cpp.o -MF 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/task_v2.cpp.o.d -o 3rdparty/MeshFEM/tbb/CMakeFiles/tbb.dir/src/old/task_v2.cpp.o -c ../3rdparty/MeshFEM/3rdparty/tbb/src/old/task_v2.cpp
+In file included from ../3rdparty/MeshFEM/3rdparty/tbb/src/old/task_v2.cpp:25:
+../3rdparty/MeshFEM/3rdparty/tbb/include/tbb/task.h:300:20: error: declaration of ‘tbb::task& tbb::internal::task_prefix::task()’ changes meaning of ‘task’ [-Wchanges-meaning]
+  300 |         tbb::task& task() {return *reinterpret_cast<tbb::task*>(this+1);}
+      |                    ^~~~
+../3rdparty/MeshFEM/3rdparty/tbb/include/tbb/task.h:252:9: note: used here to mean ‘class tbb::task’
+  252 |         task* next_offloaded;
+      |         ^~~~
+../3rdparty/MeshFEM/3rdparty/tbb/include/tbb/task.h:43:7: note: declared here
+   43 | class task;
+      |       ^~~~
+ninja: build stopped: subcommand failed.

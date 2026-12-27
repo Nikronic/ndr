@@ -1,0 +1,76 @@
+Command /tmp/ndr-paper-cuda/bin/python training/train_xdg.py --jid smoke-bridge2d-endr --prob problems/2d/bridge.json --grid \[24\,12\] --v0 .4 --device cuda --sigma 4 --cs 1 --mgl 0 --iter 10 --nn 32 --es 64 --lr 1e-5
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-bridge2d-endr
+epoch mode: constant, adaptive filtering configs: {'projection_filter': False, 'beta_init': 1, 'beta_interval': 0.1, 'beta_scaler': -1, 'smoothing_filter': False, 'radius_init': 1, 'radius_interval': 0.1, 'radius_scaler': -1, 'gaussian_filter': False, 'sigma_init': 1, 'sigma_interval': 0.1, 'sigma_scaler': -1} 
+Volume constraint satisfier: maxed_barrier (hard: False)
+scale: [4.0], fourier embedding size: 64
+Multigrid solver coarse levels: 0
+image path: /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-bridge2d-endr/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/ff/smoke-bridge2d-endr/
+VoxelFEM problem configs: {'problem_name': 'BridgeS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/2d/bridge.bc', 'orderFEM': [1, 1], 'domainCorners': [[0, 0], [2, 1]], 'gridDimensions': [24, 12], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.4], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Domain: [[0. 1.]
+ [0. 1.]]
+Homogenization has been applied on model with constant value: 0.4000000059604645
+Deep learning model config: MLP(
+  (net): Sequential(
+    (0): Linear(in_features=128, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=32, out_features=32, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=32, out_features=32, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=32, out_features=1, bias=True)
+    (7): Sigmoid()
+  )
+)
+DL optim: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    eps: 1e-08
+    lr: 1e-05
+    weight_decay: 0.0
+), LR scheduler: None
+L2 Regularization: 0.0
+New resolution within multires loop: (24, 12)
+Adaptive filtering has been reset to their defaults. 
+Training:   0%|          | 0/10 [00:00<?, ?it/s]Total Steps: 1, Resolution Steps: 0, Compliance loss 19.349453, Training loss 38.698906, Volume 0.5986927
+Total Steps: 2, Resolution Steps: 1, Compliance loss 19.350704, Training loss 38.701408, Volume 0.5986798
+Total Steps: 3, Resolution Steps: 2, Compliance loss 19.351955, Training loss 38.703911, Volume 0.5986670
+Total Steps: 4, Resolution Steps: 3, Compliance loss 19.353209, Training loss 38.706417, Volume 0.5986541
+Total Steps: 5, Resolution Steps: 4, Compliance loss 19.354460, Training loss 38.708920, Volume 0.5986412
+Total Steps: 6, Resolution Steps: 5, Compliance loss 19.355713, Training loss 38.711426, Volume 0.5986283
+Total Steps: 7, Resolution Steps: 6, Compliance loss 19.356968, Training loss 38.713936, Volume 0.5986155
+Total Steps: 8, Resolution Steps: 7, Compliance loss 19.358221, Training loss 38.716442, Volume 0.5986026
+Total Steps: 9, Resolution Steps: 8, Compliance loss 19.359476, Training loss 38.718952, Volume 0.5985898
+Total Steps: 10, Resolution Steps: 9, Compliance loss 19.360731, Training loss 38.721462, Volume 0.5985768
+Checkpoint saved at step 9.
+smoke-bridge2d-endr_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-bridge2d-endr/.
+Training: 100%|██████████| 10/10 [00:00<00:00, 174.39it/s]
+Compliance loss of binary densities for "torch.Size([1, 24, 12, 1])": 4.153728485107422, b-vol=1.0000000
+Overall runtime: 3.6358412800000224
+Compliance loss of binary densities for "torch.Size([1, 24, 12, 1])": 4.153728485107422, b-vol=1.0000000
+Final step, Compliance loss 19.361988, Binary Compliance loss 4.153728, Volume 0.5985639
+smoke-bridge2d-endr_FF(HCFalse_test)_s[4.0]_24x12_10BridgeS88_Vol[0.4].vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-bridge2d-endr/.
+	Command being timed: "/tmp/ndr-paper-cuda/bin/python -u training/train_xdg.py --jid smoke-bridge2d-endr --prob problems/2d/bridge.json --grid [24,12] --v0 .4 --device cuda --sigma 4 --cs 1 --mgl 0 --iter 10 --nn 32 --es 64 --lr 1e-5"
+	User time (seconds): 3.39
+	System time (seconds): 1.47
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4536296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 156
+	Minor (reclaiming a frame) page faults: 827796
+	Voluntary context switches: 3025
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 11808
+	File system outputs: 456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

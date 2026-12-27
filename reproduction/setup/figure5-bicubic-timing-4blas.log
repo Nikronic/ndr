@@ -1,0 +1,48 @@
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-r9z9m31f because the default path (/home/doostim1/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+mbb-90x30-s4 -> 900x300 (bicubic) starting OC
+objective, constraint, lambda estimate: 158.013	-5.90784e-07	121.477
+objective, constraint, lambda estimate: 152.736	6.84445e-07	107.657
+objective, constraint, lambda estimate: 150.597	4.43671e-07	107.782
+objective, constraint, lambda estimate: 149.736	1.37379e-07	108.217
+objective, constraint, lambda estimate: 149.299	-8.1343e-07	109.221
+objective, constraint, lambda estimate: 149.026	-3.71883e-07	110.008
+objective, constraint, lambda estimate: 148.834	1.11736e-07	110.518
+objective, constraint, lambda estimate: 148.683	6.38359e-08	111.557
+objective, constraint, lambda estimate: 148.561	3.8702e-07	112.483
+objective, constraint, lambda estimate: 148.455	-7.79481e-07	113.466
+mbb-90x30-s4 -> 900x300 voxel J reduction 43.84145 after 10 OC steps
+mbb-90x30-s4 -> 600x200 (bicubic) starting OC
+objective, constraint, lambda estimate: 158.723	4.56452e-07	133.344
+objective, constraint, lambda estimate: 153.995	1.04969e-07	121.872
+objective, constraint, lambda estimate: 152.137	5.16934e-07	120.473
+objective, constraint, lambda estimate: 151.298	-5.78094e-07	119.678
+objective, constraint, lambda estimate: 150.808	1.40931e-07	120.212
+objective, constraint, lambda estimate: 150.5	-3.16089e-07	119.823
+objective, constraint, lambda estimate: 150.283	3.45634e-07	119.647
+objective, constraint, lambda estimate: 150.122	7.36527e-07	119.647
+objective, constraint, lambda estimate: 149.992	4.87369e-07	119.91
+objective, constraint, lambda estimate: 149.886	5.9152e-07	120.115
+mbb-90x30-s4 -> 600x200 voxel J reduction 41.12507 after 10 OC steps
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u reproduction/upsample.py --method bicubic --scales 4 --heights 300 200 --max-steps 10 --workers 1 --output /tmp/ndr-bicubic-timing-4blas.csv"
+	User time (seconds): 50.23
+	System time (seconds): 44.54
+	Percent of CPU this job got: 296%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1180160
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1278560
+	Voluntary context switches: 544
+	Involuntary context switches: 510
+	Swaps: 0
+	File system inputs: 24
+	File system outputs: 8256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

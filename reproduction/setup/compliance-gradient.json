@@ -1,0 +1,7 @@
+{
+  "finite_difference_native_half_compliance": 145.5213010103762,
+  "native_gradient": 145.52131083259428,
+  "finite_difference_reported_compliance": 291.0426020207524,
+  "wrapper_gradient": 145.5213132643291,
+  "wrapper_to_reported_derivative_ratio": 0.5000000421036399
+}

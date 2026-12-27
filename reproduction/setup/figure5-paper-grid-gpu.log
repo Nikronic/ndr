@@ -1,0 +1,4 @@
+name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+NVIDIA RTX 1000 Ada Generation Laptop GPU, 195 MiB, 6141 MiB, 0 %
+name, memory.used [MiB], memory.total [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA RTX 1000 Ada Generation Laptop GPU, 5253 MiB, 6141 MiB, 65 %, 69

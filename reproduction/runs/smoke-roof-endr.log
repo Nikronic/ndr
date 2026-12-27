@@ -1,0 +1,80 @@
+Command /tmp/ndr-paper-cuda/bin/python training/train_xdg.py --jid smoke-roof-endr --prob problems/2d/roof.json --grid \[12\,12\] --v0 .4 --device cuda --sigma 4 --cs 1 --mgl 0 --iter 10 --nn 32 --es 64 --lr 1e-5
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-roof-endr
+epoch mode: constant, adaptive filtering configs: {'projection_filter': False, 'beta_init': 1, 'beta_interval': 0.1, 'beta_scaler': -1, 'smoothing_filter': False, 'radius_init': 1, 'radius_interval': 0.1, 'radius_scaler': -1, 'gaussian_filter': False, 'sigma_init': 1, 'sigma_interval': 0.1, 'sigma_scaler': -1} 
+Volume constraint satisfier: maxed_barrier (hard: False)
+scale: [4.0], fourier embedding size: 64
+Multigrid solver coarse levels: 0
+image path: /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-roof-endr/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/ff/smoke-roof-endr/
+VoxelFEM problem configs: {'problem_name': 'RoofS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/2d/roof.bc', 'orderFEM': [1, 1], 'domainCorners': [[0, 0], [1, 1]], 'gridDimensions': [12, 12], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.4], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Domain: [[0. 1.]
+ [0. 1.]]
+Homogenization has been applied on model with constant value: 0.4000000059604645
+Deep learning model config: MLP(
+  (net): Sequential(
+    (0): Linear(in_features=128, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=32, out_features=32, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=32, out_features=32, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=32, out_features=1, bias=True)
+    (7): Sigmoid()
+  )
+)
+DL optim: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    eps: 1e-08
+    lr: 1e-05
+    weight_decay: 0.0
+), LR scheduler: None
+L2 Regularization: 0.0
+New resolution within multires loop: (12, 12)
+WARNING: region traction currently unsupported for vertices belonging to multiple regions
+WARNING: region traction currently unsupported for vertices belonging to multiple regions
+Adaptive filtering has been reset to their defaults. 
+Training:   0%|          | 0/10 [00:00<?, ?it/s]Total Steps: 1, Resolution Steps: 0, Compliance loss 4.286157, Training loss 8.572313, Volume 0.5986919
+Total Steps: 2, Resolution Steps: 1, Compliance loss 4.286434, Training loss 8.572867, Volume 0.5986792
+Total Steps: 3, Resolution Steps: 2, Compliance loss 4.286710, Training loss 8.573421, Volume 0.5986664
+Total Steps: 4, Resolution Steps: 3, Compliance loss 4.286987, Training loss 8.573975, Volume 0.5986536
+Total Steps: 5, Resolution Steps: 4, Compliance loss 4.287264, Training loss 8.574528, Volume 0.5986408
+Total Steps: 6, Resolution Steps: 5, Compliance loss 4.287541, Training loss 8.575082, Volume 0.5986280
+Total Steps: 7, Resolution Steps: 6, Compliance loss 4.287818, Training loss 8.575636, Volume 0.5986152
+Total Steps: 8, Resolution Steps: 7, Compliance loss 4.288095, Training loss 8.576191, Volume 0.5986024
+Total Steps: 9, Resolution Steps: 8, Compliance loss 4.288373, Training loss 8.576745, Volume 0.5985896
+Total Steps: 10, Resolution Steps: 9, Compliance loss 4.288651, Training loss 8.577301, Volume 0.5985768
+Checkpoint saved at step 9.
+smoke-roof-endr_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-roof-endr/.
+Training: 100%|██████████| 10/10 [00:00<00:00, 131.01it/s]
+Compliance loss of binary densities for "torch.Size([1, 12, 12, 1])": 0.9201032519340515, b-vol=1.0000000
+Overall runtime: 3.716819251999823
+WARNING: region traction currently unsupported for vertices belonging to multiple regions
+WARNING: region traction currently unsupported for vertices belonging to multiple regions
+Compliance loss of binary densities for "torch.Size([1, 12, 12, 1])": 0.9201032519340515, b-vol=1.0000000
+Final step, Compliance loss 4.288929, Binary Compliance loss 0.920103, Volume 0.5985640
+smoke-roof-endr_FF(HCFalse_test)_s[4.0]_12x12_10RoofS88_Vol[0.4].vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/smoke-roof-endr/.
+	Command being timed: "/tmp/ndr-paper-cuda/bin/python -u training/train_xdg.py --jid smoke-roof-endr --prob problems/2d/roof.json --grid [12,12] --v0 .4 --device cuda --sigma 4 --cs 1 --mgl 0 --iter 10 --nn 32 --es 64 --lr 1e-5"
+	User time (seconds): 3.36
+	System time (seconds): 1.66
+	Percent of CPU this job got: 59%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4526380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 156
+	Minor (reclaiming a frame) page faults: 819645
+	Voluntary context switches: 3011
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 11808
+	File system outputs: 480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

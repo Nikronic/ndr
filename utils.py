@@ -53,6 +53,11 @@ def get_mgrid(sidelen, domain, flatten=True):
     return mgrid
 
 
+def cell_center_domain(grid_dimensions):
+    half_cell = 0.5 / np.asarray(grid_dimensions)
+    return np.column_stack((half_cell, 1.0 - half_cell))
+
+
 class MeshGrid(Dataset):
     def __init__(self, sidelen, domain, flatten=True):
         """
@@ -328,13 +333,16 @@ def save_densities(density, gridDimensions, title, save=False, prediciton=True, 
 def compute_binary_compliance_loss(density, loss_engine, top):
     voxelfem_engine = loss_engine
     if voxelfem_engine is None:
+        original_vars = top.getVars()
         density_binary = (density > 0.5) * 1.
-        top.setVars(density_binary.astype(np.float64))
-        binary_compliance_loss = 2.0 * top.evaluateObjective()
+        try:
+            top.setVars(density_binary.astype(np.float64))
+            binary_compliance_loss = 2.0 * top.evaluateObjective()
+        finally:
+            top.setVars(original_vars)
         sys.stderr.write('Compliance loss of binary densities for "{}": {}, b-vol={:.7f}\n'.format(density_binary.shape,
                                                                                                    binary_compliance_loss,
                                                                                                    density_binary.mean()))        
-        top.setVars(density)
     else:
         density_binary = (density > 0.5).float() * 1.
         if torch.cuda.is_available():
@@ -371,7 +379,11 @@ def save_for_interactive_vis(density, grid_dimensions, title,  visualize, path):
         density = density.reshape(grid_dimensions)
         x = np.arange(density.shape[0]+1)
         y = np.arange(density.shape[1]+1)
-        z = np.arange(density.shape[2]+1)
+        if len(grid_dimensions) == 2:
+            density = density[:, :, None]
+            z = np.array([0])
+        else:
+            z = np.arange(density.shape[2]+1)
         gridToVTK(path + title, x, y, z, cellData={'data': density.copy()})
         sys.stderr.write('{}.vtr has been saved to {}.\n'.format(title, path))
 

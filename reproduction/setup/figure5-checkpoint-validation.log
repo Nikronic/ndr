@@ -1,0 +1,5 @@
+mbb-90x30-s2 -> 36x12 (bicubic) starting OC
+mbb-90x30-s2-to-36x12 continuing after voxel step 50
+objective, constraint, lambda estimate: 1341.16	-2.01589e-07	4337.42
+mbb-90x30-s2 -> 36x12 voxel J reduction -1402.60679 after 51 OC steps
+Restart took one OC step and preserved cumulative timing.

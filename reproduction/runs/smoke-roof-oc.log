@@ -1,0 +1,66 @@
+Command /tmp/ndr-paper-cpu/bin/python training/train_voxelfem.py --jid smoke-roof-oc --prob problems/2d/roof.json --grid \[12\,12\] --v0 .4 --optim OC --mgl 0 --iter 10
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-roof-oc
+adaptive filtering configs: [1, 1, 1, 1]
+image path: /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/gt/smoke-roof-oc/
+VoxelFEM problem configs: {'problem_name': 'RoofS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/2d/roof.bc', 'orderFEM': [1, 1], 'domainCorners': [[0, 0], [1, 1]], 'gridDimensions': [12, 12], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.4], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Multigrid levels: 0
+WARNING: region traction currently unsupported for vertices belonging to multiple regions
+WARNING: region traction currently unsupported for vertices belonging to multiple regions
+Total Steps: 0, Runtime: 3959.5, Compliance loss 15.232296
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter0.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 7.12652	2.56769e-07	22.3747
+Total Steps: 1, Runtime: 0.0, Compliance loss 14.253037
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter1.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 7.10019	-4.96909e-07	21.3247
+Total Steps: 2, Runtime: 0.0, Compliance loss 14.200381
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter2.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 7.07126	6.66964e-07	21.251
+Total Steps: 3, Runtime: 0.0, Compliance loss 14.142523
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter3.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 7.02791	8.30552e-07	21.1601
+Total Steps: 4, Runtime: 0.0, Compliance loss 14.055825
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter4.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 6.95591	8.76883e-07	21.0182
+Total Steps: 5, Runtime: 0.0, Compliance loss 13.911826
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter5.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 6.84038	-2.21001e-07	20.7822
+Total Steps: 6, Runtime: 0.0, Compliance loss 13.680769
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter6.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 6.64546	-1.69116e-07	20.4018
+Total Steps: 7, Runtime: 0.0, Compliance loss 13.290929
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter7.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 6.33556	-4.0127e-07	19.7574
+Total Steps: 8, Runtime: 0.0, Compliance loss 12.671114
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter8.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 5.83833	8.4972e-07	18.7388
+Total Steps: 9, Runtime: 0.0, Compliance loss 11.676658
+smoke-roof-oc_voxelfem_optim-OC_12x12_10_RoofS88_Vol0.4_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-roof-oc/.
+objective, constraint, lambda estimate: 5.17008	-6.55496e-07	17.1169
+Compliance loss of binary densities for "(144,)": 1211.0185642638064, b-vol=0.3055556
+Final step, Compliance loss 10.340166, Binary Compliance loss 1211.018564, Volume 0.4000003
+
+Overall runtime: 0.011369994999768096
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u training/train_voxelfem.py --jid smoke-roof-oc --prob problems/2d/roof.json --grid [12,12] --v0 .4 --optim OC --mgl 0 --iter 10"
+	User time (seconds): 0.73
+	System time (seconds): 0.11
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 226560
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 38965
+	Voluntary context switches: 70
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

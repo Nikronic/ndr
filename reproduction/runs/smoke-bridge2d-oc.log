@@ -1,0 +1,64 @@
+Command /tmp/ndr-paper-cpu/bin/python training/train_voxelfem.py --jid smoke-bridge2d-oc --prob problems/2d/bridge.json --grid \[24\,12\] --v0 .4 --optim OC --mgl 0 --iter 10
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-bridge2d-oc
+adaptive filtering configs: [1, 1, 1, 1]
+image path: /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/gt/smoke-bridge2d-oc/
+VoxelFEM problem configs: {'problem_name': 'BridgeS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/2d/bridge.bc', 'orderFEM': [1, 1], 'domainCorners': [[0, 0], [2, 1]], 'gridDimensions': [24, 12], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.4], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Multigrid levels: 0
+Total Steps: 0, Runtime: 3958.7, Compliance loss 68.764916
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter0.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 22.4355	1.3605e-07	77.8875
+Total Steps: 1, Runtime: 0.0, Compliance loss 44.870960
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter1.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 18.6436	9.89214e-07	63.6191
+Total Steps: 2, Runtime: 0.0, Compliance loss 37.287216
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter2.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 16.0075	-5.81141e-07	52.2091
+Total Steps: 3, Runtime: 0.0, Compliance loss 32.014976
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter3.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 12.9369	-5.33896e-07	44.1584
+Total Steps: 4, Runtime: 0.0, Compliance loss 25.873811
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter4.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 10.1715	8.26366e-07	31.5701
+Total Steps: 5, Runtime: 0.0, Compliance loss 20.342961
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter5.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 8.69373	7.5463e-07	24.6055
+Total Steps: 6, Runtime: 0.0, Compliance loss 17.387453
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter6.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 8.10291	1.68547e-07	19.5161
+Total Steps: 7, Runtime: 0.0, Compliance loss 16.205822
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter7.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 7.84052	5.4278e-07	17.6014
+Total Steps: 8, Runtime: 0.0, Compliance loss 15.681046
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter8.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 7.69058	1.22411e-08	16.5791
+Total Steps: 9, Runtime: 0.0, Compliance loss 15.381162
+smoke-bridge2d-oc_voxelfem_optim-OC_24x12_10_BridgeS88_Vol0.4_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-bridge2d-oc/.
+objective, constraint, lambda estimate: 7.58721	-4.8879e-07	15.9621
+Compliance loss of binary densities for "(288,)": 154.54916167867333, b-vol=0.4097222
+Final step, Compliance loss 15.174424, Binary Compliance loss 154.549162, Volume 0.4000002
+
+Overall runtime: 0.016016486000353325
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u training/train_voxelfem.py --jid smoke-bridge2d-oc --prob problems/2d/bridge.json --grid [24,12] --v0 .4 --optim OC --mgl 0 --iter 10"
+	User time (seconds): 0.71
+	System time (seconds): 0.09
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 226656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39027
+	Voluntary context switches: 66
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

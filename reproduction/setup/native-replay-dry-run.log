@@ -1,0 +1,96 @@
+conda-forge/linux-64                                        Using cache
+conda-forge/noarch                                          Using cache
+warning  libmamba 'repo.anaconda.com', a commercial channel hosted by Anaconda.com, is used.
+    
+warning  libmamba Please make sure you understand Anaconda Terms of Services.
+    
+warning  libmamba See: https://legal.anaconda.com/policies/en/
+pkgs/main/linux-64                                          Using cache
+pkgs/main/noarch                                            Using cache
+pkgs/r/linux-64                                             Using cache
+pkgs/r/noarch                                               Using cache
+
+
+Transaction
+
+  Prefix: /tmp/ndr-native-replay
+
+  Updating specs:
+
+   - cmake=3.18.2=h3f3948e_0
+   - libboost=1.73.0=h28710b8_12
+   - suitesparse=4.5.6=h717dc36_1204
+   - metis=5.1.0=h86e3903_1008
+   - libblas=3.9.0=20_linux64_openblas
+   - libopenblas=0.3.25=pthreads_h413a1c8_0
+   - tbb=2020.3=hfd86e86_0
+
+
+  Package              Version  Build                Channel           Size
+─────────────────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex          5.1  52_gnu               pkgs/main          7kB
+  + bzip2                1.0.8  hda65f42_10          conda-forge     Cached
+  + c-ares              1.34.9  h3bbf270_0           pkgs/main       Cached
+  + ca-certificates  2026.12.3  h59cdc77_0           pkgs/main       Cached
+  + cmake               3.18.2  h3f3948e_0           conda-forge     Cached
+  + expat               2.11.0  hd2095e1_0           conda-forge     Cached
+  + icu                   58.2  hf484d3e_1000        conda-forge     Cached
+  + libblas              3.9.0  20_linux64_openblas  conda-forge     Cached
+  + libboost            1.73.0  h28710b8_12          pkgs/main       Cached
+  + libcblas             3.9.0  20_linux64_openblas  conda-forge     Cached
+  + libcurl             8.16.0  heebcbe5_0           pkgs/main        469kB
+  + libev                 4.33  h280c20c_3           conda-forge     Cached
+  + libexpat            2.11.0  hd2095e1_0           conda-forge     Cached
+  + libgcc              16.2.0  ha9f2e26_10          conda-forge     Cached
+  + libgcc-ng           16.2.0  h69a702a_10          conda-forge     Cached
+  + libgfortran         16.2.0  h69a702a_10          conda-forge       32kB
+  + libgfortran-ng      16.2.0  h69a702a_10          conda-forge       32kB
+  + libgfortran5        16.2.0  h6b99dfc_10          conda-forge     Cached
+  + libiconv              1.18  h0cb94f2_3           conda-forge      789kB
+  + libidn2              2.3.8  h836dfbd_4           conda-forge       86kB
+  + liblapack            3.9.0  20_linux64_openblas  conda-forge     Cached
+  + liblzma              5.8.5  h7cc23a3_0           conda-forge     Cached
+  + liblzma-devel        5.8.5  h7cc23a3_0           conda-forge     Cached
+  + libnghttp2          1.58.0  h47da74e_1           conda-forge      632kB
+  + libopenblas         0.3.25  pthreads_h413a1c8_0  conda-forge     Cached
+  + libssh2             1.11.1  h251f7ec_0           pkgs/main        315kB
+  + libstdcxx           16.2.0  h934c35e_10          conda-forge     Cached
+  + libstdcxx-ng        16.2.0  hdf11a46_10          conda-forge     Cached
+  + libunistring           1.5  hcfc3c73_1           conda-forge      815kB
+  + libuv               1.52.1  h280c20c_1           conda-forge     Cached
+  + libzlib             1.2.13  h4ab18f5_6           conda-forge     Cached
+  + lz4-c                1.9.4  h7354ed3_5           pkgs/main       Cached
+  + metis                5.1.0  h86e3903_1008        conda-forge     Cached
+  + ncurses                6.6  hdb14827_1           conda-forge     Cached
+  + openssl              3.6.5  h781a0a9_0           conda-forge        3MB
+  + rhash                1.4.3  hd590300_2           conda-forge     Cached
+  + suitesparse          4.5.6  h717dc36_1204        conda-forge     Cached
+  + tbb                 2020.3  hfd86e86_0           pkgs/main       Cached
+  + xz                   5.8.5  h82af818_0           conda-forge     Cached
+  + xz-gpl-tools         5.8.5  h82af818_0           conda-forge     Cached
+  + xz-tools             5.8.5  h7cc23a3_0           conda-forge     Cached
+  + zlib                1.2.13  h4ab18f5_6           conda-forge     Cached
+  + zstd                 1.5.6  hc292b87_0           pkgs/main       Cached
+
+  Summary:
+
+  Install: 43 packages
+
+  Total download: 6MB
+
+─────────────────────────────────────────────────────────────────────────────
+
+
+Dry run. Not executing the transaction.
+
+To activate this environment, use:
+
+    mamba activate /tmp/ndr-native-replay
+
+Or to execute a single command in this environment, use:
+
+    mamba run -p /tmp/ndr-native-replay mycommand
+
