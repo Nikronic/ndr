@@ -26,8 +26,9 @@ def configure_threads():
     parallelism.set_gradient_assembly_num_threads(min(threads, 8))
 
 
-def compliance_problem(problem, grid, volume, multigrid_levels):
-    """Build the simulator and unfiltered compliance problem used by ENDR."""
+def create_compliance_problem(problem, grid, volume, multigrid_levels, filters=(), *,
+                              tune_multigrid=False):
+    """Build the common native problem using the caller's filters and solver."""
     prepare_bindings()
     import pyVoxelFEM
     from ipopt_helpers import initializeTensorProductSimulator
@@ -39,15 +40,28 @@ def compliance_problem(problem, grid, volume, multigrid_levels):
         str(repository_path(problem["MATERIAL_PATH"])),
         str(repository_path(problem["BC_PATH"])),
     )
-    if multigrid_levels > 0:
+    if multigrid_levels is not None:
         objective = pyVoxelFEM.MultigridComplianceObjective(
             simulator.multigridSolver(multigrid_levels)
         )
-        objective.tol = 1e-4
-        objective.mgIterations = 1
-        objective.fullMultigrid = True
-        objective.zeroInit = False
-        objective.mgSmoothingIterations = 2
+        if tune_multigrid:
+            configure_multigrid(objective)
     else:
         objective = pyVoxelFEM.ComplianceObjective(simulator)
-    return simulator, pyVoxelFEM.TopologyOptimizationProblem(simulator, objective, constraints, [])
+    top = pyVoxelFEM.TopologyOptimizationProblem(simulator, objective, constraints, list(filters))
+    return simulator, top, objective
+
+
+def configure_multigrid(objective):
+    objective.tol = 1e-4
+    objective.mgIterations = 1
+    objective.fullMultigrid = True
+    objective.zeroInit = False
+    objective.mgSmoothingIterations = 2
+
+
+def compliance_problem(problem, grid, volume, multigrid_levels):
+    """Build the unfiltered compliance problem used by ENDR."""
+    levels = multigrid_levels if multigrid_levels > 0 else None
+    simulator, top, _ = create_compliance_problem(problem, grid, volume, levels, tune_multigrid=True)
+    return simulator, top

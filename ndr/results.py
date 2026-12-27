@@ -17,3 +17,16 @@ class TrainingResult:
     density: Path
     manifest: Path
     preview: Optional[Path]
+
+
+@dataclass(frozen=True)
+class VoxelResult:
+    compliance: float
+    binary_compliance: float
+    volume: float
+    steps: int
+    seed: int
+    grid: tuple
+    density: Path
+    manifest: Path
+    preview: Optional[Path]

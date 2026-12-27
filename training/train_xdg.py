@@ -1,7 +1,6 @@
 """Compatibility command for training an ENDR design."""
 
 import argparse
-import ast
 import os
 from pathlib import Path
 import sys
@@ -10,18 +9,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from ndr import ENDRConfig, train
-
-
-def parse_grid(text):
-    try:
-        grid = ast.literal_eval(text)
-    except (ValueError, SyntaxError) as error:
-        raise argparse.ArgumentTypeError("expected a list of grid dimensions") from error
-    if grid is None:
-        return None
-    if not isinstance(grid, (list, tuple)) or not all(type(size) is int for size in grid):
-        raise argparse.ArgumentTypeError("expected a list of integer grid dimensions")
-    return tuple(grid)
+from ndr.cli import parse_grid
 
 
 def main(argv=None):

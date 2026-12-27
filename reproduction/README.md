@@ -38,6 +38,8 @@ reproduction/setup/prepare_python.sh cpu
 reproduction/setup/prepare_python.sh cuda
 ```
 
+For an offline setup with an existing UV cache, set `UV_OFFLINE=1` and `NDR_TORCH_WHEEL` to the absolute path of a local wheel. The setup checks it against the pinned checksum for the selected CPU or CUDA variant. [Pinned wheel checksums](setup/torch-wheels.sha256)
+
 The C++ build needs CMake 3.18.2, Boost 1.73.0, SuiteSparse 4.5.6, and the normal build-time dependencies declared by the vendored MeshFEM CMake files. The temporary Conda prefix below supplied the native tooling and libraries. uv manages the interpreters and Python environments used by all experiment commands.
 
 The native CMake, Boost, and SuiteSparse releases match the environment export. Their package build strings differ, and the SuiteSparse binary used OpenBLAS 0.3.25. [Resolved native packages](setup/native-versions.txt)
@@ -55,6 +57,21 @@ reproduction/setup/build.sh
 `NDR_NATIVE_PREFIX` and `NDR_PYTHON` can override the native and interpreter paths. The build downloads the pinned third-party libraries declared by MeshFEM, including Eigen 3.3.7, nlohmann JSON 3.1.2, and pybind11 2.6.1. The dependency list lives in [MeshFEMDownloadExternal.cmake](../VoxelFEM/3rdparty/MeshFEM/cmake/MeshFEMDownloadExternal.cmake).
 
 Use `/tmp/ndr-paper-cpu/bin/python -m ndr check` to check the native imports before a run. For CUDA, use the pinned CUDA interpreter and pass `--device cuda` with the driver path configured as shown below.
+
+After setup, run the two ten-step plumbing checks manually from the checkout. The printed manifests link to the density and preview. ENDR also writes its checkpoint.
+
+```bash
+/tmp/ndr-paper-cpu/bin/python - <<'PY'
+from ndr import mbb_quick, mbb_voxel_smoke, run_voxel, train
+
+for name, run, preset in (
+    ("endr", train, mbb_quick()),
+    ("voxel", run_voxel, mbb_voxel_smoke()),
+):
+    result = run(preset, f"reproduction/artifacts/checkout-smoke-{name}")
+    print(result.manifest)
+PY
+```
 
 ## Python refactor regression gates
 
@@ -80,6 +97,14 @@ For example, the **Figure 2, 300 × 100, σ = 4** case uses the paper configurat
 export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
 /tmp/ndr-paper-cuda/bin/python -m reproduction.replay_paper_case \
   mbb-300x100-s4 reproduction/artifacts/refactor-gates/modular-training-s4-100 --steps 100
+```
+
+For the shared ENDR and voxel solver setup change, use the next archived **Figure 2** case at **300 × 100 and σ = 6**. This replay exercises the shared direct FEM path. The ten-step voxel smoke command above separately checks the native OC entry point and output wiring. [Archived σ = 6 run](runs/mbb-300x100-s6.log)
+
+```bash
+export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+/tmp/ndr-paper-cuda/bin/python -m reproduction.replay_paper_case \
+  mbb-300x100-s6 reproduction/artifacts/refactor-gates/shared-solver-s6-100 --steps 100
 ```
 
 The fast tests exercise the CLI, sweep, and replay harness with stubs and compare CPU inference with the frozen Figure 2 and Figure 4 fields. Discover them under `reproduction/tests/` to run the suite without training or FEM. The tests that run the native solver live under `reproduction/manual_tests/`.
