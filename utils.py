@@ -3,6 +3,7 @@ from torch.utils.data import Dataset
 
 import numpy as np
 
+from ndr.checkpoints import restore_checkpoint, write_checkpoint
 from ndr.compliance import compute_binary_compliance_loss
 from ndr.solver import prepare_bindings
 from ndr.geometry import MeshGrid, cell_center_domain, get_mgrid
@@ -207,48 +208,25 @@ def count_parameters(model, trainable=True):
         return sum(p.numel() for p in model.parameters())
 
 
-# see issue #20: register_buffer is bugged in pytorch!
 def save_weights(model, title, save=False, path=None, **kwargs):
-    if path is None:
-        path = 'tmp/'
-    
-    if save:
-        if 'step' not in kwargs.keys():
-            d = {
-                'scale': model.scale,
-                'B': model.B,
-                'model_state_dict': model.state_dict()
-            }
-            torch.save(d, path + title + '.pt')
-        else:
-            d = {
-                'scale': model.scale,
-                'B': model.B,
-                'model_state_dict': model.state_dict(),
-                'step': kwargs['step'],
-                'optim_state_dict': kwargs['optim'].state_dict(),       
-            }
-            torch.save(d, path + title + '.pt')
-            sys.stderr.write('Checkpoint saved at step {}.\n'.format(kwargs['step']))
+    if not save:
+        return
+    path = "tmp/" if path is None else path
+    step = kwargs.get("step")
+    write_checkpoint(path + title + ".pt", model, optimizer=kwargs.get("optim"), step=step)
+    if step is not None:
+        sys.stderr.write(f"Checkpoint saved at step {step}.\n")
 
 
 def load_weights(model, optim, path, map_location=None):
-    log = 'Loading pretrained (checkpoint) weight in: {}\n'.format(path)
     if map_location is None and not torch.cuda.is_available():
-        map_location = torch.device('cpu')
-    d = torch.load(path, map_location=map_location)
-    model.load_state_dict(d['model_state_dict'])
-    model.B = d['B']
-    model.scale = d['scale']
-    log += '{}'.format('Weights, scale, and B  loaded. ')
-    # intermediate checkpoints
-    if ('step' in d) and (optim is not None):
-        step = d['step']
-        optim.load_state_dict(d['optim_state_dict'])
-        log += '{}'.format('Optim states and step count loaded.\n')
-        return step
-    sys.stderr.write(log)
-    
+        map_location = torch.device("cpu")
+    step = restore_checkpoint(path, model, optimizer=optim, map_location=map_location)
+    if step is None:
+        sys.stderr.write(f"Loading pretrained (checkpoint) weight in: {path}\n")
+        sys.stderr.write("Weights, scale, and B  loaded. ")
+    return step
+
 
 def save_densities(density, gridDimensions, title, save=False, prediciton=True, path=None):
     if path is None:

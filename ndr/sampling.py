@@ -13,6 +13,7 @@ def sample(checkpoint, grid, *, volume_method=None, target_volume=None):
     import numpy as np
     import torch
 
+    from .checkpoints import read_checkpoint, restore_model
     from .geometry import coordinate_domain, get_mgrid
     from .models import MLP
     from .volume import is_hard_volume_constraint
@@ -34,7 +35,7 @@ def sample(checkpoint, grid, *, volume_method=None, target_volume=None):
     if hard_volume and target_volume is None:
         raise ValueError("the hard volume method requires the training volume target")
 
-    weights = torch.load(str(checkpoint), map_location="cpu")
+    weights = read_checkpoint(checkpoint)
     frequencies = weights["B"]
     embedding_size, dimensions = frequencies.shape
     if len(grid) != dimensions:
@@ -46,8 +47,7 @@ def sample(checkpoint, grid, *, volume_method=None, target_volume=None):
         n_layers=len(linear_weights), embedding_size=embedding_size, scale=weights["scale"],
         output_act=None if hard_volume else torch.nn.Sigmoid(), device="cpu",
     )
-    model.load_state_dict(state)
-    model.B = frequencies
+    restore_model(model, weights)
     model.eval()
     with torch.no_grad():
         coords = get_mgrid(grid, coordinate_domain(grid))

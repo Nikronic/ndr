@@ -9,9 +9,8 @@ from torch import nn
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
-import utils
-
 from .artifacts import TrainingArtifacts
+from .checkpoints import restore_checkpoint
 from .compliance import VoxelFEMFunction, compute_binary_compliance_loss
 from .config import load_problem
 from .constraints import VolumeConstraint
@@ -40,8 +39,8 @@ class _TrainingRun:
         self.started = time.perf_counter()
         self.problem = load_problem(config)
         self.grid = tuple(self.problem["gridDimensions"])
-        self.artifacts = TrainingArtifacts(output_dir, config.run_id)
-        self.log(f"image path: {self.artifacts.images}, loss path: {self.artifacts.loss}\n")
+        self.artifacts = TrainingArtifacts(output_dir, config, self.problem)
+        self.log(f"image path: {self.artifacts.images}/, loss path: {self.artifacts.loss}/\n")
         self.log(f"VoxelFEM problem configs: {self.problem}\n")
 
         torch.manual_seed(self.problem["seed"])
@@ -77,8 +76,8 @@ class _TrainingRun:
         )
         start_step = 0
         if config.checkpoint is not None:
-            start_step = utils.load_weights(
-                self.model, optimizer, config.checkpoint, map_location=self.device
+            start_step = restore_checkpoint(
+                config.checkpoint, self.model, optimizer=optimizer, map_location=self.device
             ) or 0
         self.log(f"DL optim: {optimizer}, LR scheduler: None\n")
 
@@ -106,9 +105,9 @@ class _TrainingRun:
             if (step + 1) % checkpoint_interval == 0:
                 with torch.no_grad():
                     title = f"{self.artifacts.run_id}_iter{step}"
-                    self.artifacts.save_checkpoint(self.model, title, step=step, optim=optimizer)
+                    self.artifacts.save_checkpoint(self.model, title, step=step, optimizer=optimizer)
                     density = self.policy.physical_density(self.model(inputs))
-                    self.artifacts.save_density(density, simulator, self.grid, title, mesh_first=True)
+                    self.artifacts.save_density(density, simulator, title, mesh_first=True)
 
         grid_title = "x".join(map(str, self.grid))
         label = f"{config.run_id}_FF(HC{self.policy.hard}"
@@ -139,8 +138,8 @@ class _TrainingRun:
             f"Binary Compliance loss {binary.item():.6f}, Volume {density.mean().item():.7f}\n"
         )
         result = self.artifacts.finish(
-            self.config, self.problem, self.model, density, simulator, self.grid, title,
-            [*self.history, objective.item()], objective.item(), binary.item(), len(self.history),
+            self.model, density, simulator, title, self.history,
+            compliance=objective.item(), binary_compliance=binary.item(),
         )
         if self.device.type == "cuda":
             self.log(

@@ -89,7 +89,7 @@ The fast tests exercise the CLI, sweep, and replay harness with stubs and compar
   reproduction.tests.test_paper_replay reproduction.tests.test_paper_figures \
   reproduction.tests.test_saved_results reproduction.tests.test_experiments \
   reproduction.tests.test_frozen_sampling reproduction.tests.test_compliance_ops \
-  reproduction.tests.test_experiment_cli
+  reproduction.tests.test_experiment_cli reproduction.tests.test_checkpoint_io
 ```
 
 ## Figure 2 acceptance before cleanup
