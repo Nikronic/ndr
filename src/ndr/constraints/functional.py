@@ -105,7 +105,8 @@ def projection_filter_with_constrained_mean(x, average, projection=None):
     """
 
     if projection is None:
-        filters.ProjectionFilter(beta=1)
+        # The legacy helper constructed the default filter and discarded it.
+        projection = filters.ProjectionFilter(beta=1, device=x.device)
 
     lower_bound = logit(average) - torch.max(x)
     upper_bound = logit(average) - torch.min(x)

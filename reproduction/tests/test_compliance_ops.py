@@ -8,6 +8,8 @@ import torch
 
 from ndr.fem.compliance import VoxelFEMFunction, compute_binary_compliance_loss
 from ndr.constraints import VolumeConstraint
+from ndr.constraints.functional import projection_filter_with_constrained_mean
+from ndr.filters import ProjectionFilter
 from ndr.models.initialization import init_homogeneous_
 
 
@@ -48,6 +50,16 @@ class ComplianceOperations(unittest.TestCase):
         penalty = torch.maximum(-torch.log(1 + target + 1e-7 - volume), torch.zeros_like(target))
         expected = compliance + penalty * torch.clamp_max(compliance / penalty, cap)
         torch.testing.assert_allclose(observed, expected, rtol=0, atol=0)
+
+    def test_constrained_projection_uses_a_default_filter_when_omitted(self):
+        logits = torch.tensor([-1., 1.])
+        target = torch.tensor([.4])
+        observed = projection_filter_with_constrained_mean(logits, target)
+        expected = projection_filter_with_constrained_mean(
+            logits, target, ProjectionFilter(beta=1, device=logits.device),
+        )
+        torch.testing.assert_allclose(observed, expected, rtol=0, atol=0)
+        torch.testing.assert_allclose(observed.mean().reshape_as(target), target)
 
     def test_initialization_retains_the_legacy_layer_selection(self):
         model = torch.nn.Sequential(torch.nn.Linear(4, 8), torch.nn.Linear(8, 1))
