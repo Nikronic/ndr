@@ -58,20 +58,49 @@ reproduction/setup/build.sh
 
 Use `/tmp/ndr-paper-cpu/bin/python -m ndr check` to check the native imports before a run. For CUDA, use the pinned CUDA interpreter and pass `--device cuda` with the driver path configured as shown below.
 
-After setup, run the two ten-step plumbing checks manually from the checkout. The printed manifests link to the density and preview. ENDR also writes its checkpoint.
+## Manual voxel API smoke checks
+
+Run this from the checkout after setting up the pinned CPU environment and bundled bindings. Each case takes ten OC steps with direct FEM and a radius-one filter. MBB at 90 × 30 checks the native optimizer and output writing through the preset. Bridge at 24 × 12 uses the same API with the bundled Bridge problem and a 0.40 volume target. The command reloads both manifests and checks the preview and density array. It creates a fresh directory under the ignored `reproduction/artifacts/` tree and prints the paths.
 
 ```bash
+mkdir -p reproduction/artifacts
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2 \
+  MPLBACKEND=Agg MPLCONFIGDIR=/tmp/ndr-matplotlib \
 /tmp/ndr-paper-cpu/bin/python - <<'PY'
-from ndr import mbb_quick, mbb_voxel_smoke, run_voxel, train
+from math import isclose, isfinite
+from pathlib import Path
+from tempfile import mkdtemp
 
-for name, run, preset in (
-    ("endr", train, mbb_quick()),
-    ("voxel", run_voxel, mbb_voxel_smoke()),
-):
-    result = run(preset, f"reproduction/artifacts/checkout-smoke-{name}")
+from ndr import VoxelConfig, load_result, mbb_voxel_smoke, run_voxel
+
+output = Path(mkdtemp(prefix="voxel-api-smoke-", dir="reproduction/artifacts"))
+bridge = VoxelConfig(
+    problem=Path("problems/2d/bridge.json"),
+    grid=(24, 12),
+    volume=0.40,
+    multigrid_levels=0,
+    iterations=10,
+)
+
+for name, config in (("mbb", mbb_voxel_smoke()), ("bridge", bridge)):
+    saved = load_result(run_voxel(config, output / name).manifest)
+    result = saved.result
+    print(f"{name}  J={result.compliance:.6f}  volume={result.volume:.7f}")
     print(result.manifest)
+    assert result.steps == config.iterations
+    assert result.grid == config.grid
+    assert result.preview is not None and result.preview.is_file()
+    density = saved.read_density()
+    assert density.shape == (config.grid[1], config.grid[0])
+    assert isfinite(result.compliance) and result.compliance > 0
+    assert isclose(float(density.mean()), result.volume, rel_tol=0, abs_tol=1e-6)
+    if name == "bridge":
+        assert isclose(result.compliance, 15.174424, rel_tol=0, abs_tol=1e-5)
+        assert isclose(result.volume, 0.4000002, rel_tol=0, abs_tol=1e-6)
 PY
 ```
+
+The Bridge values come from the [archived ten-step OC run](runs/smoke-bridge2d-oc.log). Both cases are workflow checks. Use the paper-grid replay below for numerical verification of structural ENDR changes.
 
 ## Python refactor regression gates
 

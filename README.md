@@ -37,6 +37,8 @@ print(result.manifest)
 
 The legacy `training/train_voxelfem.py` command still accepts OC, L-BFGS, smoothing radius, and the optional OC compliance target. The Python API exposes the same settings through `VoxelConfig`.
 
+The [manual voxel smoke checks](reproduction/README.md#manual-voxel-api-smoke-checks) exercise the MBB preset and show how to configure the bundled 2D Bridge from Python.
+
 To revisit a completed run, open the printed manifest with `load_result`. Reading its settings and paths only needs Python. Reading the 2D array uses NumPy.
 
 ```python
