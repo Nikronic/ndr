@@ -175,35 +175,46 @@ The best finer grid for each trained design shifts from 375 × 125 for σ 2–6 
 
 ### Cost of generating the 900 × 300 design
 
-The σ 13 run trained on 300 × 100 and took 11 min 13 s wall time for the full command. Querying the trained network at 900 × 300 gave compliance **290.884** at volume **0.29870**. Fine-grid voxel refinement finished at **290.021** and volume **0.30000**, a compliance gap of **0.863 (0.30%)**. Sampling the network produces the fine design using only the 30,000-element mesh for training, compared with 270,000 elements for training directly on the target.
+Training at 300 × 100 with σ = 13 and sampling directly at 900 × 300 produced **11.5% lower compliance in 78% less wall time** than the observed 900 × 300 voxel OC run. ENDR trained on **30,000 elements**, one ninth of the fine grid's **270,000 elements**. The voxel run used uniform initialization, radius-1 smoothing, and a direct solver. Both runs used the MBB problem with a volume budget of 0.30.
 
-For the resource comparison, use voxel OC starting from uniform density at 900 × 300 and stop when it reaches the sampled ENDR field's continuous compliance of 290.884. Both methods have a volume budget of 0.30. The logged 6 min 47 s validation started from a fine-grid ENDR design and measured the cost of checking and refining it. [Target timings](results/figure5-neural-paper-grids.csv)
+| Method | Wall time | Compliance on 900 × 300 | Peak host RSS |
+|---|---:|---:|---:|
+| ENDR training and fine-grid sampling | 11 min 22 s | 290.884 | 5.31 GiB |
+| Uniform-start voxel OC until stopped | 50 min 46 s | 328.703 | 1.86 GiB |
 
-The coarse ENDR command used **4.12 GiB peak host RSS** and **598.7 MiB peak PyTorch GPU allocation**. The host figure measures the whole process, and the GPU figure measures PyTorch allocations. The 900 × 300 uniform-start OC runtime and RAM, and the standalone sampling runtime and RAM, still need measuring. [Source training log](runs/mbb-300x100-s13.log)
+Voxel OC was stopped manually after 2,824 steps. Its best logged compliance was also the last logged value, and it stayed above the ENDR target throughout the run. The comparison reports time spent up to the stop and makes no estimate of time to target. ENDR finished at volume 0.29870 and spent 11 min 13 s training plus 9.76 s in a separate CPU sampling process. Peak host RSS was 4.12 GiB for training and 5.31 GiB for sampling, so the end-to-end peak is the larger of those two values. Training also used 598.7 MiB peak PyTorch GPU allocation. [Voxel trace and resource log](runs/mbb-900x300-uniform-to-endr13.log) · [ENDR training log](runs/mbb-300x100-s13.log) · [Sampling log](setup/endr13-900x300-inference-time.log)
+
+![Compliance and wall time for fine-grid voxel OC and coarse ENDR](results/voxel-vs-endr-900x300.png)
+
+Generate the [comparison figure](results/voxel-vs-endr-900x300.png) and [source table](results/voxel-vs-endr-900x300.csv) from the archived data with `/tmp/ndr-paper-cpu/bin/python reproduction/plot_voxel_endr_comparison.py`. The timing ends when the design is sampled. The separate Figure 5 validation refined that same field to compliance 290.021 at volume 0.30000, a 0.30% reduction. [Fine-grid validation](results/figure5-neural-paper-grids.csv)
 
 ```bash
 export PYTHONPATH="$PWD/VoxelFEM/python" MPLCONFIGDIR=/tmp/ndr-matplotlib
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 /usr/bin/time -v /tmp/ndr-paper-cpu/bin/python - <<'PY'
 from time import perf_counter
+from pathlib import Path
 from reproduction.upsample import sample_neural_field
 
 start = perf_counter()
-density = sample_neural_field("mbb-300x100-s13", (900, 300))
+run = "mbb-300x100-s13"
+checkpoint = Path("reproduction/reference/checkpoints") / f"{run}.pt"
+density = sample_neural_field(run, (900, 300), checkpoint=checkpoint)
 print(f"Checkpoint load and ENDR sampling: {perf_counter() - start:.3f} s")
 PY
 ```
 
-Run the cold-start voxel baseline manually from the repository root.
+Replay the cold-start voxel baseline manually from the repository root, using a fresh run ID to preserve the stopped run.
 
 ```bash
-NDR_PYTHON=/tmp/ndr-paper-cpu/bin/python MESHFEM_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 \
-  reproduction/run.sh oc mbb-900x300-uniform-to-endr13 \
+NDR_PYTHON=/tmp/ndr-paper-cuda/bin/python MESHFEM_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  reproduction/run.sh oc mbb-900x300-uniform-to-endr13-replay \
   --prob problems/2d/mbb_beam.json --grid '[900,300]' --v0 .3 \
   --mgl 0 --optim OC --radius 1 --iter 3000 --target-compliance 290.884
 
 rg 'OC target|Final step|Elapsed|Maximum resident' \
-  reproduction/runs/mbb-900x300-uniform-to-endr13.log
+  reproduction/runs/mbb-900x300-uniform-to-endr13-replay.log
 ```
 
 If OC reaches the target, divide its command wall time by coarse ENDR training wall time plus standalone sampling wall time. Compare OC peak host RSS with the larger of the two ENDR host peaks because training and sampling run sequentially. Report ENDR GPU memory separately. If OC reaches the iteration cap first, record its best compliance and the time budget spent.

@@ -2684,3 +2684,3006 @@ objective, constraint, lambda estimate: 164.62	-1.21197e-07	71.6057
 Total Steps: 1336, Runtime: 0.9, Compliance loss 329.240870
 objective, constraint, lambda estimate: 164.62	-6.58952e-07	71.6057
 Total Steps: 1337, Runtime: 0.9, Compliance loss 329.239892
+objective, constraint, lambda estimate: 164.619	8.13939e-07	71.7107
+Total Steps: 1338, Runtime: 1.0, Compliance loss 329.238980
+objective, constraint, lambda estimate: 164.619	3.30768e-08	71.6757
+Total Steps: 1339, Runtime: 0.9, Compliance loss 329.237692
+objective, constraint, lambda estimate: 164.618	6.07928e-07	71.6757
+Total Steps: 1340, Runtime: 0.9, Compliance loss 329.236768
+objective, constraint, lambda estimate: 164.618	-5.64466e-07	71.6057
+Total Steps: 1341, Runtime: 1.0, Compliance loss 329.235605
+objective, constraint, lambda estimate: 164.617	1.87584e-07	71.6757
+Total Steps: 1342, Runtime: 1.0, Compliance loss 329.234410
+objective, constraint, lambda estimate: 164.616	-7.83442e-07	71.6057
+Total Steps: 1343, Runtime: 1.0, Compliance loss 329.232912
+objective, constraint, lambda estimate: 164.616	6.63601e-07	71.6757
+Total Steps: 1344, Runtime: 1.0, Compliance loss 329.231709
+objective, constraint, lambda estimate: 164.615	7.92035e-07	71.6757
+Total Steps: 1345, Runtime: 0.9, Compliance loss 329.230128
+objective, constraint, lambda estimate: 164.614	3.06435e-07	71.6757
+Total Steps: 1346, Runtime: 0.9, Compliance loss 329.228526
+objective, constraint, lambda estimate: 164.613	-9.22259e-07	71.6757
+Total Steps: 1347, Runtime: 0.9, Compliance loss 329.226857
+objective, constraint, lambda estimate: 164.613	3.50282e-07	71.7457
+Total Steps: 1348, Runtime: 1.0, Compliance loss 329.225535
+objective, constraint, lambda estimate: 164.612	1.69664e-07	71.7457
+Total Steps: 1349, Runtime: 0.9, Compliance loss 329.223966
+objective, constraint, lambda estimate: 164.611	-5.15473e-07	71.6932
+Total Steps: 1350, Runtime: 1.0, Compliance loss 329.222846
+objective, constraint, lambda estimate: 164.611	-2.66819e-08	71.7457
+Total Steps: 1351, Runtime: 1.0, Compliance loss 329.221935
+objective, constraint, lambda estimate: 164.61	4.57956e-07	71.7982
+Total Steps: 1352, Runtime: 1.0, Compliance loss 329.220958
+objective, constraint, lambda estimate: 164.61	1.55406e-08	71.7982
+Total Steps: 1353, Runtime: 0.9, Compliance loss 329.219912
+objective, constraint, lambda estimate: 164.61	-6.90126e-07	71.7457
+Total Steps: 1354, Runtime: 1.0, Compliance loss 329.219073
+objective, constraint, lambda estimate: 164.609	1.1552e-07	71.7457
+Total Steps: 1355, Runtime: 0.9, Compliance loss 329.218618
+objective, constraint, lambda estimate: 164.609	-8.96171e-07	71.6756
+Total Steps: 1356, Runtime: 1.1, Compliance loss 329.217977
+objective, constraint, lambda estimate: 164.609	-4.71446e-07	71.6931
+Total Steps: 1357, Runtime: 0.9, Compliance loss 329.217590
+objective, constraint, lambda estimate: 164.609	-3.58691e-07	71.6406
+Total Steps: 1358, Runtime: 0.9, Compliance loss 329.217200
+objective, constraint, lambda estimate: 164.608	1.17885e-08	71.6406
+Total Steps: 1359, Runtime: 0.8, Compliance loss 329.216813
+objective, constraint, lambda estimate: 164.608	-9.97491e-08	71.6406
+Total Steps: 1360, Runtime: 0.9, Compliance loss 329.216300
+objective, constraint, lambda estimate: 164.608	-2.01365e-07	71.6406
+Total Steps: 1361, Runtime: 0.9, Compliance loss 329.215729
+objective, constraint, lambda estimate: 164.608	5.01735e-07	71.6406
+Total Steps: 1362, Runtime: 0.8, Compliance loss 329.215265
+objective, constraint, lambda estimate: 164.607	-6.99928e-08	71.5706
+Total Steps: 1363, Runtime: 0.9, Compliance loss 329.214562
+objective, constraint, lambda estimate: 164.607	-9.44954e-07	71.5706
+Total Steps: 1364, Runtime: 0.9, Compliance loss 329.213614
+objective, constraint, lambda estimate: 164.606	1.75253e-07	71.6755
+Total Steps: 1365, Runtime: 0.9, Compliance loss 329.212711
+objective, constraint, lambda estimate: 164.606	-1.49316e-07	71.6755
+Total Steps: 1366, Runtime: 0.9, Compliance loss 329.211469
+objective, constraint, lambda estimate: 164.605	-3.98126e-07	71.7105
+Total Steps: 1367, Runtime: 0.8, Compliance loss 329.210063
+objective, constraint, lambda estimate: 164.604	-2.9704e-07	71.7105
+Total Steps: 1368, Runtime: 0.8, Compliance loss 329.208813
+objective, constraint, lambda estimate: 164.604	5.21052e-07	71.7105
+Total Steps: 1369, Runtime: 0.9, Compliance loss 329.207659
+objective, constraint, lambda estimate: 164.603	-6.11421e-07	71.7105
+Total Steps: 1370, Runtime: 0.8, Compliance loss 329.205994
+objective, constraint, lambda estimate: 164.602	8.72751e-07	71.8155
+Total Steps: 1371, Runtime: 0.9, Compliance loss 329.204695
+objective, constraint, lambda estimate: 164.601	3.31031e-07	71.8155
+Total Steps: 1372, Runtime: 0.8, Compliance loss 329.202994
+objective, constraint, lambda estimate: 164.601	-1.00076e-07	71.8155
+Total Steps: 1373, Runtime: 0.9, Compliance loss 329.201456
+objective, constraint, lambda estimate: 164.6	-3.99861e-07	71.8155
+Total Steps: 1374, Runtime: 0.9, Compliance loss 329.200126
+objective, constraint, lambda estimate: 164.6	-4.40242e-07	71.7104
+Total Steps: 1375, Runtime: 1.0, Compliance loss 329.199469
+objective, constraint, lambda estimate: 164.6	4.4397e-07	71.7104
+Total Steps: 1376, Runtime: 0.9, Compliance loss 329.199043
+objective, constraint, lambda estimate: 164.599	2.33144e-07	71.7104
+Total Steps: 1377, Runtime: 0.9, Compliance loss 329.198393
+objective, constraint, lambda estimate: 164.599	-9.71531e-07	71.7104
+Total Steps: 1378, Runtime: 0.9, Compliance loss 329.197566
+objective, constraint, lambda estimate: 164.599	5.6748e-07	71.7104
+Total Steps: 1379, Runtime: 0.9, Compliance loss 329.197358
+objective, constraint, lambda estimate: 164.598	-7.10227e-07	71.6054
+Total Steps: 1380, Runtime: 1.1, Compliance loss 329.196759
+objective, constraint, lambda estimate: 164.598	4.82251e-07	71.6929
+Total Steps: 1381, Runtime: 1.0, Compliance loss 329.196442
+objective, constraint, lambda estimate: 164.598	-4.41269e-07	71.6404
+Total Steps: 1382, Runtime: 0.9, Compliance loss 329.195766
+objective, constraint, lambda estimate: 164.598	8.10463e-07	71.7104
+Total Steps: 1383, Runtime: 0.9, Compliance loss 329.195419
+objective, constraint, lambda estimate: 164.598	6.15358e-07	71.6054
+Total Steps: 1384, Runtime: 0.9, Compliance loss 329.195058
+objective, constraint, lambda estimate: 164.597	4.70002e-07	71.5704
+Total Steps: 1385, Runtime: 0.9, Compliance loss 329.194765
+objective, constraint, lambda estimate: 164.597	-7.37703e-07	71.5005
+Total Steps: 1386, Runtime: 0.9, Compliance loss 329.194304
+objective, constraint, lambda estimate: 164.597	6.45153e-07	71.5703
+Total Steps: 1387, Runtime: 0.9, Compliance loss 329.194132
+objective, constraint, lambda estimate: 164.597	-7.3987e-07	71.5005
+Total Steps: 1388, Runtime: 0.9, Compliance loss 329.193427
+objective, constraint, lambda estimate: 164.596	4.61846e-07	71.6053
+Total Steps: 1389, Runtime: 0.9, Compliance loss 329.192909
+objective, constraint, lambda estimate: 164.596	2.02822e-07	71.5703
+Total Steps: 1390, Runtime: 0.9, Compliance loss 329.192200
+objective, constraint, lambda estimate: 164.596	-1.93916e-07	71.5703
+Total Steps: 1391, Runtime: 0.9, Compliance loss 329.191494
+objective, constraint, lambda estimate: 164.596	7.84757e-07	71.5703
+Total Steps: 1392, Runtime: 0.9, Compliance loss 329.191250
+objective, constraint, lambda estimate: 164.595	-6.98412e-07	71.4655
+Total Steps: 1393, Runtime: 0.9, Compliance loss 329.190791
+objective, constraint, lambda estimate: 164.595	5.4286e-07	71.5529
+Total Steps: 1394, Runtime: 0.9, Compliance loss 329.190688
+objective, constraint, lambda estimate: 164.595	-9.37808e-07	71.4655
+Total Steps: 1395, Runtime: 0.9, Compliance loss 329.190160
+objective, constraint, lambda estimate: 164.595	6.34699e-07	71.5703
+Total Steps: 1396, Runtime: 0.9, Compliance loss 329.190009
+objective, constraint, lambda estimate: 164.595	-9.48848e-07	71.5005
+Total Steps: 1397, Runtime: 0.9, Compliance loss 329.189329
+objective, constraint, lambda estimate: 164.594	9.60526e-08	71.6053
+Total Steps: 1398, Runtime: 0.9, Compliance loss 329.188922
+objective, constraint, lambda estimate: 164.594	-2.39124e-07	71.6053
+Total Steps: 1399, Runtime: 0.9, Compliance loss 329.188184
+objective, constraint, lambda estimate: 164.594	-8.80969e-07	71.6402
+Total Steps: 1400, Runtime: 0.9, Compliance loss 329.187237
+objective, constraint, lambda estimate: 164.593	-8.50754e-07	71.6402
+Total Steps: 1401, Runtime: 0.9, Compliance loss 329.186486
+objective, constraint, lambda estimate: 164.593	-3.84305e-07	71.5703
+Total Steps: 1402, Runtime: 0.9, Compliance loss 329.185970
+objective, constraint, lambda estimate: 164.593	-5.41942e-08	71.5004
+Total Steps: 1403, Runtime: 0.9, Compliance loss 329.185733
+objective, constraint, lambda estimate: 164.593	-7.65903e-07	71.4306
+Total Steps: 1404, Runtime: 0.9, Compliance loss 329.185471
+objective, constraint, lambda estimate: 164.593	9.2594e-07	71.5004
+Total Steps: 1405, Runtime: 0.9, Compliance loss 329.185538
+objective, constraint, lambda estimate: 164.593	-8.10683e-07	71.3957
+Total Steps: 1406, Runtime: 0.9, Compliance loss 329.185100
+objective, constraint, lambda estimate: 164.593	8.79735e-07	71.5004
+Total Steps: 1407, Runtime: 0.9, Compliance loss 329.185137
+objective, constraint, lambda estimate: 164.592	3.16658e-08	71.4306
+Total Steps: 1408, Runtime: 0.9, Compliance loss 329.184797
+objective, constraint, lambda estimate: 164.592	-4.25757e-07	71.4306
+Total Steps: 1409, Runtime: 0.9, Compliance loss 329.184512
+objective, constraint, lambda estimate: 164.592	2.40523e-07	71.4306
+Total Steps: 1410, Runtime: 0.9, Compliance loss 329.184410
+objective, constraint, lambda estimate: 164.592	6.41372e-07	71.4306
+Total Steps: 1411, Runtime: 0.9, Compliance loss 329.184227
+objective, constraint, lambda estimate: 164.592	6.48304e-07	71.4306
+Total Steps: 1412, Runtime: 0.9, Compliance loss 329.183933
+objective, constraint, lambda estimate: 164.592	1.0408e-07	71.4306
+Total Steps: 1413, Runtime: 0.9, Compliance loss 329.183489
+objective, constraint, lambda estimate: 164.592	9.26473e-07	71.5004
+Total Steps: 1414, Runtime: 0.9, Compliance loss 329.183150
+objective, constraint, lambda estimate: 164.591	4.89982e-07	71.5004
+Total Steps: 1415, Runtime: 0.9, Compliance loss 329.182522
+objective, constraint, lambda estimate: 164.591	5.06333e-07	71.5527
+Total Steps: 1416, Runtime: 0.9, Compliance loss 329.181838
+objective, constraint, lambda estimate: 164.59	-3.46379e-07	71.5527
+Total Steps: 1417, Runtime: 0.8, Compliance loss 329.180952
+objective, constraint, lambda estimate: 164.59	-7.28299e-09	71.6051
+Total Steps: 1418, Runtime: 0.9, Compliance loss 329.180245
+objective, constraint, lambda estimate: 164.59	1.36789e-07	71.6051
+Total Steps: 1419, Runtime: 0.8, Compliance loss 329.179548
+objective, constraint, lambda estimate: 164.589	9.56297e-07	71.6751
+Total Steps: 1420, Runtime: 0.9, Compliance loss 329.178861
+objective, constraint, lambda estimate: 164.589	-4.85227e-07	71.6226
+Total Steps: 1421, Runtime: 0.9, Compliance loss 329.177858
+objective, constraint, lambda estimate: 164.589	1.79155e-07	71.6751
+Total Steps: 1422, Runtime: 0.9, Compliance loss 329.177213
+objective, constraint, lambda estimate: 164.588	-2.92478e-07	71.6751
+Total Steps: 1423, Runtime: 0.9, Compliance loss 329.176355
+objective, constraint, lambda estimate: 164.588	-7.79483e-07	71.6051
+Total Steps: 1424, Runtime: 0.9, Compliance loss 329.175668
+objective, constraint, lambda estimate: 164.588	-9.72246e-07	71.5352
+Total Steps: 1425, Runtime: 0.9, Compliance loss 329.175247
+objective, constraint, lambda estimate: 164.588	5.58186e-07	71.5352
+Total Steps: 1426, Runtime: 0.9, Compliance loss 329.175228
+objective, constraint, lambda estimate: 164.587	-2.73429e-07	71.4304
+Total Steps: 1427, Runtime: 0.9, Compliance loss 329.174890
+objective, constraint, lambda estimate: 164.587	1.73657e-08	71.4653
+Total Steps: 1428, Runtime: 0.9, Compliance loss 329.174675
+objective, constraint, lambda estimate: 164.587	2.11908e-09	71.4653
+Total Steps: 1429, Runtime: 0.9, Compliance loss 329.174365
+objective, constraint, lambda estimate: 164.587	-9.09271e-08	71.4653
+Total Steps: 1430, Runtime: 0.9, Compliance loss 329.173987
+objective, constraint, lambda estimate: 164.587	5.62531e-07	71.4653
+Total Steps: 1431, Runtime: 0.9, Compliance loss 329.173656
+objective, constraint, lambda estimate: 164.587	2.12528e-07	71.4653
+Total Steps: 1432, Runtime: 0.9, Compliance loss 329.173007
+objective, constraint, lambda estimate: 164.586	5.54483e-07	71.5352
+Total Steps: 1433, Runtime: 0.9, Compliance loss 329.172217
+objective, constraint, lambda estimate: 164.586	7.75114e-07	71.605
+Total Steps: 1434, Runtime: 0.9, Compliance loss 329.171110
+objective, constraint, lambda estimate: 164.585	-7.65128e-07	71.605
+Total Steps: 1435, Runtime: 0.9, Compliance loss 329.169678
+objective, constraint, lambda estimate: 164.584	4.26016e-08	71.7099
+Total Steps: 1436, Runtime: 0.9, Compliance loss 329.168640
+objective, constraint, lambda estimate: 164.584	-7.47088e-08	71.6749
+Total Steps: 1437, Runtime: 0.9, Compliance loss 329.167752
+objective, constraint, lambda estimate: 164.584	-1.42553e-07	71.57
+Total Steps: 1438, Runtime: 0.9, Compliance loss 329.167294
+objective, constraint, lambda estimate: 164.583	-5.38498e-07	71.57
+Total Steps: 1439, Runtime: 0.9, Compliance loss 329.166713
+objective, constraint, lambda estimate: 164.583	-2.54026e-07	71.605
+Total Steps: 1440, Runtime: 1.0, Compliance loss 329.166217
+objective, constraint, lambda estimate: 164.583	5.36366e-07	71.605
+Total Steps: 1441, Runtime: 1.0, Compliance loss 329.165893
+objective, constraint, lambda estimate: 164.583	-2.01818e-07	71.535
+Total Steps: 1442, Runtime: 1.0, Compliance loss 329.165434
+objective, constraint, lambda estimate: 164.583	7.34924e-07	71.6049
+Total Steps: 1443, Runtime: 1.0, Compliance loss 329.165138
+objective, constraint, lambda estimate: 164.582	6.06993e-07	71.6049
+Total Steps: 1444, Runtime: 0.9, Compliance loss 329.164592
+objective, constraint, lambda estimate: 164.582	-6.8125e-07	71.6049
+Total Steps: 1445, Runtime: 1.0, Compliance loss 329.163763
+objective, constraint, lambda estimate: 164.582	4.3859e-07	71.6749
+Total Steps: 1446, Runtime: 1.1, Compliance loss 329.163200
+objective, constraint, lambda estimate: 164.581	-5.03366e-07	71.5699
+Total Steps: 1447, Runtime: 0.9, Compliance loss 329.162408
+objective, constraint, lambda estimate: 164.581	-6.64389e-07	71.6049
+Total Steps: 1448, Runtime: 0.9, Compliance loss 329.161701
+objective, constraint, lambda estimate: 164.581	-1.82227e-07	71.6049
+Total Steps: 1449, Runtime: 0.8, Compliance loss 329.161220
+objective, constraint, lambda estimate: 164.58	3.36185e-07	71.6049
+Total Steps: 1450, Runtime: 0.8, Compliance loss 329.160803
+objective, constraint, lambda estimate: 164.58	1.9938e-07	71.6049
+Total Steps: 1451, Runtime: 0.9, Compliance loss 329.160267
+objective, constraint, lambda estimate: 164.58	8.20941e-07	71.6049
+Total Steps: 1452, Runtime: 0.8, Compliance loss 329.159940
+objective, constraint, lambda estimate: 164.58	-3.66051e-07	71.535
+Total Steps: 1453, Runtime: 1.0, Compliance loss 329.159390
+objective, constraint, lambda estimate: 164.579	9.04576e-08	71.6049
+Total Steps: 1454, Runtime: 0.9, Compliance loss 329.158998
+objective, constraint, lambda estimate: 164.579	8.50719e-07	71.6049
+Total Steps: 1455, Runtime: 0.8, Compliance loss 329.158596
+objective, constraint, lambda estimate: 164.579	2.45215e-07	71.6049
+Total Steps: 1456, Runtime: 0.9, Compliance loss 329.157847
+objective, constraint, lambda estimate: 164.578	9.43315e-09	71.6748
+Total Steps: 1457, Runtime: 0.9, Compliance loss 329.156973
+objective, constraint, lambda estimate: 164.578	6.86581e-07	71.7798
+Total Steps: 1458, Runtime: 0.9, Compliance loss 329.156054
+objective, constraint, lambda estimate: 164.577	-3.91335e-07	71.7798
+Total Steps: 1459, Runtime: 0.9, Compliance loss 329.154882
+objective, constraint, lambda estimate: 164.577	-6.73076e-07	71.7798
+Total Steps: 1460, Runtime: 0.9, Compliance loss 329.154048
+objective, constraint, lambda estimate: 164.577	-5.68431e-07	71.6748
+Total Steps: 1461, Runtime: 0.9, Compliance loss 329.153674
+objective, constraint, lambda estimate: 164.577	9.98297e-07	71.7448
+Total Steps: 1462, Runtime: 0.9, Compliance loss 329.153444
+objective, constraint, lambda estimate: 164.576	-8.77961e-07	71.6748
+Total Steps: 1463, Runtime: 0.9, Compliance loss 329.152656
+objective, constraint, lambda estimate: 164.576	-4.50746e-07	71.7798
+Total Steps: 1464, Runtime: 0.9, Compliance loss 329.152141
+objective, constraint, lambda estimate: 164.576	-1.12426e-07	71.8148
+Total Steps: 1465, Runtime: 0.8, Compliance loss 329.151595
+objective, constraint, lambda estimate: 164.576	-4.97661e-07	71.7097
+Total Steps: 1466, Runtime: 0.9, Compliance loss 329.151155
+objective, constraint, lambda estimate: 164.575	-1.52622e-07	71.7097
+Total Steps: 1467, Runtime: 0.8, Compliance loss 329.150799
+objective, constraint, lambda estimate: 164.575	-9.90719e-08	71.7097
+Total Steps: 1468, Runtime: 0.8, Compliance loss 329.150323
+objective, constraint, lambda estimate: 164.575	-8.33517e-07	71.7097
+Total Steps: 1469, Runtime: 0.8, Compliance loss 329.149626
+objective, constraint, lambda estimate: 164.575	-5.41479e-07	71.7097
+Total Steps: 1470, Runtime: 0.9, Compliance loss 329.149049
+objective, constraint, lambda estimate: 164.574	-1.6584e-07	71.7448
+Total Steps: 1471, Runtime: 0.9, Compliance loss 329.148351
+objective, constraint, lambda estimate: 164.574	-4.76926e-07	71.7448
+Total Steps: 1472, Runtime: 0.8, Compliance loss 329.147542
+objective, constraint, lambda estimate: 164.573	8.41087e-07	71.8149
+Total Steps: 1473, Runtime: 0.9, Compliance loss 329.146983
+objective, constraint, lambda estimate: 164.573	1.1089e-07	71.7097
+Total Steps: 1474, Runtime: 0.9, Compliance loss 329.146486
+objective, constraint, lambda estimate: 164.573	-5.06291e-07	71.7097
+Total Steps: 1475, Runtime: 0.8, Compliance loss 329.146008
+objective, constraint, lambda estimate: 164.573	-9.27224e-07	71.7097
+Total Steps: 1476, Runtime: 0.9, Compliance loss 329.145604
+objective, constraint, lambda estimate: 164.573	7.77808e-07	71.7097
+Total Steps: 1477, Runtime: 0.8, Compliance loss 329.145674
+objective, constraint, lambda estimate: 164.573	-6.27326e-07	71.6046
+Total Steps: 1478, Runtime: 0.9, Compliance loss 329.145277
+objective, constraint, lambda estimate: 164.573	7.52564e-07	71.6746
+Total Steps: 1479, Runtime: 1.0, Compliance loss 329.145260
+objective, constraint, lambda estimate: 164.572	3.95195e-08	71.6046
+Total Steps: 1480, Runtime: 1.0, Compliance loss 329.144919
+objective, constraint, lambda estimate: 164.572	-8.28214e-07	71.6046
+Total Steps: 1481, Runtime: 0.9, Compliance loss 329.144534
+objective, constraint, lambda estimate: 164.572	8.15169e-07	71.6746
+Total Steps: 1482, Runtime: 0.9, Compliance loss 329.144546
+objective, constraint, lambda estimate: 164.572	9.23181e-07	71.5697
+Total Steps: 1483, Runtime: 0.9, Compliance loss 329.144472
+objective, constraint, lambda estimate: 164.572	2.20255e-07	71.5347
+Total Steps: 1484, Runtime: 0.9, Compliance loss 329.144266
+objective, constraint, lambda estimate: 164.572	-2.23725e-07	71.5347
+Total Steps: 1485, Runtime: 0.9, Compliance loss 329.144080
+objective, constraint, lambda estimate: 164.572	-6.84417e-07	71.5347
+Total Steps: 1486, Runtime: 1.0, Compliance loss 329.143867
+objective, constraint, lambda estimate: 164.572	7.65085e-07	71.6046
+Total Steps: 1487, Runtime: 1.1, Compliance loss 329.143900
+objective, constraint, lambda estimate: 164.572	-4.15835e-07	71.5347
+Total Steps: 1488, Runtime: 1.3, Compliance loss 329.143522
+objective, constraint, lambda estimate: 164.572	2.00814e-07	71.6046
+Total Steps: 1489, Runtime: 1.0, Compliance loss 329.143364
+objective, constraint, lambda estimate: 164.572	9.27281e-08	71.6046
+Total Steps: 1490, Runtime: 0.9, Compliance loss 329.143061
+objective, constraint, lambda estimate: 164.571	-7.37549e-07	71.6046
+Total Steps: 1491, Runtime: 1.0, Compliance loss 329.142612
+objective, constraint, lambda estimate: 164.571	8.27342e-07	71.7095
+Total Steps: 1492, Runtime: 1.0, Compliance loss 329.142467
+objective, constraint, lambda estimate: 164.571	-8.76345e-07	71.5696
+Total Steps: 1493, Runtime: 0.9, Compliance loss 329.141946
+objective, constraint, lambda estimate: 164.571	7.24671e-07	71.6745
+Total Steps: 1494, Runtime: 0.9, Compliance loss 329.141867
+objective, constraint, lambda estimate: 164.571	-7.75432e-07	71.6046
+Total Steps: 1495, Runtime: 0.9, Compliance loss 329.141270
+objective, constraint, lambda estimate: 164.57	1.29473e-07	71.7095
+Total Steps: 1496, Runtime: 0.9, Compliance loss 329.140941
+objective, constraint, lambda estimate: 164.57	1.43383e-07	71.7095
+Total Steps: 1497, Runtime: 0.9, Compliance loss 329.140472
+objective, constraint, lambda estimate: 164.57	5.89688e-07	71.7095
+Total Steps: 1498, Runtime: 0.9, Compliance loss 329.140149
+objective, constraint, lambda estimate: 164.57	-5.10838e-07	71.6046
+Total Steps: 1499, Runtime: 0.9, Compliance loss 329.139782
+mbb-900x300-uniform-to-endr13_voxelfem_optim-OC_900x300_3000_MbbBeamS88_Vol0.3_iter1499.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/mbb-900x300-uniform-to-endr13/.
+objective, constraint, lambda estimate: 164.57	3.70882e-07	71.6745
+Total Steps: 1500, Runtime: 1.0, Compliance loss 329.139672
+objective, constraint, lambda estimate: 164.57	6.59625e-07	71.6745
+Total Steps: 1501, Runtime: 0.9, Compliance loss 329.139445
+objective, constraint, lambda estimate: 164.569	-9.61877e-07	71.6046
+Total Steps: 1502, Runtime: 0.9, Compliance loss 329.138926
+objective, constraint, lambda estimate: 164.569	4.15163e-07	71.6745
+Total Steps: 1503, Runtime: 0.9, Compliance loss 329.138828
+objective, constraint, lambda estimate: 164.569	9.31648e-07	71.6745
+Total Steps: 1504, Runtime: 0.9, Compliance loss 329.138522
+objective, constraint, lambda estimate: 164.569	4.64037e-07	71.6745
+Total Steps: 1505, Runtime: 0.9, Compliance loss 329.137969
+objective, constraint, lambda estimate: 164.569	8.94192e-07	71.7445
+Total Steps: 1506, Runtime: 0.9, Compliance loss 329.137415
+objective, constraint, lambda estimate: 164.568	-4.06905e-08	71.7445
+Total Steps: 1507, Runtime: 0.9, Compliance loss 329.136557
+objective, constraint, lambda estimate: 164.568	8.03607e-07	71.8146
+Total Steps: 1508, Runtime: 0.9, Compliance loss 329.135917
+objective, constraint, lambda estimate: 164.567	-9.5788e-07	71.7445
+Total Steps: 1509, Runtime: 1.0, Compliance loss 329.134844
+objective, constraint, lambda estimate: 164.567	-3.05991e-07	71.8496
+Total Steps: 1510, Runtime: 1.3, Compliance loss 329.134082
+objective, constraint, lambda estimate: 164.567	9.9482e-09	71.8847
+Total Steps: 1511, Runtime: 1.2, Compliance loss 329.133243
+objective, constraint, lambda estimate: 164.566	3.17312e-07	71.8847
+Total Steps: 1512, Runtime: 1.1, Compliance loss 329.132609
+objective, constraint, lambda estimate: 164.566	-2.77511e-08	71.8847
+Total Steps: 1513, Runtime: 0.9, Compliance loss 329.131946
+objective, constraint, lambda estimate: 164.566	1.65594e-07	71.9548
+Total Steps: 1514, Runtime: 0.9, Compliance loss 329.131272
+objective, constraint, lambda estimate: 164.565	-8.23905e-07	71.9548
+Total Steps: 1515, Runtime: 0.9, Compliance loss 329.130373
+objective, constraint, lambda estimate: 164.565	-9.52109e-08	72.0251
+Total Steps: 1516, Runtime: 1.0, Compliance loss 329.129718
+objective, constraint, lambda estimate: 164.565	9.7944e-07	72.0251
+Total Steps: 1517, Runtime: 0.9, Compliance loss 329.129227
+objective, constraint, lambda estimate: 164.564	2.07214e-08	71.9548
+Total Steps: 1518, Runtime: 0.9, Compliance loss 329.128545
+objective, constraint, lambda estimate: 164.564	-6.2297e-07	71.8494
+Total Steps: 1519, Runtime: 0.9, Compliance loss 329.128158
+objective, constraint, lambda estimate: 164.564	1.73463e-07	71.8494
+Total Steps: 1520, Runtime: 0.9, Compliance loss 329.128020
+objective, constraint, lambda estimate: 164.564	7.20781e-07	71.8494
+Total Steps: 1521, Runtime: 0.9, Compliance loss 329.127793
+objective, constraint, lambda estimate: 164.564	7.49037e-07	71.8494
+Total Steps: 1522, Runtime: 0.9, Compliance loss 329.127426
+objective, constraint, lambda estimate: 164.563	1.78713e-08	71.8494
+Total Steps: 1523, Runtime: 0.9, Compliance loss 329.126873
+objective, constraint, lambda estimate: 164.563	-5.66566e-07	71.8845
+Total Steps: 1524, Runtime: 0.9, Compliance loss 329.126250
+objective, constraint, lambda estimate: 164.563	9.02154e-07	71.9899
+Total Steps: 1525, Runtime: 0.9, Compliance loss 329.125823
+objective, constraint, lambda estimate: 164.562	-8.09928e-07	71.8494
+Total Steps: 1526, Runtime: 1.0, Compliance loss 329.124988
+objective, constraint, lambda estimate: 164.562	-8.13446e-07	71.8494
+Total Steps: 1527, Runtime: 0.9, Compliance loss 329.124402
+objective, constraint, lambda estimate: 164.562	-1.54831e-07	71.8845
+Total Steps: 1528, Runtime: 0.9, Compliance loss 329.123593
+objective, constraint, lambda estimate: 164.561	-1.25789e-07	71.8845
+Total Steps: 1529, Runtime: 0.9, Compliance loss 329.122577
+objective, constraint, lambda estimate: 164.561	-3.15404e-07	71.8845
+Total Steps: 1530, Runtime: 0.9, Compliance loss 329.121571
+objective, constraint, lambda estimate: 164.56	-2.7798e-07	71.8845
+Total Steps: 1531, Runtime: 0.9, Compliance loss 329.120645
+objective, constraint, lambda estimate: 164.56	-5.30906e-07	71.8143
+Total Steps: 1532, Runtime: 0.9, Compliance loss 329.120260
+objective, constraint, lambda estimate: 164.56	-4.04293e-08	71.8143
+Total Steps: 1533, Runtime: 1.0, Compliance loss 329.120166
+objective, constraint, lambda estimate: 164.56	2.82653e-07	71.8143
+Total Steps: 1534, Runtime: 0.9, Compliance loss 329.120020
+objective, constraint, lambda estimate: 164.56	2.60102e-07	71.8143
+Total Steps: 1535, Runtime: 0.9, Compliance loss 329.119789
+objective, constraint, lambda estimate: 164.56	-2.16213e-07	71.8143
+Total Steps: 1536, Runtime: 0.9, Compliance loss 329.119454
+objective, constraint, lambda estimate: 164.56	8.24941e-07	71.8845
+Total Steps: 1537, Runtime: 0.9, Compliance loss 329.119294
+objective, constraint, lambda estimate: 164.559	8.91819e-07	71.8845
+Total Steps: 1538, Runtime: 0.9, Compliance loss 329.118947
+objective, constraint, lambda estimate: 164.559	4.29469e-08	71.8845
+Total Steps: 1539, Runtime: 0.9, Compliance loss 329.118426
+objective, constraint, lambda estimate: 164.559	-5.21006e-07	71.9021
+Total Steps: 1540, Runtime: 0.9, Compliance loss 329.117948
+objective, constraint, lambda estimate: 164.559	4.61499e-07	71.9021
+Total Steps: 1541, Runtime: 0.9, Compliance loss 329.117778
+objective, constraint, lambda estimate: 164.559	-7.42472e-07	71.8494
+Total Steps: 1542, Runtime: 1.0, Compliance loss 329.117230
+objective, constraint, lambda estimate: 164.558	5.37688e-07	71.9547
+Total Steps: 1543, Runtime: 1.0, Compliance loss 329.116959
+objective, constraint, lambda estimate: 164.558	3.9827e-07	71.9547
+Total Steps: 1544, Runtime: 0.9, Compliance loss 329.116390
+objective, constraint, lambda estimate: 164.558	-3.06329e-07	71.9547
+Total Steps: 1545, Runtime: 0.9, Compliance loss 329.115686
+objective, constraint, lambda estimate: 164.558	-7.42685e-07	71.9547
+Total Steps: 1546, Runtime: 0.9, Compliance loss 329.115008
+objective, constraint, lambda estimate: 164.557	7.95548e-07	72.0601
+Total Steps: 1547, Runtime: 0.9, Compliance loss 329.114505
+objective, constraint, lambda estimate: 164.557	8.35118e-07	72.0601
+Total Steps: 1548, Runtime: 0.9, Compliance loss 329.113699
+objective, constraint, lambda estimate: 164.556	4.69683e-07	72.0425
+Total Steps: 1549, Runtime: 0.9, Compliance loss 329.112792
+objective, constraint, lambda estimate: 164.556	-8.51672e-07	71.9897
+Total Steps: 1550, Runtime: 0.9, Compliance loss 329.111734
+objective, constraint, lambda estimate: 164.556	7.79436e-07	72.0601
+Total Steps: 1551, Runtime: 0.9, Compliance loss 329.111149
+objective, constraint, lambda estimate: 164.555	-3.7076e-07	71.9897
+Total Steps: 1552, Runtime: 0.9, Compliance loss 329.110142
+objective, constraint, lambda estimate: 164.555	-1.45492e-07	71.9897
+Total Steps: 1553, Runtime: 0.9, Compliance loss 329.109567
+objective, constraint, lambda estimate: 164.554	-3.36545e-07	71.9897
+Total Steps: 1554, Runtime: 0.9, Compliance loss 329.108925
+objective, constraint, lambda estimate: 164.554	8.02429e-07	72.0601
+Total Steps: 1555, Runtime: 0.9, Compliance loss 329.108423
+objective, constraint, lambda estimate: 164.554	-8.35231e-07	71.9546
+Total Steps: 1556, Runtime: 0.9, Compliance loss 329.107632
+objective, constraint, lambda estimate: 164.554	4.63861e-07	72.0601
+Total Steps: 1557, Runtime: 0.9, Compliance loss 329.107217
+objective, constraint, lambda estimate: 164.553	-1.10187e-07	72.0601
+Total Steps: 1558, Runtime: 0.9, Compliance loss 329.106400
+objective, constraint, lambda estimate: 164.553	-7.44912e-08	72.1304
+Total Steps: 1559, Runtime: 0.9, Compliance loss 329.105561
+objective, constraint, lambda estimate: 164.552	1.47154e-07	72.1304
+Total Steps: 1560, Runtime: 0.9, Compliance loss 329.104792
+objective, constraint, lambda estimate: 164.552	8.05077e-07	72.2009
+Total Steps: 1561, Runtime: 0.9, Compliance loss 329.103994
+objective, constraint, lambda estimate: 164.552	-9.25388e-07	72.0952
+Total Steps: 1562, Runtime: 0.9, Compliance loss 329.103038
+objective, constraint, lambda estimate: 164.551	-8.45567e-07	72.1304
+Total Steps: 1563, Runtime: 0.9, Compliance loss 329.102491
+objective, constraint, lambda estimate: 164.551	2.44285e-07	72.1304
+Total Steps: 1564, Runtime: 0.9, Compliance loss 329.102282
+objective, constraint, lambda estimate: 164.551	-3.8486e-07	72.0248
+Total Steps: 1565, Runtime: 0.9, Compliance loss 329.101941
+objective, constraint, lambda estimate: 164.551	7.77167e-08	72.06
+Total Steps: 1566, Runtime: 0.9, Compliance loss 329.101711
+objective, constraint, lambda estimate: 164.551	7.67852e-08	72.06
+Total Steps: 1567, Runtime: 0.9, Compliance loss 329.101352
+objective, constraint, lambda estimate: 164.55	-4.87773e-07	72.06
+Total Steps: 1568, Runtime: 0.8, Compliance loss 329.100831
+objective, constraint, lambda estimate: 164.55	7.41079e-07	72.1304
+Total Steps: 1569, Runtime: 0.9, Compliance loss 329.100477
+objective, constraint, lambda estimate: 164.55	-5.76423e-07	72.06
+Total Steps: 1570, Runtime: 0.9, Compliance loss 329.099708
+objective, constraint, lambda estimate: 164.55	6.25993e-07	72.1304
+Total Steps: 1571, Runtime: 0.9, Compliance loss 329.099335
+objective, constraint, lambda estimate: 164.549	-6.66847e-07	72.0248
+Total Steps: 1572, Runtime: 0.9, Compliance loss 329.098758
+objective, constraint, lambda estimate: 164.549	-3.87648e-07	72.0248
+Total Steps: 1573, Runtime: 0.8, Compliance loss 329.098589
+objective, constraint, lambda estimate: 164.549	2.15824e-07	72.0248
+Total Steps: 1574, Runtime: 0.9, Compliance loss 329.098477
+objective, constraint, lambda estimate: 164.549	9.17727e-07	71.9896
+Total Steps: 1575, Runtime: 0.9, Compliance loss 329.098417
+objective, constraint, lambda estimate: 164.549	-2.25927e-07	71.9192
+Total Steps: 1576, Runtime: 0.9, Compliance loss 329.098066
+objective, constraint, lambda estimate: 164.549	-4.78979e-07	71.9368
+Total Steps: 1577, Runtime: 0.8, Compliance loss 329.097806
+objective, constraint, lambda estimate: 164.549	-2.0914e-07	71.9368
+Total Steps: 1578, Runtime: 0.8, Compliance loss 329.097581
+objective, constraint, lambda estimate: 164.549	-2.26618e-07	71.9368
+Total Steps: 1579, Runtime: 0.9, Compliance loss 329.097238
+objective, constraint, lambda estimate: 164.548	6.24131e-07	71.9895
+Total Steps: 1580, Runtime: 1.0, Compliance loss 329.096913
+objective, constraint, lambda estimate: 164.548	2.65676e-07	71.9895
+Total Steps: 1581, Runtime: 0.9, Compliance loss 329.096280
+objective, constraint, lambda estimate: 164.548	4.75481e-07	72.0422
+Total Steps: 1582, Runtime: 1.0, Compliance loss 329.095605
+objective, constraint, lambda estimate: 164.547	7.32374e-08	72.0422
+Total Steps: 1583, Runtime: 0.9, Compliance loss 329.094747
+objective, constraint, lambda estimate: 164.547	-2.47155e-07	72.0422
+Total Steps: 1584, Runtime: 0.9, Compliance loss 329.093781
+objective, constraint, lambda estimate: 164.546	-1.84817e-07	72.1302
+Total Steps: 1585, Runtime: 0.9, Compliance loss 329.092443
+objective, constraint, lambda estimate: 164.545	-9.59515e-07	72.1654
+Total Steps: 1586, Runtime: 0.9, Compliance loss 329.090894
+objective, constraint, lambda estimate: 164.545	-3.59456e-07	72.2711
+Total Steps: 1587, Runtime: 1.0, Compliance loss 329.089477
+objective, constraint, lambda estimate: 164.544	-8.31168e-07	72.2711
+Total Steps: 1588, Runtime: 0.9, Compliance loss 329.088115
+objective, constraint, lambda estimate: 164.544	-6.5674e-07	72.1653
+Total Steps: 1589, Runtime: 1.0, Compliance loss 329.087590
+objective, constraint, lambda estimate: 164.544	3.89098e-07	72.1653
+Total Steps: 1590, Runtime: 0.9, Compliance loss 329.087307
+objective, constraint, lambda estimate: 164.543	4.77295e-07	72.1477
+Total Steps: 1591, Runtime: 0.9, Compliance loss 329.086809
+objective, constraint, lambda estimate: 164.543	3.09664e-07	72.1477
+Total Steps: 1592, Runtime: 0.9, Compliance loss 329.086176
+objective, constraint, lambda estimate: 164.543	-5.33171e-07	72.1124
+Total Steps: 1593, Runtime: 0.9, Compliance loss 329.085410
+objective, constraint, lambda estimate: 164.542	4.83525e-07	72.1476
+Total Steps: 1594, Runtime: 0.9, Compliance loss 329.084961
+objective, constraint, lambda estimate: 164.542	-2.79503e-08	72.0948
+Total Steps: 1595, Runtime: 1.0, Compliance loss 329.084330
+objective, constraint, lambda estimate: 164.542	-9.73465e-07	72.0244
+Total Steps: 1596, Runtime: 1.0, Compliance loss 329.083836
+objective, constraint, lambda estimate: 164.542	1.37144e-07	72.0244
+Total Steps: 1597, Runtime: 0.9, Compliance loss 329.083875
+objective, constraint, lambda estimate: 164.542	-8.14401e-07	71.9541
+Total Steps: 1598, Runtime: 0.9, Compliance loss 329.083596
+objective, constraint, lambda estimate: 164.542	5.41204e-07	72.0244
+Total Steps: 1599, Runtime: 0.9, Compliance loss 329.083621
+objective, constraint, lambda estimate: 164.542	-5.69495e-07	71.9541
+Total Steps: 1600, Runtime: 1.0, Compliance loss 329.083257
+objective, constraint, lambda estimate: 164.542	3.2563e-07	72.0244
+Total Steps: 1601, Runtime: 0.9, Compliance loss 329.083140
+objective, constraint, lambda estimate: 164.541	5.96575e-07	72.0244
+Total Steps: 1602, Runtime: 0.8, Compliance loss 329.082881
+objective, constraint, lambda estimate: 164.541	1.91823e-07	72.0244
+Total Steps: 1603, Runtime: 0.9, Compliance loss 329.082462
+objective, constraint, lambda estimate: 164.541	-4.8399e-07	72.042
+Total Steps: 1604, Runtime: 0.9, Compliance loss 329.081930
+objective, constraint, lambda estimate: 164.541	4.87405e-07	72.1299
+Total Steps: 1605, Runtime: 0.9, Compliance loss 329.081550
+objective, constraint, lambda estimate: 164.54	-9.78877e-08	72.1299
+Total Steps: 1606, Runtime: 0.9, Compliance loss 329.080852
+objective, constraint, lambda estimate: 164.54	-7.54966e-07	72.1651
+Total Steps: 1607, Runtime: 0.9, Compliance loss 329.080050
+objective, constraint, lambda estimate: 164.54	6.5084e-07	72.2708
+Total Steps: 1608, Runtime: 0.9, Compliance loss 329.079453
+objective, constraint, lambda estimate: 164.539	1.72444e-07	72.2355
+Total Steps: 1609, Runtime: 0.9, Compliance loss 329.078587
+objective, constraint, lambda estimate: 164.539	3.59926e-07	72.2355
+Total Steps: 1610, Runtime: 0.9, Compliance loss 329.077899
+objective, constraint, lambda estimate: 164.539	-4.12075e-07	72.165
+Total Steps: 1611, Runtime: 1.0, Compliance loss 329.077181
+objective, constraint, lambda estimate: 164.538	-8.80644e-07	72.165
+Total Steps: 1612, Runtime: 1.0, Compliance loss 329.076481
+objective, constraint, lambda estimate: 164.538	2.1556e-07	72.165
+Total Steps: 1613, Runtime: 1.0, Compliance loss 329.076137
+objective, constraint, lambda estimate: 164.538	-3.86206e-07	72.0593
+Total Steps: 1614, Runtime: 1.1, Compliance loss 329.075700
+objective, constraint, lambda estimate: 164.538	3.44334e-07	72.0593
+Total Steps: 1615, Runtime: 1.2, Compliance loss 329.075529
+objective, constraint, lambda estimate: 164.538	6.95764e-07	72.0593
+Total Steps: 1616, Runtime: 0.9, Compliance loss 329.075200
+objective, constraint, lambda estimate: 164.537	3.39116e-07	72.0593
+Total Steps: 1617, Runtime: 1.0, Compliance loss 329.074628
+objective, constraint, lambda estimate: 164.537	-1.9347e-08	72.0945
+Total Steps: 1618, Runtime: 1.0, Compliance loss 329.073875
+objective, constraint, lambda estimate: 164.537	8.96073e-07	72.165
+Total Steps: 1619, Runtime: 1.0, Compliance loss 329.073203
+objective, constraint, lambda estimate: 164.536	6.84862e-07	72.165
+Total Steps: 1620, Runtime: 0.9, Compliance loss 329.072293
+objective, constraint, lambda estimate: 164.536	-8.11664e-07	72.0593
+Total Steps: 1621, Runtime: 1.0, Compliance loss 329.071538
+objective, constraint, lambda estimate: 164.536	-9.60999e-07	72.0593
+Total Steps: 1622, Runtime: 0.9, Compliance loss 329.071063
+objective, constraint, lambda estimate: 164.536	4.72311e-07	72.0241
+Total Steps: 1623, Runtime: 1.0, Compliance loss 329.071207
+objective, constraint, lambda estimate: 164.536	5.70144e-08	71.9537
+Total Steps: 1624, Runtime: 1.0, Compliance loss 329.071090
+objective, constraint, lambda estimate: 164.536	1.02353e-07	71.9537
+Total Steps: 1625, Runtime: 1.0, Compliance loss 329.071034
+objective, constraint, lambda estimate: 164.536	4.26541e-07	71.9537
+Total Steps: 1626, Runtime: 0.9, Compliance loss 329.071013
+objective, constraint, lambda estimate: 164.536	9.25116e-07	71.9537
+Total Steps: 1627, Runtime: 0.9, Compliance loss 329.071009
+objective, constraint, lambda estimate: 164.535	-5.66627e-07	71.8835
+Total Steps: 1628, Runtime: 1.0, Compliance loss 329.070707
+objective, constraint, lambda estimate: 164.535	4.02731e-07	71.9537
+Total Steps: 1629, Runtime: 1.0, Compliance loss 329.070743
+objective, constraint, lambda estimate: 164.535	-8.52903e-07	71.8835
+Total Steps: 1630, Runtime: 1.0, Compliance loss 329.070437
+objective, constraint, lambda estimate: 164.535	1.23975e-07	71.9537
+Total Steps: 1631, Runtime: 1.0, Compliance loss 329.070422
+objective, constraint, lambda estimate: 164.535	7.6246e-07	71.9537
+Total Steps: 1632, Runtime: 0.9, Compliance loss 329.070318
+objective, constraint, lambda estimate: 164.535	-5.93748e-07	71.8835
+Total Steps: 1633, Runtime: 0.9, Compliance loss 329.069879
+objective, constraint, lambda estimate: 164.535	9.25285e-07	71.9888
+Total Steps: 1634, Runtime: 0.9, Compliance loss 329.069783
+objective, constraint, lambda estimate: 164.535	3.77647e-07	71.9537
+Total Steps: 1635, Runtime: 0.9, Compliance loss 329.069300
+objective, constraint, lambda estimate: 164.534	5.24152e-07	72.0064
+Total Steps: 1636, Runtime: 0.9, Compliance loss 329.068805
+objective, constraint, lambda estimate: 164.534	4.8992e-07	72.0415
+Total Steps: 1637, Runtime: 0.9, Compliance loss 329.068154
+objective, constraint, lambda estimate: 164.534	-1.97237e-07	71.9888
+Total Steps: 1638, Runtime: 0.9, Compliance loss 329.067408
+objective, constraint, lambda estimate: 164.533	8.12269e-07	72.0943
+Total Steps: 1639, Runtime: 1.0, Compliance loss 329.066666
+objective, constraint, lambda estimate: 164.533	3.2616e-07	72.0943
+Total Steps: 1640, Runtime: 0.9, Compliance loss 329.065640
+objective, constraint, lambda estimate: 164.532	-9.88779e-07	72.0943
+Total Steps: 1641, Runtime: 0.9, Compliance loss 329.064512
+objective, constraint, lambda estimate: 164.532	-7.51163e-07	72.0943
+Total Steps: 1642, Runtime: 0.9, Compliance loss 329.063960
+objective, constraint, lambda estimate: 164.532	4.17526e-07	72.0591
+Total Steps: 1643, Runtime: 0.9, Compliance loss 329.063858
+objective, constraint, lambda estimate: 164.532	4.69028e-07	72.0415
+Total Steps: 1644, Runtime: 0.9, Compliance loss 329.063561
+objective, constraint, lambda estimate: 164.532	-6.25099e-08	72.0415
+Total Steps: 1645, Runtime: 0.9, Compliance loss 329.063150
+objective, constraint, lambda estimate: 164.531	4.18336e-07	72.0943
+Total Steps: 1646, Runtime: 1.1, Compliance loss 329.062865
+objective, constraint, lambda estimate: 164.531	7.33823e-07	72.0943
+Total Steps: 1647, Runtime: 1.0, Compliance loss 329.062585
+objective, constraint, lambda estimate: 164.531	-6.66991e-08	72.0239
+Total Steps: 1648, Runtime: 1.0, Compliance loss 329.062226
+objective, constraint, lambda estimate: 164.531	1.13943e-08	72.0239
+Total Steps: 1649, Runtime: 0.9, Compliance loss 329.062018
+objective, constraint, lambda estimate: 164.531	6.07229e-07	72.0239
+Total Steps: 1650, Runtime: 0.9, Compliance loss 329.061888
+objective, constraint, lambda estimate: 164.531	-2.03814e-07	71.9536
+Total Steps: 1651, Runtime: 1.0, Compliance loss 329.061559
+objective, constraint, lambda estimate: 164.531	-2.82007e-07	71.9536
+Total Steps: 1652, Runtime: 0.9, Compliance loss 329.061305
+objective, constraint, lambda estimate: 164.53	-6.31986e-07	71.9536
+Total Steps: 1653, Runtime: 0.9, Compliance loss 329.060926
+objective, constraint, lambda estimate: 164.53	5.5392e-07	72.0239
+Total Steps: 1654, Runtime: 1.0, Compliance loss 329.060652
+objective, constraint, lambda estimate: 164.53	5.10494e-07	72.0239
+Total Steps: 1655, Runtime: 0.9, Compliance loss 329.060049
+objective, constraint, lambda estimate: 164.53	-2.68998e-07	72.0239
+Total Steps: 1656, Runtime: 1.0, Compliance loss 329.059283
+objective, constraint, lambda estimate: 164.529	4.91238e-07	72.0942
+Total Steps: 1657, Runtime: 1.0, Compliance loss 329.058716
+objective, constraint, lambda estimate: 164.529	-2.71863e-07	72.0239
+Total Steps: 1658, Runtime: 1.0, Compliance loss 329.058137
+objective, constraint, lambda estimate: 164.529	-9.29871e-07	72.0239
+Total Steps: 1659, Runtime: 0.9, Compliance loss 329.057620
+objective, constraint, lambda estimate: 164.529	6.75031e-07	72.1294
+Total Steps: 1660, Runtime: 0.9, Compliance loss 329.057346
+objective, constraint, lambda estimate: 164.528	6.31083e-07	72.1294
+Total Steps: 1661, Runtime: 0.9, Compliance loss 329.056743
+objective, constraint, lambda estimate: 164.528	-9.31629e-07	72.1294
+Total Steps: 1662, Runtime: 0.9, Compliance loss 329.055834
+objective, constraint, lambda estimate: 164.528	-4.69048e-07	72.1646
+Total Steps: 1663, Runtime: 0.9, Compliance loss 329.055305
+objective, constraint, lambda estimate: 164.527	-6.15279e-08	72.1646
+Total Steps: 1664, Runtime: 0.9, Compliance loss 329.054809
+objective, constraint, lambda estimate: 164.527	-6.99976e-07	72.0942
+Total Steps: 1665, Runtime: 0.9, Compliance loss 329.054290
+objective, constraint, lambda estimate: 164.527	-1.16539e-07	72.0942
+Total Steps: 1666, Runtime: 0.9, Compliance loss 329.054097
+objective, constraint, lambda estimate: 164.527	-1.56364e-07	72.0942
+Total Steps: 1667, Runtime: 0.9, Compliance loss 329.053766
+objective, constraint, lambda estimate: 164.527	-9.66713e-07	72.0942
+Total Steps: 1668, Runtime: 0.9, Compliance loss 329.053266
+objective, constraint, lambda estimate: 164.527	5.47356e-07	72.1999
+Total Steps: 1669, Runtime: 0.9, Compliance loss 329.053031
+objective, constraint, lambda estimate: 164.526	4.59151e-07	72.1999
+Total Steps: 1670, Runtime: 0.9, Compliance loss 329.052483
+objective, constraint, lambda estimate: 164.526	-5.28709e-08	72.2351
+Total Steps: 1671, Runtime: 0.9, Compliance loss 329.051784
+objective, constraint, lambda estimate: 164.526	2.62416e-07	72.3056
+Total Steps: 1672, Runtime: 1.0, Compliance loss 329.051153
+objective, constraint, lambda estimate: 164.525	-4.40861e-07	72.3056
+Total Steps: 1673, Runtime: 1.0, Compliance loss 329.050383
+objective, constraint, lambda estimate: 164.525	-8.62e-07	72.235
+Total Steps: 1674, Runtime: 1.0, Compliance loss 329.049881
+objective, constraint, lambda estimate: 164.525	6.47595e-08	72.3056
+Total Steps: 1675, Runtime: 1.0, Compliance loss 329.049478
+objective, constraint, lambda estimate: 164.524	-1.16871e-07	72.3056
+Total Steps: 1676, Runtime: 1.0, Compliance loss 329.048803
+objective, constraint, lambda estimate: 164.524	-4.47446e-07	72.3232
+Total Steps: 1677, Runtime: 0.9, Compliance loss 329.048068
+objective, constraint, lambda estimate: 164.524	8.27209e-08	72.3762
+Total Steps: 1678, Runtime: 1.0, Compliance loss 329.047466
+objective, constraint, lambda estimate: 164.524	5.48312e-07	72.3586
+Total Steps: 1679, Runtime: 1.0, Compliance loss 329.047053
+objective, constraint, lambda estimate: 164.523	-2.12449e-08	72.3056
+Total Steps: 1680, Runtime: 1.0, Compliance loss 329.046582
+objective, constraint, lambda estimate: 164.523	5.97955e-08	72.3056
+Total Steps: 1681, Runtime: 1.0, Compliance loss 329.046179
+objective, constraint, lambda estimate: 164.523	-5.18602e-07	72.3056
+Total Steps: 1682, Runtime: 1.0, Compliance loss 329.045574
+objective, constraint, lambda estimate: 164.522	1.22693e-07	72.3762
+Total Steps: 1683, Runtime: 1.0, Compliance loss 329.044984
+objective, constraint, lambda estimate: 164.522	-4.98136e-07	72.3762
+Total Steps: 1684, Runtime: 0.9, Compliance loss 329.044003
+objective, constraint, lambda estimate: 164.522	9.84724e-07	72.4822
+Total Steps: 1685, Runtime: 0.9, Compliance loss 329.043201
+objective, constraint, lambda estimate: 164.521	9.57752e-07	72.4822
+Total Steps: 1686, Runtime: 0.9, Compliance loss 329.042075
+objective, constraint, lambda estimate: 164.52	1.79653e-07	72.4822
+Total Steps: 1687, Runtime: 0.9, Compliance loss 329.040884
+objective, constraint, lambda estimate: 164.52	-3.9019e-07	72.4822
+Total Steps: 1688, Runtime: 0.9, Compliance loss 329.039891
+objective, constraint, lambda estimate: 164.52	4.03691e-07	72.4822
+Total Steps: 1689, Runtime: 0.9, Compliance loss 329.039275
+objective, constraint, lambda estimate: 164.519	4.86796e-07	72.4469
+Total Steps: 1690, Runtime: 0.9, Compliance loss 329.038707
+objective, constraint, lambda estimate: 164.519	1.01281e-07	72.3762
+Total Steps: 1691, Runtime: 0.9, Compliance loss 329.038323
+objective, constraint, lambda estimate: 164.519	2.69953e-07	72.3762
+Total Steps: 1692, Runtime: 0.9, Compliance loss 329.037999
+objective, constraint, lambda estimate: 164.519	-1.86054e-07	72.3762
+Total Steps: 1693, Runtime: 1.0, Compliance loss 329.037531
+objective, constraint, lambda estimate: 164.519	8.22881e-07	72.4469
+Total Steps: 1694, Runtime: 0.9, Compliance loss 329.037222
+objective, constraint, lambda estimate: 164.518	6.25162e-07	72.4469
+Total Steps: 1695, Runtime: 0.9, Compliance loss 329.036690
+objective, constraint, lambda estimate: 164.518	-1.15818e-07	72.4469
+Total Steps: 1696, Runtime: 0.9, Compliance loss 329.036070
+objective, constraint, lambda estimate: 164.518	5.33522e-07	72.4469
+Total Steps: 1697, Runtime: 1.0, Compliance loss 329.035772
+objective, constraint, lambda estimate: 164.518	-9.32443e-07	72.3408
+Total Steps: 1698, Runtime: 1.0, Compliance loss 329.035294
+objective, constraint, lambda estimate: 164.518	-2.64408e-08	72.3762
+Total Steps: 1699, Runtime: 1.3, Compliance loss 329.035186
+objective, constraint, lambda estimate: 164.518	5.83773e-07	72.3762
+Total Steps: 1700, Runtime: 1.1, Compliance loss 329.035019
+objective, constraint, lambda estimate: 164.517	8.01635e-07	72.3762
+Total Steps: 1701, Runtime: 1.1, Compliance loss 329.034781
+objective, constraint, lambda estimate: 164.517	6.56192e-07	72.3762
+Total Steps: 1702, Runtime: 1.1, Compliance loss 329.034480
+objective, constraint, lambda estimate: 164.517	1.95296e-07	72.3762
+Total Steps: 1703, Runtime: 1.0, Compliance loss 329.034129
+objective, constraint, lambda estimate: 164.517	-4.92532e-07	72.3762
+Total Steps: 1704, Runtime: 0.9, Compliance loss 329.033744
+objective, constraint, lambda estimate: 164.517	8.98434e-07	72.4469
+Total Steps: 1705, Runtime: 1.0, Compliance loss 329.033660
+objective, constraint, lambda estimate: 164.517	-9.93088e-08	72.3408
+Total Steps: 1706, Runtime: 1.0, Compliance loss 329.033257
+objective, constraint, lambda estimate: 164.516	-8.67909e-07	72.3408
+Total Steps: 1707, Runtime: 1.0, Compliance loss 329.032871
+objective, constraint, lambda estimate: 164.516	-5.07071e-07	72.3408
+Total Steps: 1708, Runtime: 0.9, Compliance loss 329.032670
+objective, constraint, lambda estimate: 164.516	-6.54713e-07	72.3408
+Total Steps: 1709, Runtime: 0.9, Compliance loss 329.032342
+objective, constraint, lambda estimate: 164.516	-3.61618e-07	72.3762
+Total Steps: 1710, Runtime: 0.9, Compliance loss 329.032018
+objective, constraint, lambda estimate: 164.516	-9.02682e-07	72.3762
+Total Steps: 1711, Runtime: 0.9, Compliance loss 329.031509
+objective, constraint, lambda estimate: 164.516	1.26745e-07	72.4469
+Total Steps: 1712, Runtime: 1.0, Compliance loss 329.031168
+objective, constraint, lambda estimate: 164.515	-2.74895e-07	72.4469
+Total Steps: 1713, Runtime: 0.9, Compliance loss 329.030569
+objective, constraint, lambda estimate: 164.515	-5.23833e-07	72.4469
+Total Steps: 1714, Runtime: 1.0, Compliance loss 329.030060
+objective, constraint, lambda estimate: 164.515	-5.34229e-07	72.3408
+Total Steps: 1715, Runtime: 1.2, Compliance loss 329.029861
+objective, constraint, lambda estimate: 164.515	4.39922e-07	72.3408
+Total Steps: 1716, Runtime: 0.9, Compliance loss 329.029784
+objective, constraint, lambda estimate: 164.515	-3.2056e-10	72.3055
+Total Steps: 1717, Runtime: 1.0, Compliance loss 329.029445
+objective, constraint, lambda estimate: 164.514	-7.49248e-07	72.3055
+Total Steps: 1718, Runtime: 1.0, Compliance loss 329.028999
+objective, constraint, lambda estimate: 164.514	4.05678e-07	72.3761
+Total Steps: 1719, Runtime: 1.0, Compliance loss 329.028791
+objective, constraint, lambda estimate: 164.514	-4.90638e-08	72.3055
+Total Steps: 1720, Runtime: 1.0, Compliance loss 329.028427
+objective, constraint, lambda estimate: 164.514	7.52491e-07	72.3055
+Total Steps: 1721, Runtime: 0.9, Compliance loss 329.028310
+objective, constraint, lambda estimate: 164.514	-5.11482e-07	72.2525
+Total Steps: 1722, Runtime: 1.2, Compliance loss 329.027810
+objective, constraint, lambda estimate: 164.514	5.21765e-07	72.3408
+Total Steps: 1723, Runtime: 1.1, Compliance loss 329.027541
+objective, constraint, lambda estimate: 164.514	-2.91801e-08	72.3055
+Total Steps: 1724, Runtime: 0.9, Compliance loss 329.027034
+objective, constraint, lambda estimate: 164.513	-6.27757e-07	72.3055
+Total Steps: 1725, Runtime: 0.9, Compliance loss 329.026535
+objective, constraint, lambda estimate: 164.513	9.37817e-07	72.3055
+Total Steps: 1726, Runtime: 0.9, Compliance loss 329.026632
+objective, constraint, lambda estimate: 164.513	-8.26742e-07	72.1996
+Total Steps: 1727, Runtime: 1.0, Compliance loss 329.026233
+objective, constraint, lambda estimate: 164.513	8.44319e-07	72.3055
+Total Steps: 1728, Runtime: 1.0, Compliance loss 329.026281
+objective, constraint, lambda estimate: 164.513	-3.56691e-07	72.2349
+Total Steps: 1729, Runtime: 1.0, Compliance loss 329.025847
+objective, constraint, lambda estimate: 164.513	2.15924e-07	72.3055
+Total Steps: 1730, Runtime: 1.0, Compliance loss 329.025580
+objective, constraint, lambda estimate: 164.513	-2.98384e-07	72.3055
+Total Steps: 1731, Runtime: 0.9, Compliance loss 329.025041
+objective, constraint, lambda estimate: 164.512	1.23822e-07	72.3761
+Total Steps: 1732, Runtime: 1.0, Compliance loss 329.024499
+objective, constraint, lambda estimate: 164.512	9.78946e-07	72.4468
+Total Steps: 1733, Runtime: 1.0, Compliance loss 329.023880
+objective, constraint, lambda estimate: 164.511	3.14205e-07	72.4468
+Total Steps: 1734, Runtime: 0.9, Compliance loss 329.022979
+objective, constraint, lambda estimate: 164.511	6.4438e-07	72.4468
+Total Steps: 1735, Runtime: 0.9, Compliance loss 329.022381
+objective, constraint, lambda estimate: 164.511	-6.5589e-07	72.3407
+Total Steps: 1736, Runtime: 0.9, Compliance loss 329.021701
+objective, constraint, lambda estimate: 164.511	4.61426e-07	72.4468
+Total Steps: 1737, Runtime: 1.0, Compliance loss 329.021183
+objective, constraint, lambda estimate: 164.51	-6.28099e-08	72.4468
+Total Steps: 1738, Runtime: 1.0, Compliance loss 329.020289
+objective, constraint, lambda estimate: 164.51	6.22872e-07	72.5175
+Total Steps: 1739, Runtime: 1.0, Compliance loss 329.019556
+objective, constraint, lambda estimate: 164.509	1.67924e-07	72.5175
+Total Steps: 1740, Runtime: 1.0, Compliance loss 329.018688
+objective, constraint, lambda estimate: 164.509	-4.49215e-07	72.4113
+Total Steps: 1741, Runtime: 1.0, Compliance loss 329.018293
+objective, constraint, lambda estimate: 164.509	-7.23418e-07	72.4113
+Total Steps: 1742, Runtime: 0.9, Compliance loss 329.017943
+objective, constraint, lambda estimate: 164.509	-5.49868e-07	72.4467
+Total Steps: 1743, Runtime: 1.0, Compliance loss 329.017599
+objective, constraint, lambda estimate: 164.509	8.48881e-07	72.5175
+Total Steps: 1744, Runtime: 1.1, Compliance loss 329.017374
+objective, constraint, lambda estimate: 164.508	8.81415e-07	72.5175
+Total Steps: 1745, Runtime: 1.1, Compliance loss 329.016902
+objective, constraint, lambda estimate: 164.508	-2.62369e-07	72.4467
+Total Steps: 1746, Runtime: 1.1, Compliance loss 329.016371
+objective, constraint, lambda estimate: 164.508	5.06227e-07	72.4467
+Total Steps: 1747, Runtime: 1.0, Compliance loss 329.016299
+objective, constraint, lambda estimate: 164.508	-7.45281e-08	72.376
+Total Steps: 1748, Runtime: 1.0, Compliance loss 329.016118
+objective, constraint, lambda estimate: 164.508	-4.74419e-07	72.376
+Total Steps: 1749, Runtime: 0.9, Compliance loss 329.015956
+objective, constraint, lambda estimate: 164.508	-8.81374e-07	72.376
+Total Steps: 1750, Runtime: 1.0, Compliance loss 329.015785
+objective, constraint, lambda estimate: 164.508	8.38272e-07	72.4467
+Total Steps: 1751, Runtime: 1.1, Compliance loss 329.015912
+objective, constraint, lambda estimate: 164.508	-9.12534e-08	72.376
+Total Steps: 1752, Runtime: 1.1, Compliance loss 329.015647
+objective, constraint, lambda estimate: 164.508	-9.86341e-07	72.376
+Total Steps: 1753, Runtime: 1.1, Compliance loss 329.015377
+objective, constraint, lambda estimate: 164.508	2.15069e-07	72.4467
+Total Steps: 1754, Runtime: 1.2, Compliance loss 329.015402
+objective, constraint, lambda estimate: 164.508	8.99992e-07	72.4467
+Total Steps: 1755, Runtime: 1.1, Compliance loss 329.015343
+objective, constraint, lambda estimate: 164.507	-5.86329e-07	72.376
+Total Steps: 1756, Runtime: 1.1, Compliance loss 329.014963
+objective, constraint, lambda estimate: 164.507	7.00992e-07	72.4467
+Total Steps: 1757, Runtime: 1.2, Compliance loss 329.014987
+objective, constraint, lambda estimate: 164.507	-1.05867e-07	72.376
+Total Steps: 1758, Runtime: 1.2, Compliance loss 329.014705
+objective, constraint, lambda estimate: 164.507	-5.21418e-07	72.3936
+Total Steps: 1759, Runtime: 1.2, Compliance loss 329.014450
+objective, constraint, lambda estimate: 164.507	2.60804e-07	72.4467
+Total Steps: 1760, Runtime: 1.1, Compliance loss 329.014333
+objective, constraint, lambda estimate: 164.507	2.37778e-07	72.4467
+Total Steps: 1761, Runtime: 1.1, Compliance loss 329.014056
+objective, constraint, lambda estimate: 164.507	-5.79782e-07	72.4467
+Total Steps: 1762, Runtime: 1.2, Compliance loss 329.013611
+objective, constraint, lambda estimate: 164.507	-4.52227e-08	72.5174
+Total Steps: 1763, Runtime: 1.2, Compliance loss 329.013304
+objective, constraint, lambda estimate: 164.506	-8.7062e-07	72.5174
+Total Steps: 1764, Runtime: 1.1, Compliance loss 329.012737
+objective, constraint, lambda estimate: 164.506	4.18876e-07	72.6237
+Total Steps: 1765, Runtime: 1.0, Compliance loss 329.012416
+objective, constraint, lambda estimate: 164.506	-1.79375e-07	72.6237
+Total Steps: 1766, Runtime: 1.0, Compliance loss 329.011775
+objective, constraint, lambda estimate: 164.506	-3.52545e-07	72.6591
+Total Steps: 1767, Runtime: 1.0, Compliance loss 329.011203
+objective, constraint, lambda estimate: 164.505	-9.33301e-07	72.5882
+Total Steps: 1768, Runtime: 1.0, Compliance loss 329.010798
+objective, constraint, lambda estimate: 164.505	4.4158e-07	72.5882
+Total Steps: 1769, Runtime: 1.0, Compliance loss 329.010825
+objective, constraint, lambda estimate: 164.505	-1.31779e-07	72.5173
+Total Steps: 1770, Runtime: 1.0, Compliance loss 329.010585
+objective, constraint, lambda estimate: 164.505	5.26782e-07	72.5173
+Total Steps: 1771, Runtime: 1.0, Compliance loss 329.010575
+objective, constraint, lambda estimate: 164.505	-4.39481e-07	72.4465
+Total Steps: 1772, Runtime: 1.0, Compliance loss 329.010355
+objective, constraint, lambda estimate: 164.505	-7.01503e-07	72.4465
+Total Steps: 1773, Runtime: 0.9, Compliance loss 329.010249
+objective, constraint, lambda estimate: 164.505	2.02001e-07	72.4465
+Total Steps: 1774, Runtime: 1.0, Compliance loss 329.010340
+objective, constraint, lambda estimate: 164.505	-9.51695e-07	72.3758
+Total Steps: 1775, Runtime: 1.0, Compliance loss 329.010127
+objective, constraint, lambda estimate: 164.505	4.58017e-07	72.4465
+Total Steps: 1776, Runtime: 1.1, Compliance loss 329.010278
+objective, constraint, lambda estimate: 164.505	-4.35212e-07	72.3758
+Total Steps: 1777, Runtime: 1.0, Compliance loss 329.010085
+objective, constraint, lambda estimate: 164.505	5.0709e-07	72.4288
+Total Steps: 1778, Runtime: 1.0, Compliance loss 329.010145
+objective, constraint, lambda estimate: 164.505	-3.5714e-07	72.3758
+Total Steps: 1779, Runtime: 1.0, Compliance loss 329.009925
+objective, constraint, lambda estimate: 164.505	4.70339e-07	72.4288
+Total Steps: 1780, Runtime: 1.0, Compliance loss 329.009926
+objective, constraint, lambda estimate: 164.505	-6.6579e-07	72.3758
+Total Steps: 1781, Runtime: 1.1, Compliance loss 329.009613
+objective, constraint, lambda estimate: 164.505	2.57276e-07	72.4465
+Total Steps: 1782, Runtime: 1.0, Compliance loss 329.009558
+objective, constraint, lambda estimate: 164.505	5.69297e-07	72.4465
+Total Steps: 1783, Runtime: 1.0, Compliance loss 329.009364
+objective, constraint, lambda estimate: 164.505	2.44964e-07	72.4465
+Total Steps: 1784, Runtime: 1.0, Compliance loss 329.009017
+objective, constraint, lambda estimate: 164.504	-8.37715e-07	72.4465
+Total Steps: 1785, Runtime: 1.0, Compliance loss 329.008486
+objective, constraint, lambda estimate: 164.504	5.28559e-07	72.5526
+Total Steps: 1786, Runtime: 1.0, Compliance loss 329.008225
+objective, constraint, lambda estimate: 164.504	2.02726e-07	72.5172
+Total Steps: 1787, Runtime: 1.0, Compliance loss 329.007696
+objective, constraint, lambda estimate: 164.504	6.99294e-07	72.5172
+Total Steps: 1788, Runtime: 0.9, Compliance loss 329.007293
+objective, constraint, lambda estimate: 164.503	-1.13727e-07	72.5172
+Total Steps: 1789, Runtime: 1.0, Compliance loss 329.006514
+objective, constraint, lambda estimate: 164.503	3.02635e-07	72.588
+Total Steps: 1790, Runtime: 1.0, Compliance loss 329.005818
+objective, constraint, lambda estimate: 164.502	-4.09339e-07	72.588
+Total Steps: 1791, Runtime: 1.0, Compliance loss 329.004939
+objective, constraint, lambda estimate: 164.502	7.88875e-07	72.6589
+Total Steps: 1792, Runtime: 1.0, Compliance loss 329.004421
+objective, constraint, lambda estimate: 164.502	-4.41572e-08	72.588
+Total Steps: 1793, Runtime: 1.0, Compliance loss 329.003842
+objective, constraint, lambda estimate: 164.502	5.21198e-07	72.6589
+Total Steps: 1794, Runtime: 1.1, Compliance loss 329.003405
+objective, constraint, lambda estimate: 164.501	-5.68814e-07	72.588
+Total Steps: 1795, Runtime: 1.0, Compliance loss 329.002822
+objective, constraint, lambda estimate: 164.501	4.96669e-07	72.6589
+Total Steps: 1796, Runtime: 1.1, Compliance loss 329.002529
+objective, constraint, lambda estimate: 164.501	4.71718e-07	72.6589
+Total Steps: 1797, Runtime: 1.1, Compliance loss 329.002041
+objective, constraint, lambda estimate: 164.501	7.37672e-08	72.6589
+Total Steps: 1798, Runtime: 1.1, Compliance loss 329.001532
+objective, constraint, lambda estimate: 164.501	-9.80178e-07	72.588
+Total Steps: 1799, Runtime: 1.0, Compliance loss 329.001137
+mbb-900x300-uniform-to-endr13_voxelfem_optim-OC_900x300_3000_MbbBeamS88_Vol0.3_iter1799.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/mbb-900x300-uniform-to-endr13/.
+objective, constraint, lambda estimate: 164.501	6.80356e-09	72.6589
+Total Steps: 1800, Runtime: 1.0, Compliance loss 329.001011
+objective, constraint, lambda estimate: 164.5	3.08024e-07	72.6589
+Total Steps: 1801, Runtime: 1.0, Compliance loss 329.000760
+objective, constraint, lambda estimate: 164.5	4.92153e-07	72.6412
+Total Steps: 1802, Runtime: 1.0, Compliance loss 329.000488
+objective, constraint, lambda estimate: 164.5	1.2608e-07	72.6412
+Total Steps: 1803, Runtime: 1.1, Compliance loss 329.000103
+objective, constraint, lambda estimate: 164.5	6.6708e-07	72.6944
+Total Steps: 1804, Runtime: 1.3, Compliance loss 328.999823
+objective, constraint, lambda estimate: 164.5	8.19053e-07	72.6944
+Total Steps: 1805, Runtime: 1.2, Compliance loss 328.999505
+objective, constraint, lambda estimate: 164.5	-6.31364e-07	72.6235
+Total Steps: 1806, Runtime: 1.2, Compliance loss 328.999018
+objective, constraint, lambda estimate: 164.499	-1.0711e-07	72.6944
+Total Steps: 1807, Runtime: 1.3, Compliance loss 328.998796
+objective, constraint, lambda estimate: 164.499	-4.33914e-07	72.6944
+Total Steps: 1808, Runtime: 1.1, Compliance loss 328.998434
+objective, constraint, lambda estimate: 164.499	-8.09172e-07	72.6944
+Total Steps: 1809, Runtime: 1.0, Compliance loss 328.998083
+objective, constraint, lambda estimate: 164.499	-6.09704e-07	72.6944
+Total Steps: 1810, Runtime: 1.0, Compliance loss 328.997853
+objective, constraint, lambda estimate: 164.499	-7.97684e-07	72.6944
+Total Steps: 1811, Runtime: 1.1, Compliance loss 328.997556
+objective, constraint, lambda estimate: 164.499	-2.83451e-07	72.6944
+Total Steps: 1812, Runtime: 1.0, Compliance loss 328.997383
+objective, constraint, lambda estimate: 164.499	-3.00303e-07	72.6944
+Total Steps: 1813, Runtime: 1.0, Compliance loss 328.997107
+objective, constraint, lambda estimate: 164.498	-8.82279e-07	72.6944
+Total Steps: 1814, Runtime: 1.0, Compliance loss 328.996721
+objective, constraint, lambda estimate: 164.498	2.63382e-07	72.7654
+Total Steps: 1815, Runtime: 1.1, Compliance loss 328.996558
+objective, constraint, lambda estimate: 164.498	3.71057e-07	72.7654
+Total Steps: 1816, Runtime: 1.0, Compliance loss 328.996210
+objective, constraint, lambda estimate: 164.498	-3.35119e-07	72.7654
+Total Steps: 1817, Runtime: 1.0, Compliance loss 328.995707
+objective, constraint, lambda estimate: 164.498	-4.07896e-08	72.7654
+Total Steps: 1818, Runtime: 1.0, Compliance loss 328.995351
+objective, constraint, lambda estimate: 164.497	-5.38244e-07	72.7654
+Total Steps: 1819, Runtime: 1.0, Compliance loss 328.994820
+objective, constraint, lambda estimate: 164.497	2.83303e-07	72.8365
+Total Steps: 1820, Runtime: 1.1, Compliance loss 328.994413
+objective, constraint, lambda estimate: 164.497	3.78002e-07	72.8365
+Total Steps: 1821, Runtime: 1.1, Compliance loss 328.993849
+objective, constraint, lambda estimate: 164.497	-5.94986e-07	72.8365
+Total Steps: 1822, Runtime: 1.0, Compliance loss 328.993079
+objective, constraint, lambda estimate: 164.496	4.64075e-07	72.8365
+Total Steps: 1823, Runtime: 1.0, Compliance loss 328.992732
+objective, constraint, lambda estimate: 164.496	-6.5319e-07	72.7654
+Total Steps: 1824, Runtime: 1.0, Compliance loss 328.992104
+objective, constraint, lambda estimate: 164.496	4.29432e-07	72.8187
+Total Steps: 1825, Runtime: 1.1, Compliance loss 328.991816
+objective, constraint, lambda estimate: 164.496	-4.76739e-08	72.7298
+Total Steps: 1826, Runtime: 1.0, Compliance loss 328.991431
+objective, constraint, lambda estimate: 164.496	-1.28941e-07	72.6943
+Total Steps: 1827, Runtime: 1.0, Compliance loss 328.991199
+objective, constraint, lambda estimate: 164.495	-2.43051e-07	72.6943
+Total Steps: 1828, Runtime: 1.1, Compliance loss 328.990924
+objective, constraint, lambda estimate: 164.495	-5.98833e-07	72.6943
+Total Steps: 1829, Runtime: 1.2, Compliance loss 328.990576
+objective, constraint, lambda estimate: 164.495	-3.61657e-07	72.6943
+Total Steps: 1830, Runtime: 1.3, Compliance loss 328.990318
+objective, constraint, lambda estimate: 164.495	1.81459e-07	72.6943
+Total Steps: 1831, Runtime: 1.0, Compliance loss 328.990108
+objective, constraint, lambda estimate: 164.495	4.26648e-07	72.6943
+Total Steps: 1832, Runtime: 1.0, Compliance loss 328.989859
+objective, constraint, lambda estimate: 164.495	9.16913e-07	72.6943
+Total Steps: 1833, Runtime: 1.0, Compliance loss 328.989696
+objective, constraint, lambda estimate: 164.495	-4.74076e-08	72.5878
+Total Steps: 1834, Runtime: 1.3, Compliance loss 328.989453
+objective, constraint, lambda estimate: 164.495	-6.13438e-07	72.5878
+Total Steps: 1835, Runtime: 1.1, Compliance loss 328.989247
+objective, constraint, lambda estimate: 164.495	3.71778e-08	72.6232
+Total Steps: 1836, Runtime: 1.1, Compliance loss 328.989193
+objective, constraint, lambda estimate: 164.495	4.03662e-07	72.6232
+Total Steps: 1837, Runtime: 1.1, Compliance loss 328.989060
+objective, constraint, lambda estimate: 164.494	4.22344e-07	72.6232
+Total Steps: 1838, Runtime: 1.0, Compliance loss 328.988827
+objective, constraint, lambda estimate: 164.494	-2.98113e-08	72.6232
+Total Steps: 1839, Runtime: 1.0, Compliance loss 328.988457
+objective, constraint, lambda estimate: 164.494	5.73679e-07	72.6765
+Total Steps: 1840, Runtime: 1.2, Compliance loss 328.988141
+objective, constraint, lambda estimate: 164.494	-3.03377e-08	72.6765
+Total Steps: 1841, Runtime: 1.0, Compliance loss 328.987516
+objective, constraint, lambda estimate: 164.493	8.71771e-07	72.7652
+Total Steps: 1842, Runtime: 1.1, Compliance loss 328.986932
+objective, constraint, lambda estimate: 164.493	-1.31723e-07	72.7652
+Total Steps: 1843, Runtime: 1.0, Compliance loss 328.985920
+objective, constraint, lambda estimate: 164.492	-4.62399e-07	72.8184
+Total Steps: 1844, Runtime: 1.1, Compliance loss 328.984998
+objective, constraint, lambda estimate: 164.492	8.40161e-07	72.9073
+Total Steps: 1845, Runtime: 1.1, Compliance loss 328.984309
+objective, constraint, lambda estimate: 164.492	-7.54554e-07	72.8006
+Total Steps: 1846, Runtime: 1.1, Compliance loss 328.983587
+objective, constraint, lambda estimate: 164.492	-8.45899e-07	72.8006
+Total Steps: 1847, Runtime: 1.0, Compliance loss 328.983160
+objective, constraint, lambda estimate: 164.492	5.36013e-07	72.7828
+Total Steps: 1848, Runtime: 1.0, Compliance loss 328.983044
+objective, constraint, lambda estimate: 164.491	-5.56344e-07	72.7295
+Total Steps: 1849, Runtime: 1.1, Compliance loss 328.982510
+objective, constraint, lambda estimate: 164.491	9.95432e-08	72.8006
+Total Steps: 1850, Runtime: 1.1, Compliance loss 328.982176
+objective, constraint, lambda estimate: 164.491	-2.95944e-07	72.8006
+Total Steps: 1851, Runtime: 1.0, Compliance loss 328.981657
+objective, constraint, lambda estimate: 164.491	3.1142e-07	72.8006
+Total Steps: 1852, Runtime: 1.0, Compliance loss 328.981412
+objective, constraint, lambda estimate: 164.491	-5.65744e-07	72.7473
+Total Steps: 1853, Runtime: 1.1, Compliance loss 328.981006
+objective, constraint, lambda estimate: 164.49	-1.25938e-07	72.7473
+Total Steps: 1854, Runtime: 1.1, Compliance loss 328.980896
+objective, constraint, lambda estimate: 164.49	-2.1359e-07	72.694
+Total Steps: 1855, Runtime: 1.1, Compliance loss 328.980785
+objective, constraint, lambda estimate: 164.49	-1.49257e-08	72.694
+Total Steps: 1856, Runtime: 1.0, Compliance loss 328.980700
+objective, constraint, lambda estimate: 164.49	2.61575e-07	72.694
+Total Steps: 1857, Runtime: 1.1, Compliance loss 328.980602
+objective, constraint, lambda estimate: 164.49	5.05352e-07	72.694
+Total Steps: 1858, Runtime: 1.0, Compliance loss 328.980465
+objective, constraint, lambda estimate: 164.49	6.24672e-07	72.694
+Total Steps: 1859, Runtime: 1.1, Compliance loss 328.980263
+objective, constraint, lambda estimate: 164.49	3.98692e-07	72.694
+Total Steps: 1860, Runtime: 1.1, Compliance loss 328.979949
+objective, constraint, lambda estimate: 164.49	-3.69594e-07	72.694
+Total Steps: 1861, Runtime: 1.0, Compliance loss 328.979477
+objective, constraint, lambda estimate: 164.49	4.43573e-07	72.765
+Total Steps: 1862, Runtime: 1.1, Compliance loss 328.979140
+objective, constraint, lambda estimate: 164.489	-1.04969e-07	72.765
+Total Steps: 1863, Runtime: 1.0, Compliance loss 328.978499
+objective, constraint, lambda estimate: 164.489	8.79267e-07	72.8361
+Total Steps: 1864, Runtime: 1.1, Compliance loss 328.978034
+objective, constraint, lambda estimate: 164.489	-4.5739e-07	72.765
+Total Steps: 1865, Runtime: 1.1, Compliance loss 328.977310
+objective, constraint, lambda estimate: 164.488	5.41237e-07	72.8183
+Total Steps: 1866, Runtime: 1.2, Compliance loss 328.976961
+objective, constraint, lambda estimate: 164.488	2.86182e-07	72.8183
+Total Steps: 1867, Runtime: 1.1, Compliance loss 328.976332
+objective, constraint, lambda estimate: 164.488	-4.83343e-07	72.8183
+Total Steps: 1868, Runtime: 1.1, Compliance loss 328.975643
+objective, constraint, lambda estimate: 164.488	-5.18448e-08	72.8183
+Total Steps: 1869, Runtime: 1.0, Compliance loss 328.975227
+objective, constraint, lambda estimate: 164.487	-5.01663e-07	72.7295
+Total Steps: 1870, Runtime: 1.1, Compliance loss 328.974963
+objective, constraint, lambda estimate: 164.487	-9.27857e-07	72.7295
+Total Steps: 1871, Runtime: 1.0, Compliance loss 328.974669
+objective, constraint, lambda estimate: 164.487	-4.21038e-07	72.765
+Total Steps: 1872, Runtime: 1.0, Compliance loss 328.974476
+objective, constraint, lambda estimate: 164.487	-4.42305e-07	72.765
+Total Steps: 1873, Runtime: 1.1, Compliance loss 328.974168
+objective, constraint, lambda estimate: 164.487	-6.45187e-07	72.765
+Total Steps: 1874, Runtime: 1.0, Compliance loss 328.973807
+objective, constraint, lambda estimate: 164.487	-1.97876e-07	72.765
+Total Steps: 1875, Runtime: 1.0, Compliance loss 328.973546
+objective, constraint, lambda estimate: 164.487	-2.30253e-07	72.765
+Total Steps: 1876, Runtime: 1.0, Compliance loss 328.973190
+objective, constraint, lambda estimate: 164.486	-7.1175e-07	72.6939
+Total Steps: 1877, Runtime: 1.2, Compliance loss 328.972917
+objective, constraint, lambda estimate: 164.486	-9.38025e-07	72.6939
+Total Steps: 1878, Runtime: 1.0, Compliance loss 328.972670
+objective, constraint, lambda estimate: 164.486	8.50292e-07	72.765
+Total Steps: 1879, Runtime: 1.1, Compliance loss 328.972681
+objective, constraint, lambda estimate: 164.486	-4.80598e-07	72.6939
+Total Steps: 1880, Runtime: 1.1, Compliance loss 328.972212
+objective, constraint, lambda estimate: 164.486	8.48998e-07	72.765
+Total Steps: 1881, Runtime: 1.1, Compliance loss 328.972165
+objective, constraint, lambda estimate: 164.486	6.1033e-07	72.6584
+Total Steps: 1882, Runtime: 1.1, Compliance loss 328.972080
+objective, constraint, lambda estimate: 164.486	8.10617e-07	72.6584
+Total Steps: 1883, Runtime: 1.0, Compliance loss 328.972057
+objective, constraint, lambda estimate: 164.486	5.76761e-08	72.6229
+Total Steps: 1884, Runtime: 1.1, Compliance loss 328.971892
+objective, constraint, lambda estimate: 164.486	-3.98563e-07	72.6229
+Total Steps: 1885, Runtime: 1.0, Compliance loss 328.971767
+objective, constraint, lambda estimate: 164.486	-6.6985e-07	72.6229
+Total Steps: 1886, Runtime: 1.1, Compliance loss 328.971665
+objective, constraint, lambda estimate: 164.486	-8.18412e-07	72.6229
+Total Steps: 1887, Runtime: 1.0, Compliance loss 328.971575
+objective, constraint, lambda estimate: 164.486	-9.07168e-07	72.6229
+Total Steps: 1888, Runtime: 1.0, Compliance loss 328.971487
+objective, constraint, lambda estimate: 164.486	-9.31653e-07	72.6229
+Total Steps: 1889, Runtime: 1.1, Compliance loss 328.971399
+objective, constraint, lambda estimate: 164.486	-9.23942e-07	72.6229
+Total Steps: 1890, Runtime: 1.1, Compliance loss 328.971304
+objective, constraint, lambda estimate: 164.486	-9.70819e-07	72.6229
+Total Steps: 1891, Runtime: 1.1, Compliance loss 328.971182
+objective, constraint, lambda estimate: 164.486	-5.63216e-07	72.6407
+Total Steps: 1892, Runtime: 1.0, Compliance loss 328.971100
+objective, constraint, lambda estimate: 164.485	-4.28025e-07	72.6407
+Total Steps: 1893, Runtime: 1.1, Compliance loss 328.970940
+objective, constraint, lambda estimate: 164.485	4.96937e-07	72.6762
+Total Steps: 1894, Runtime: 1.1, Compliance loss 328.970837
+objective, constraint, lambda estimate: 164.485	-9.26421e-07	72.623
+Total Steps: 1895, Runtime: 1.1, Compliance loss 328.970308
+objective, constraint, lambda estimate: 164.485	6.01174e-07	72.7294
+Total Steps: 1896, Runtime: 1.2, Compliance loss 328.970087
+objective, constraint, lambda estimate: 164.485	6.90593e-07	72.7294
+Total Steps: 1897, Runtime: 1.0, Compliance loss 328.969495
+objective, constraint, lambda estimate: 164.484	-1.62627e-07	72.7294
+Total Steps: 1898, Runtime: 1.1, Compliance loss 328.968688
+objective, constraint, lambda estimate: 164.484	-3.05812e-07	72.7649
+Total Steps: 1899, Runtime: 1.0, Compliance loss 328.968006
+objective, constraint, lambda estimate: 164.484	-5.23837e-07	72.7649
+Total Steps: 1900, Runtime: 1.0, Compliance loss 328.967422
+objective, constraint, lambda estimate: 164.484	6.74193e-07	72.7649
+Total Steps: 1901, Runtime: 1.0, Compliance loss 328.967356
+objective, constraint, lambda estimate: 164.483	-6.91225e-07	72.6939
+Total Steps: 1902, Runtime: 1.0, Compliance loss 328.966902
+objective, constraint, lambda estimate: 164.483	-4.67308e-07	72.7116
+Total Steps: 1903, Runtime: 1.0, Compliance loss 328.966680
+objective, constraint, lambda estimate: 164.483	-5.35714e-07	72.7116
+Total Steps: 1904, Runtime: 1.0, Compliance loss 328.966372
+objective, constraint, lambda estimate: 164.483	-1.5635e-07	72.7116
+Total Steps: 1905, Runtime: 1.0, Compliance loss 328.966098
+objective, constraint, lambda estimate: 164.483	1.5985e-07	72.7116
+Total Steps: 1906, Runtime: 1.1, Compliance loss 328.965743
+objective, constraint, lambda estimate: 164.483	-3.70575e-07	72.7116
+Total Steps: 1907, Runtime: 1.0, Compliance loss 328.965159
+objective, constraint, lambda estimate: 164.482	7.7705e-08	72.7649
+Total Steps: 1908, Runtime: 1.0, Compliance loss 328.964649
+objective, constraint, lambda estimate: 164.482	-3.38289e-07	72.7649
+Total Steps: 1909, Runtime: 1.0, Compliance loss 328.964004
+objective, constraint, lambda estimate: 164.482	5.17308e-07	72.7649
+Total Steps: 1910, Runtime: 1.0, Compliance loss 328.963754
+objective, constraint, lambda estimate: 164.482	-5.15594e-07	72.6939
+Total Steps: 1911, Runtime: 1.1, Compliance loss 328.963317
+objective, constraint, lambda estimate: 164.482	6.1671e-07	72.6939
+Total Steps: 1912, Runtime: 1.0, Compliance loss 328.963365
+objective, constraint, lambda estimate: 164.482	-5.4795e-07	72.6229
+Total Steps: 1913, Runtime: 1.1, Compliance loss 328.963071
+objective, constraint, lambda estimate: 164.482	9.00082e-07	72.6938
+Total Steps: 1914, Runtime: 1.1, Compliance loss 328.963154
+objective, constraint, lambda estimate: 164.481	-1.20216e-07	72.6229
+Total Steps: 1915, Runtime: 1.0, Compliance loss 328.962879
+objective, constraint, lambda estimate: 164.481	-8.76627e-08	72.6229
+Total Steps: 1916, Runtime: 1.0, Compliance loss 328.962796
+objective, constraint, lambda estimate: 164.481	-5.01138e-07	72.5697
+Total Steps: 1917, Runtime: 1.0, Compliance loss 328.962694
+objective, constraint, lambda estimate: 164.481	5.65084e-07	72.6051
+Total Steps: 1918, Runtime: 1.1, Compliance loss 328.962799
+objective, constraint, lambda estimate: 164.481	-1.15513e-08	72.552
+Total Steps: 1919, Runtime: 1.1, Compliance loss 328.962656
+objective, constraint, lambda estimate: 164.481	-3.49267e-07	72.552
+Total Steps: 1920, Runtime: 1.0, Compliance loss 328.962532
+objective, constraint, lambda estimate: 164.481	-6.06532e-07	72.552
+Total Steps: 1921, Runtime: 1.0, Compliance loss 328.962396
+objective, constraint, lambda estimate: 164.481	-8.93534e-07	72.552
+Total Steps: 1922, Runtime: 1.0, Compliance loss 328.962224
+objective, constraint, lambda estimate: 164.481	9.46162e-07	72.6228
+Total Steps: 1923, Runtime: 1.2, Compliance loss 328.962314
+objective, constraint, lambda estimate: 164.481	-1.14203e-07	72.552
+Total Steps: 1924, Runtime: 1.0, Compliance loss 328.961920
+objective, constraint, lambda estimate: 164.481	8.27091e-07	72.6228
+Total Steps: 1925, Runtime: 1.1, Compliance loss 328.961738
+objective, constraint, lambda estimate: 164.481	8.79675e-07	72.6228
+Total Steps: 1926, Runtime: 1.0, Compliance loss 328.961333
+objective, constraint, lambda estimate: 164.48	4.83124e-07	72.6228
+Total Steps: 1927, Runtime: 1.0, Compliance loss 328.960837
+objective, constraint, lambda estimate: 164.48	-9.5375e-08	72.6228
+Total Steps: 1928, Runtime: 1.0, Compliance loss 328.960324
+objective, constraint, lambda estimate: 164.48	-5.33214e-07	72.5697
+Total Steps: 1929, Runtime: 1.1, Compliance loss 328.960062
+objective, constraint, lambda estimate: 164.48	9.44271e-07	72.6228
+Total Steps: 1930, Runtime: 1.1, Compliance loss 328.960072
+objective, constraint, lambda estimate: 164.48	-5.22441e-07	72.552
+Total Steps: 1931, Runtime: 1.1, Compliance loss 328.959595
+objective, constraint, lambda estimate: 164.48	-5.85385e-08	72.6228
+Total Steps: 1932, Runtime: 1.2, Compliance loss 328.959326
+objective, constraint, lambda estimate: 164.479	-5.79366e-07	72.6228
+Total Steps: 1933, Runtime: 1.1, Compliance loss 328.958838
+objective, constraint, lambda estimate: 164.479	8.25514e-07	72.6938
+Total Steps: 1934, Runtime: 1.1, Compliance loss 328.958622
+objective, constraint, lambda estimate: 164.479	-4.56555e-07	72.5873
+Total Steps: 1935, Runtime: 1.1, Compliance loss 328.958154
+objective, constraint, lambda estimate: 164.479	1.43979e-07	72.6228
+Total Steps: 1936, Runtime: 1.0, Compliance loss 328.957992
+objective, constraint, lambda estimate: 164.479	8.20915e-08	72.6228
+Total Steps: 1937, Runtime: 1.0, Compliance loss 328.957658
+objective, constraint, lambda estimate: 164.479	-8.09093e-07	72.6228
+Total Steps: 1938, Runtime: 1.0, Compliance loss 328.957109
+objective, constraint, lambda estimate: 164.478	8.59912e-07	72.7292
+Total Steps: 1939, Runtime: 1.1, Compliance loss 328.956819
+objective, constraint, lambda estimate: 164.478	7.47042e-07	72.7292
+Total Steps: 1940, Runtime: 1.0, Compliance loss 328.956143
+objective, constraint, lambda estimate: 164.478	-9.02919e-07	72.7292
+Total Steps: 1941, Runtime: 1.1, Compliance loss 328.955133
+objective, constraint, lambda estimate: 164.477	-8.09916e-07	72.7647
+Total Steps: 1942, Runtime: 1.0, Compliance loss 328.954428
+objective, constraint, lambda estimate: 164.477	5.35404e-07	72.8357
+Total Steps: 1943, Runtime: 1.2, Compliance loss 328.953817
+objective, constraint, lambda estimate: 164.476	-6.69644e-07	72.7647
+Total Steps: 1944, Runtime: 1.1, Compliance loss 328.952847
+objective, constraint, lambda estimate: 164.476	4.34676e-07	72.8357
+Total Steps: 1945, Runtime: 1.1, Compliance loss 328.952258
+objective, constraint, lambda estimate: 164.476	6.75646e-07	72.8357
+Total Steps: 1946, Runtime: 1.0, Compliance loss 328.951571
+objective, constraint, lambda estimate: 164.476	1.29207e-07	72.7291
+Total Steps: 1947, Runtime: 1.1, Compliance loss 328.951140
+objective, constraint, lambda estimate: 164.475	7.16819e-08	72.7291
+Total Steps: 1948, Runtime: 1.0, Compliance loss 328.950846
+objective, constraint, lambda estimate: 164.475	-4.36282e-07	72.7291
+Total Steps: 1949, Runtime: 1.0, Compliance loss 328.950440
+objective, constraint, lambda estimate: 164.475	-3.1419e-07	72.7647
+Total Steps: 1950, Runtime: 1.0, Compliance loss 328.950067
+objective, constraint, lambda estimate: 164.475	-4.76692e-07	72.7824
+Total Steps: 1951, Runtime: 1.0, Compliance loss 328.949573
+objective, constraint, lambda estimate: 164.475	-4.10918e-07	72.7824
+Total Steps: 1952, Runtime: 1.0, Compliance loss 328.949058
+objective, constraint, lambda estimate: 164.474	7.82991e-07	72.8357
+Total Steps: 1953, Runtime: 1.0, Compliance loss 328.948574
+objective, constraint, lambda estimate: 164.474	4.1405e-07	72.8357
+Total Steps: 1954, Runtime: 0.9, Compliance loss 328.947703
+objective, constraint, lambda estimate: 164.473	-4.65538e-07	72.8357
+Total Steps: 1955, Runtime: 0.9, Compliance loss 328.946797
+objective, constraint, lambda estimate: 164.473	8.92192e-07	72.8357
+Total Steps: 1956, Runtime: 0.9, Compliance loss 328.946434
+objective, constraint, lambda estimate: 164.473	-9.39517e-07	72.658
+Total Steps: 1957, Runtime: 1.0, Compliance loss 328.946019
+objective, constraint, lambda estimate: 164.473	-6.30661e-07	72.658
+Total Steps: 1958, Runtime: 1.0, Compliance loss 328.946009
+objective, constraint, lambda estimate: 164.473	-2.53959e-09	72.658
+Total Steps: 1959, Runtime: 1.0, Compliance loss 328.946041
+objective, constraint, lambda estimate: 164.473	7.95343e-07	72.658
+Total Steps: 1960, Runtime: 1.0, Compliance loss 328.946091
+objective, constraint, lambda estimate: 164.473	-5.87196e-07	72.5869
+Total Steps: 1961, Runtime: 1.0, Compliance loss 328.945818
+objective, constraint, lambda estimate: 164.473	-4.4011e-07	72.6225
+Total Steps: 1962, Runtime: 1.0, Compliance loss 328.945757
+objective, constraint, lambda estimate: 164.473	-2.54143e-07	72.6225
+Total Steps: 1963, Runtime: 1.0, Compliance loss 328.945692
+objective, constraint, lambda estimate: 164.473	-6.20448e-08	72.6225
+Total Steps: 1964, Runtime: 1.0, Compliance loss 328.945614
+objective, constraint, lambda estimate: 164.473	9.37121e-08	72.6225
+Total Steps: 1965, Runtime: 1.0, Compliance loss 328.945515
+objective, constraint, lambda estimate: 164.473	5.22942e-07	72.6047
+Total Steps: 1966, Runtime: 1.0, Compliance loss 328.945457
+objective, constraint, lambda estimate: 164.473	-6.48152e-07	72.5515
+Total Steps: 1967, Runtime: 1.1, Compliance loss 328.945141
+objective, constraint, lambda estimate: 164.473	4.61327e-07	72.6224
+Total Steps: 1968, Runtime: 1.1, Compliance loss 328.945117
+objective, constraint, lambda estimate: 164.472	4.41654e-07	72.6046
+Total Steps: 1969, Runtime: 1.1, Compliance loss 328.944884
+objective, constraint, lambda estimate: 164.472	-6.81843e-08	72.6046
+Total Steps: 1970, Runtime: 1.0, Compliance loss 328.944534
+objective, constraint, lambda estimate: 164.472	5.47304e-07	72.6578
+Total Steps: 1971, Runtime: 1.1, Compliance loss 328.944305
+objective, constraint, lambda estimate: 164.472	6.53566e-07	72.6578
+Total Steps: 1972, Runtime: 1.0, Compliance loss 328.944007
+objective, constraint, lambda estimate: 164.472	-6.90422e-07	72.5514
+Total Steps: 1973, Runtime: 1.1, Compliance loss 328.943694
+objective, constraint, lambda estimate: 164.472	-4.81397e-07	72.5869
+Total Steps: 1974, Runtime: 1.0, Compliance loss 328.943608
+objective, constraint, lambda estimate: 164.472	-4.48656e-07	72.5869
+Total Steps: 1975, Runtime: 1.0, Compliance loss 328.943479
+objective, constraint, lambda estimate: 164.472	-6.32781e-07	72.5869
+Total Steps: 1976, Runtime: 1.0, Compliance loss 328.943301
+objective, constraint, lambda estimate: 164.472	-5.20034e-07	72.6046
+Total Steps: 1977, Runtime: 1.0, Compliance loss 328.943150
+objective, constraint, lambda estimate: 164.472	9.20604e-07	72.6578
+Total Steps: 1978, Runtime: 1.1, Compliance loss 328.943178
+objective, constraint, lambda estimate: 164.471	-5.30676e-07	72.5869
+Total Steps: 1979, Runtime: 1.1, Compliance loss 328.942775
+objective, constraint, lambda estimate: 164.471	1.97228e-07	72.6578
+Total Steps: 1980, Runtime: 1.1, Compliance loss 328.942682
+objective, constraint, lambda estimate: 164.471	3.99963e-07	72.6578
+Total Steps: 1981, Runtime: 1.0, Compliance loss 328.942514
+objective, constraint, lambda estimate: 164.471	5.22691e-07	72.6578
+Total Steps: 1982, Runtime: 1.0, Compliance loss 328.942348
+objective, constraint, lambda estimate: 164.471	-6.09471e-07	72.5869
+Total Steps: 1983, Runtime: 1.1, Compliance loss 328.942048
+objective, constraint, lambda estimate: 164.471	-2.81947e-07	72.5869
+Total Steps: 1984, Runtime: 1.1, Compliance loss 328.942008
+objective, constraint, lambda estimate: 164.471	3.06352e-07	72.5869
+Total Steps: 1985, Runtime: 1.0, Compliance loss 328.942012
+objective, constraint, lambda estimate: 164.471	5.03907e-07	72.5692
+Total Steps: 1986, Runtime: 1.0, Compliance loss 328.941964
+objective, constraint, lambda estimate: 164.471	-9.46529e-07	72.4806
+Total Steps: 1987, Runtime: 1.1, Compliance loss 328.941707
+objective, constraint, lambda estimate: 164.471	-7.8626e-07	72.516
+Total Steps: 1988, Runtime: 1.1, Compliance loss 328.941677
+objective, constraint, lambda estimate: 164.471	-5.51764e-07	72.516
+Total Steps: 1989, Runtime: 1.0, Compliance loss 328.941650
+objective, constraint, lambda estimate: 164.471	-2.84591e-07	72.516
+Total Steps: 1990, Runtime: 1.0, Compliance loss 328.941618
+objective, constraint, lambda estimate: 164.471	-2.79227e-08	72.516
+Total Steps: 1991, Runtime: 1.0, Compliance loss 328.941575
+objective, constraint, lambda estimate: 164.471	1.76937e-07	72.516
+Total Steps: 1992, Runtime: 1.0, Compliance loss 328.941514
+objective, constraint, lambda estimate: 164.471	2.95198e-07	72.516
+Total Steps: 1993, Runtime: 1.1, Compliance loss 328.941428
+objective, constraint, lambda estimate: 164.471	2.94249e-07	72.516
+Total Steps: 1994, Runtime: 1.0, Compliance loss 328.941312
+objective, constraint, lambda estimate: 164.471	1.7324e-07	72.516
+Total Steps: 1995, Runtime: 1.1, Compliance loss 328.941164
+objective, constraint, lambda estimate: 164.47	-1.04115e-07	72.516
+Total Steps: 1996, Runtime: 1.1, Compliance loss 328.940977
+objective, constraint, lambda estimate: 164.47	-5.87528e-07	72.516
+Total Steps: 1997, Runtime: 1.1, Compliance loss 328.940738
+objective, constraint, lambda estimate: 164.47	-6.32884e-07	72.516
+Total Steps: 1998, Runtime: 1.0, Compliance loss 328.940558
+objective, constraint, lambda estimate: 164.47	-3.08479e-07	72.516
+Total Steps: 1999, Runtime: 1.0, Compliance loss 328.940410
+objective, constraint, lambda estimate: 164.47	-4.61795e-07	72.516
+Total Steps: 2000, Runtime: 1.0, Compliance loss 328.940134
+objective, constraint, lambda estimate: 164.47	4.41955e-07	72.5692
+Total Steps: 2001, Runtime: 1.1, Compliance loss 328.939939
+objective, constraint, lambda estimate: 164.47	2.78461e-07	72.5692
+Total Steps: 2002, Runtime: 1.0, Compliance loss 328.939505
+objective, constraint, lambda estimate: 164.47	7.18718e-07	72.6223
+Total Steps: 2003, Runtime: 1.1, Compliance loss 328.939072
+objective, constraint, lambda estimate: 164.469	6.19557e-07	72.6223
+Total Steps: 2004, Runtime: 1.0, Compliance loss 328.938546
+objective, constraint, lambda estimate: 164.469	-7.87969e-07	72.5514
+Total Steps: 2005, Runtime: 1.1, Compliance loss 328.937913
+objective, constraint, lambda estimate: 164.469	3.24856e-07	72.6578
+Total Steps: 2006, Runtime: 1.1, Compliance loss 328.937523
+objective, constraint, lambda estimate: 164.468	-3.94946e-07	72.6578
+Total Steps: 2007, Runtime: 1.0, Compliance loss 328.936729
+objective, constraint, lambda estimate: 164.468	5.51748e-07	72.7464
+Total Steps: 2008, Runtime: 1.1, Compliance loss 328.936101
+objective, constraint, lambda estimate: 164.468	-4.48368e-07	72.6931
+Total Steps: 2009, Runtime: 1.1, Compliance loss 328.935255
+objective, constraint, lambda estimate: 164.467	-8.6624e-07	72.6931
+Total Steps: 2010, Runtime: 1.0, Compliance loss 328.934520
+objective, constraint, lambda estimate: 164.467	9.3109e-07	72.7641
+Total Steps: 2011, Runtime: 1.1, Compliance loss 328.934019
+objective, constraint, lambda estimate: 164.467	6.86503e-07	72.7641
+Total Steps: 2012, Runtime: 1.1, Compliance loss 328.933043
+objective, constraint, lambda estimate: 164.466	-9.09939e-07	72.7641
+Total Steps: 2013, Runtime: 1.0, Compliance loss 328.931832
+objective, constraint, lambda estimate: 164.465	-2.82926e-07	72.8708
+Total Steps: 2014, Runtime: 1.1, Compliance loss 328.930914
+objective, constraint, lambda estimate: 164.465	-7.22218e-07	72.7641
+Total Steps: 2015, Runtime: 1.2, Compliance loss 328.930342
+objective, constraint, lambda estimate: 164.465	9.68387e-07	72.7641
+Total Steps: 2016, Runtime: 1.1, Compliance loss 328.930163
+objective, constraint, lambda estimate: 164.465	-5.32486e-08	72.6931
+Total Steps: 2017, Runtime: 1.1, Compliance loss 328.929570
+objective, constraint, lambda estimate: 164.465	-8.03178e-07	72.6931
+Total Steps: 2018, Runtime: 1.1, Compliance loss 328.929048
+objective, constraint, lambda estimate: 164.465	4.18731e-07	72.6931
+Total Steps: 2019, Runtime: 1.1, Compliance loss 328.929076
+objective, constraint, lambda estimate: 164.464	-5.54789e-08	72.6221
+Total Steps: 2020, Runtime: 1.1, Compliance loss 328.928930
+objective, constraint, lambda estimate: 164.464	-1.63716e-07	72.6221
+Total Steps: 2021, Runtime: 1.0, Compliance loss 328.928837
+objective, constraint, lambda estimate: 164.464	-4.77517e-08	72.6221
+Total Steps: 2022, Runtime: 1.0, Compliance loss 328.928776
+objective, constraint, lambda estimate: 164.464	9.68385e-07	72.6221
+Total Steps: 2023, Runtime: 1.0, Compliance loss 328.928864
+objective, constraint, lambda estimate: 164.464	-9.77649e-07	72.5157
+Total Steps: 2024, Runtime: 1.1, Compliance loss 328.928525
+objective, constraint, lambda estimate: 164.464	9.64207e-07	72.622
+Total Steps: 2025, Runtime: 1.2, Compliance loss 328.928738
+objective, constraint, lambda estimate: 164.464	-7.54073e-07	72.5157
+Total Steps: 2026, Runtime: 1.1, Compliance loss 328.928406
+objective, constraint, lambda estimate: 164.464	-4.76903e-07	72.5689
+Total Steps: 2027, Runtime: 1.1, Compliance loss 328.928343
+objective, constraint, lambda estimate: 164.464	-3.43529e-07	72.5689
+Total Steps: 2028, Runtime: 1.6, Compliance loss 328.928233
+objective, constraint, lambda estimate: 164.464	-4.09215e-07	72.5689
+Total Steps: 2029, Runtime: 1.6, Compliance loss 328.928058
+objective, constraint, lambda estimate: 164.464	8.5998e-07	72.622
+Total Steps: 2030, Runtime: 1.4, Compliance loss 328.928032
+objective, constraint, lambda estimate: 164.464	-8.62405e-07	72.5511
+Total Steps: 2031, Runtime: 1.1, Compliance loss 328.927514
+objective, constraint, lambda estimate: 164.464	3.37015e-07	72.6575
+Total Steps: 2032, Runtime: 1.1, Compliance loss 328.927347
+objective, constraint, lambda estimate: 164.463	2.52642e-07	72.6575
+Total Steps: 2033, Runtime: 1.0, Compliance loss 328.926906
+objective, constraint, lambda estimate: 164.463	1.01179e-08	72.6929
+Total Steps: 2034, Runtime: 1.2, Compliance loss 328.926345
+objective, constraint, lambda estimate: 164.463	4.53189e-07	72.7639
+Total Steps: 2035, Runtime: 1.4, Compliance loss 328.925785
+objective, constraint, lambda estimate: 164.462	-4.6363e-07	72.7816
+Total Steps: 2036, Runtime: 1.3, Compliance loss 328.924953
+objective, constraint, lambda estimate: 164.462	7.94138e-07	72.8705
+Total Steps: 2037, Runtime: 1.2, Compliance loss 328.924488
+objective, constraint, lambda estimate: 164.462	-7.388e-07	72.7283
+Total Steps: 2038, Runtime: 1.1, Compliance loss 328.923903
+objective, constraint, lambda estimate: 164.462	4.9307e-07	72.7283
+Total Steps: 2039, Runtime: 1.1, Compliance loss 328.923905
+objective, constraint, lambda estimate: 164.462	7.12939e-07	72.6927
+Total Steps: 2040, Runtime: 1.1, Compliance loss 328.923762
+objective, constraint, lambda estimate: 164.462	7.33827e-07	72.6927
+Total Steps: 2041, Runtime: 1.1, Compliance loss 328.923562
+objective, constraint, lambda estimate: 164.462	4.01492e-07	72.6927
+Total Steps: 2042, Runtime: 1.0, Compliance loss 328.923280
+objective, constraint, lambda estimate: 164.461	-3.70499e-07	72.6927
+Total Steps: 2043, Runtime: 1.0, Compliance loss 328.922903
+objective, constraint, lambda estimate: 164.461	6.50597e-07	72.7638
+Total Steps: 2044, Runtime: 1.1, Compliance loss 328.922756
+objective, constraint, lambda estimate: 164.461	9.00208e-07	72.7638
+Total Steps: 2045, Runtime: 1.0, Compliance loss 328.922470
+objective, constraint, lambda estimate: 164.461	5.47851e-07	72.746
+Total Steps: 2046, Runtime: 1.0, Compliance loss 328.922091
+objective, constraint, lambda estimate: 164.461	-3.76549e-07	72.6573
+Total Steps: 2047, Runtime: 1.0, Compliance loss 328.921744
+objective, constraint, lambda estimate: 164.461	-8.98956e-07	72.6573
+Total Steps: 2048, Runtime: 1.0, Compliance loss 328.921434
+objective, constraint, lambda estimate: 164.461	-5.34284e-07	72.6928
+Total Steps: 2049, Runtime: 1.0, Compliance loss 328.921206
+objective, constraint, lambda estimate: 164.46	-6.68351e-07	72.6928
+Total Steps: 2050, Runtime: 1.0, Compliance loss 328.920870
+objective, constraint, lambda estimate: 164.46	-7.55313e-07	72.6928
+Total Steps: 2051, Runtime: 1.0, Compliance loss 328.920572
+objective, constraint, lambda estimate: 164.46	-7.6412e-07	72.6218
+Total Steps: 2052, Runtime: 1.1, Compliance loss 328.920516
+objective, constraint, lambda estimate: 164.46	-2.76689e-07	72.6218
+Total Steps: 2053, Runtime: 1.2, Compliance loss 328.920550
+objective, constraint, lambda estimate: 164.46	3.77648e-07	72.6218
+Total Steps: 2054, Runtime: 1.3, Compliance loss 328.920608
+objective, constraint, lambda estimate: 164.46	-5.2247e-07	72.5686
+Total Steps: 2055, Runtime: 1.2, Compliance loss 328.920441
+objective, constraint, lambda estimate: 164.46	6.15196e-07	72.6218
+Total Steps: 2056, Runtime: 1.1, Compliance loss 328.920571
+objective, constraint, lambda estimate: 164.46	-4.86728e-07	72.5509
+Total Steps: 2057, Runtime: 1.1, Compliance loss 328.920375
+objective, constraint, lambda estimate: 164.46	4.62035e-07	72.604
+Total Steps: 2058, Runtime: 1.1, Compliance loss 328.920475
+objective, constraint, lambda estimate: 164.46	-2.61443e-07	72.5509
+Total Steps: 2059, Runtime: 1.3, Compliance loss 328.920330
+objective, constraint, lambda estimate: 164.46	-7.00944e-07	72.5509
+Total Steps: 2060, Runtime: 1.4, Compliance loss 328.920222
+objective, constraint, lambda estimate: 164.46	-7.31237e-07	72.5509
+Total Steps: 2061, Runtime: 1.1, Compliance loss 328.920167
+objective, constraint, lambda estimate: 164.46	-3.75205e-07	72.5509
+Total Steps: 2062, Runtime: 1.0, Compliance loss 328.920160
+objective, constraint, lambda estimate: 164.46	-3.85399e-08	72.5509
+Total Steps: 2063, Runtime: 1.1, Compliance loss 328.920129
+objective, constraint, lambda estimate: 164.46	2.09586e-07	72.5509
+Total Steps: 2064, Runtime: 1.1, Compliance loss 328.920055
+objective, constraint, lambda estimate: 164.46	2.84971e-07	72.5509
+Total Steps: 2065, Runtime: 1.5, Compliance loss 328.919915
+objective, constraint, lambda estimate: 164.46	6.501e-08	72.5509
+Total Steps: 2066, Runtime: 1.4, Compliance loss 328.919674
+objective, constraint, lambda estimate: 164.46	-6.2165e-07	72.5509
+Total Steps: 2067, Runtime: 1.2, Compliance loss 328.919282
+objective, constraint, lambda estimate: 164.46	2.43628e-07	72.6218
+Total Steps: 2068, Runtime: 1.4, Compliance loss 328.919006
+objective, constraint, lambda estimate: 164.459	-1.96545e-07	72.6218
+Total Steps: 2069, Runtime: 1.3, Compliance loss 328.918396
+objective, constraint, lambda estimate: 164.459	3.02508e-07	72.6927
+Total Steps: 2070, Runtime: 1.2, Compliance loss 328.917761
+objective, constraint, lambda estimate: 164.459	3.17795e-07	72.6927
+Total Steps: 2071, Runtime: 1.1, Compliance loss 328.917052
+objective, constraint, lambda estimate: 164.458	-4.60197e-07	72.6217
+Total Steps: 2072, Runtime: 1.1, Compliance loss 328.916435
+objective, constraint, lambda estimate: 164.458	-8.55801e-07	72.6217
+Total Steps: 2073, Runtime: 1.0, Compliance loss 328.915944
+objective, constraint, lambda estimate: 164.458	9.33161e-07	72.6217
+Total Steps: 2074, Runtime: 1.1, Compliance loss 328.916158
+objective, constraint, lambda estimate: 164.458	-7.30229e-07	72.5154
+Total Steps: 2075, Runtime: 1.1, Compliance loss 328.915865
+objective, constraint, lambda estimate: 164.458	-8.76589e-07	72.5508
+Total Steps: 2076, Runtime: 1.1, Compliance loss 328.915784
+objective, constraint, lambda estimate: 164.458	-4.86193e-07	72.5685
+Total Steps: 2077, Runtime: 1.1, Compliance loss 328.915769
+objective, constraint, lambda estimate: 164.458	-2.51675e-07	72.5685
+Total Steps: 2078, Runtime: 1.0, Compliance loss 328.915719
+objective, constraint, lambda estimate: 164.458	-1.92643e-07	72.5685
+Total Steps: 2079, Runtime: 1.0, Compliance loss 328.915627
+objective, constraint, lambda estimate: 164.458	-3.52546e-07	72.5685
+Total Steps: 2080, Runtime: 1.0, Compliance loss 328.915483
+objective, constraint, lambda estimate: 164.458	8.79007e-07	72.6217
+Total Steps: 2081, Runtime: 1.0, Compliance loss 328.915514
+objective, constraint, lambda estimate: 164.458	-7.24136e-07	72.5508
+Total Steps: 2082, Runtime: 1.0, Compliance loss 328.915100
+objective, constraint, lambda estimate: 164.458	7.95438e-07	72.6571
+Total Steps: 2083, Runtime: 1.1, Compliance loss 328.915098
+objective, constraint, lambda estimate: 164.457	2.08285e-07	72.6217
+Total Steps: 2084, Runtime: 1.0, Compliance loss 328.914740
+objective, constraint, lambda estimate: 164.457	-5.08901e-07	72.6394
+Total Steps: 2085, Runtime: 1.1, Compliance loss 328.914306
+objective, constraint, lambda estimate: 164.457	7.2119e-07	72.7281
+Total Steps: 2086, Runtime: 1.1, Compliance loss 328.914097
+objective, constraint, lambda estimate: 164.457	9.66736e-07	72.7281
+Total Steps: 2087, Runtime: 1.0, Compliance loss 328.913740
+objective, constraint, lambda estimate: 164.457	4.79619e-07	72.6926
+Total Steps: 2088, Runtime: 1.1, Compliance loss 328.913385
+objective, constraint, lambda estimate: 164.457	3.31943e-09	72.6217
+Total Steps: 2089, Runtime: 1.1, Compliance loss 328.913209
+objective, constraint, lambda estimate: 164.457	-4.40599e-07	72.6217
+Total Steps: 2090, Runtime: 1.1, Compliance loss 328.913018
+objective, constraint, lambda estimate: 164.456	-4.69287e-07	72.6394
+Total Steps: 2091, Runtime: 1.1, Compliance loss 328.912864
+objective, constraint, lambda estimate: 164.456	8.17214e-07	72.6926
+Total Steps: 2092, Runtime: 1.1, Compliance loss 328.912870
+objective, constraint, lambda estimate: 164.456	-8.72534e-07	72.6217
+Total Steps: 2093, Runtime: 1.2, Compliance loss 328.912408
+objective, constraint, lambda estimate: 164.456	5.20994e-07	72.7281
+Total Steps: 2094, Runtime: 1.1, Compliance loss 328.912349
+objective, constraint, lambda estimate: 164.456	8.05898e-07	72.7281
+Total Steps: 2095, Runtime: 1.0, Compliance loss 328.912074
+objective, constraint, lambda estimate: 164.456	7.41432e-08	72.7281
+Total Steps: 2096, Runtime: 1.0, Compliance loss 328.911587
+objective, constraint, lambda estimate: 164.456	-5.95966e-07	72.7636
+Total Steps: 2097, Runtime: 1.0, Compliance loss 328.911034
+objective, constraint, lambda estimate: 164.455	8.35359e-07	72.8701
+Total Steps: 2098, Runtime: 1.1, Compliance loss 328.910703
+objective, constraint, lambda estimate: 164.455	2.34784e-07	72.8701
+Total Steps: 2099, Runtime: 1.0, Compliance loss 328.909986
+mbb-900x300-uniform-to-endr13_voxelfem_optim-OC_900x300_3000_MbbBeamS88_Vol0.3_iter2099.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/mbb-900x300-uniform-to-endr13/.
+objective, constraint, lambda estimate: 164.455	-4.08301e-07	72.9234
+Total Steps: 2100, Runtime: 1.0, Compliance loss 328.909175
+objective, constraint, lambda estimate: 164.454	5.89759e-08	72.9768
+Total Steps: 2101, Runtime: 1.1, Compliance loss 328.908507
+objective, constraint, lambda estimate: 164.454	-4.81226e-09	72.9768
+Total Steps: 2102, Runtime: 1.0, Compliance loss 328.907794
+objective, constraint, lambda estimate: 164.454	-3.79218e-07	72.9768
+Total Steps: 2103, Runtime: 1.0, Compliance loss 328.907067
+objective, constraint, lambda estimate: 164.453	6.51979e-07	73.0481
+Total Steps: 2104, Runtime: 1.2, Compliance loss 328.906554
+objective, constraint, lambda estimate: 164.453	-8.39599e-07	72.9412
+Total Steps: 2105, Runtime: 1.1, Compliance loss 328.905898
+objective, constraint, lambda estimate: 164.453	1.86314e-07	72.9768
+Total Steps: 2106, Runtime: 1.0, Compliance loss 328.905766
+objective, constraint, lambda estimate: 164.453	-6.52799e-07	72.8699
+Total Steps: 2107, Runtime: 1.1, Compliance loss 328.905500
+objective, constraint, lambda estimate: 164.453	-7.67819e-07	72.8699
+Total Steps: 2108, Runtime: 1.0, Compliance loss 328.905345
+objective, constraint, lambda estimate: 164.453	-5.28939e-07	72.8699
+Total Steps: 2109, Runtime: 1.0, Compliance loss 328.905237
+objective, constraint, lambda estimate: 164.453	4.85355e-07	72.8699
+Total Steps: 2110, Runtime: 1.0, Compliance loss 328.905245
+objective, constraint, lambda estimate: 164.453	5.82416e-07	72.8343
+Total Steps: 2111, Runtime: 1.0, Compliance loss 328.905093
+objective, constraint, lambda estimate: 164.452	7.37033e-07	72.8343
+Total Steps: 2112, Runtime: 0.9, Compliance loss 328.904890
+objective, constraint, lambda estimate: 164.452	5.5136e-07	72.8343
+Total Steps: 2113, Runtime: 0.9, Compliance loss 328.904539
+objective, constraint, lambda estimate: 164.452	-1.13902e-07	72.8343
+Total Steps: 2114, Runtime: 1.0, Compliance loss 328.903963
+objective, constraint, lambda estimate: 164.452	8.15314e-07	72.9055
+Total Steps: 2115, Runtime: 1.0, Compliance loss 328.903375
+objective, constraint, lambda estimate: 164.451	4.58168e-07	72.8877
+Total Steps: 2116, Runtime: 1.1, Compliance loss 328.902490
+objective, constraint, lambda estimate: 164.451	-3.85773e-07	72.8877
+Total Steps: 2117, Runtime: 1.0, Compliance loss 328.901518
+objective, constraint, lambda estimate: 164.45	5.36578e-07	72.9411
+Total Steps: 2118, Runtime: 1.1, Compliance loss 328.900915
+objective, constraint, lambda estimate: 164.45	-6.3575e-07	72.8343
+Total Steps: 2119, Runtime: 1.1, Compliance loss 328.900474
+objective, constraint, lambda estimate: 164.45	-8.46316e-07	72.8699
+Total Steps: 2120, Runtime: 1.0, Compliance loss 328.900120
+objective, constraint, lambda estimate: 164.45	5.77729e-07	72.9411
+Total Steps: 2121, Runtime: 1.1, Compliance loss 328.899946
+objective, constraint, lambda estimate: 164.45	-6.81653e-07	72.8699
+Total Steps: 2122, Runtime: 1.0, Compliance loss 328.899380
+objective, constraint, lambda estimate: 164.45	-1.45071e-07	72.8699
+Total Steps: 2123, Runtime: 1.0, Compliance loss 328.899162
+objective, constraint, lambda estimate: 164.449	-1.91239e-07	72.8699
+Total Steps: 2124, Runtime: 1.1, Compliance loss 328.898715
+objective, constraint, lambda estimate: 164.449	5.81173e-07	72.9233
+Total Steps: 2125, Runtime: 1.1, Compliance loss 328.898169
+objective, constraint, lambda estimate: 164.449	-5.29141e-09	72.9233
+Total Steps: 2126, Runtime: 1.0, Compliance loss 328.897206
+objective, constraint, lambda estimate: 164.448	6.38207e-07	72.9767
+Total Steps: 2127, Runtime: 1.1, Compliance loss 328.896411
+objective, constraint, lambda estimate: 164.448	3.1679e-07	72.9767
+Total Steps: 2128, Runtime: 1.0, Compliance loss 328.895431
+objective, constraint, lambda estimate: 164.447	5.05435e-07	72.9767
+Total Steps: 2129, Runtime: 1.0, Compliance loss 328.894744
+objective, constraint, lambda estimate: 164.447	2.9833e-07	72.9767
+Total Steps: 2130, Runtime: 1.0, Compliance loss 328.894015
+objective, constraint, lambda estimate: 164.447	-5.31965e-07	72.9767
+Total Steps: 2131, Runtime: 1.0, Compliance loss 328.893191
+objective, constraint, lambda estimate: 164.446	5.36362e-07	73.048
+Total Steps: 2132, Runtime: 1.0, Compliance loss 328.892668
+objective, constraint, lambda estimate: 164.446	-8.697e-07	72.941
+Total Steps: 2133, Runtime: 1.1, Compliance loss 328.892044
+objective, constraint, lambda estimate: 164.446	-1.06329e-07	72.9767
+Total Steps: 2134, Runtime: 1.0, Compliance loss 328.891899
+objective, constraint, lambda estimate: 164.446	1.57394e-07	72.9767
+Total Steps: 2135, Runtime: 1.0, Compliance loss 328.891663
+objective, constraint, lambda estimate: 164.446	-1.93363e-08	72.9767
+Total Steps: 2136, Runtime: 1.0, Compliance loss 328.891343
+objective, constraint, lambda estimate: 164.445	-4.70145e-07	72.9767
+Total Steps: 2137, Runtime: 1.0, Compliance loss 328.890959
+objective, constraint, lambda estimate: 164.445	-5.38801e-07	72.9945
+Total Steps: 2138, Runtime: 1.0, Compliance loss 328.890603
+objective, constraint, lambda estimate: 164.445	-5.6872e-07	72.9945
+Total Steps: 2139, Runtime: 1.0, Compliance loss 328.890234
+objective, constraint, lambda estimate: 164.445	8.09836e-09	72.9945
+Total Steps: 2140, Runtime: 1.0, Compliance loss 328.889970
+objective, constraint, lambda estimate: 164.445	-2.602e-07	72.941
+Total Steps: 2141, Runtime: 1.1, Compliance loss 328.889693
+objective, constraint, lambda estimate: 164.445	-7.37206e-07	72.8698
+Total Steps: 2142, Runtime: 1.1, Compliance loss 328.889529
+objective, constraint, lambda estimate: 164.445	-7.28262e-07	72.8698
+Total Steps: 2143, Runtime: 1.0, Compliance loss 328.889427
+objective, constraint, lambda estimate: 164.445	-6.31949e-07	72.8698
+Total Steps: 2144, Runtime: 1.0, Compliance loss 328.889322
+objective, constraint, lambda estimate: 164.445	-5.54343e-07	72.8698
+Total Steps: 2145, Runtime: 1.0, Compliance loss 328.889199
+objective, constraint, lambda estimate: 164.445	-5.67304e-07	72.8698
+Total Steps: 2146, Runtime: 1.0, Compliance loss 328.889042
+objective, constraint, lambda estimate: 164.444	-7.1291e-07	72.8698
+Total Steps: 2147, Runtime: 1.0, Compliance loss 328.888846
+objective, constraint, lambda estimate: 164.444	-4.44103e-07	72.8876
+Total Steps: 2148, Runtime: 1.0, Compliance loss 328.888690
+objective, constraint, lambda estimate: 164.444	-1.4704e-07	72.8876
+Total Steps: 2149, Runtime: 1.1, Compliance loss 328.888528
+objective, constraint, lambda estimate: 164.444	7.08718e-08	72.8876
+Total Steps: 2150, Runtime: 1.0, Compliance loss 328.888350
+objective, constraint, lambda estimate: 164.444	1.06869e-07	72.8876
+Total Steps: 2151, Runtime: 1.0, Compliance loss 328.888154
+objective, constraint, lambda estimate: 164.444	-8.90928e-07	72.8342
+Total Steps: 2152, Runtime: 1.1, Compliance loss 328.887848
+objective, constraint, lambda estimate: 164.444	4.32865e-07	72.8876
+Total Steps: 2153, Runtime: 1.1, Compliance loss 328.887913
+objective, constraint, lambda estimate: 164.444	5.74031e-07	72.7987
+Total Steps: 2154, Runtime: 1.1, Compliance loss 328.887900
+objective, constraint, lambda estimate: 164.444	1.25932e-07	72.7631
+Total Steps: 2155, Runtime: 1.0, Compliance loss 328.887806
+objective, constraint, lambda estimate: 164.444	1.02672e-07	72.7631
+Total Steps: 2156, Runtime: 1.0, Compliance loss 328.887774
+objective, constraint, lambda estimate: 164.444	3.31317e-07	72.7631
+Total Steps: 2157, Runtime: 1.0, Compliance loss 328.887779
+objective, constraint, lambda estimate: 164.444	7.42643e-07	72.7631
+Total Steps: 2158, Runtime: 1.1, Compliance loss 328.887809
+objective, constraint, lambda estimate: 164.444	-9.8127e-07	72.692
+Total Steps: 2159, Runtime: 1.1, Compliance loss 328.887527
+objective, constraint, lambda estimate: 164.444	5.63592e-08	72.763
+Total Steps: 2160, Runtime: 1.0, Compliance loss 328.887642
+objective, constraint, lambda estimate: 164.444	9.97651e-07	72.763
+Total Steps: 2161, Runtime: 1.0, Compliance loss 328.887737
+objective, constraint, lambda estimate: 164.444	-3.55956e-07	72.692
+Total Steps: 2162, Runtime: 1.0, Compliance loss 328.887489
+objective, constraint, lambda estimate: 164.444	9.12091e-07	72.763
+Total Steps: 2163, Runtime: 1.0, Compliance loss 328.887606
+objective, constraint, lambda estimate: 164.444	-3.36922e-07	72.692
+Total Steps: 2164, Runtime: 1.1, Compliance loss 328.887333
+objective, constraint, lambda estimate: 164.444	8.66079e-07	72.763
+Total Steps: 2165, Runtime: 1.1, Compliance loss 328.887384
+objective, constraint, lambda estimate: 164.444	-3.4745e-07	72.692
+Total Steps: 2166, Runtime: 1.0, Compliance loss 328.887035
+objective, constraint, lambda estimate: 164.443	6.01725e-07	72.763
+Total Steps: 2167, Runtime: 1.1, Compliance loss 328.886929
+objective, constraint, lambda estimate: 164.443	7.26114e-07	72.763
+Total Steps: 2168, Runtime: 1.0, Compliance loss 328.886606
+objective, constraint, lambda estimate: 164.443	-1.04483e-07	72.763
+Total Steps: 2169, Runtime: 1.0, Compliance loss 328.886013
+objective, constraint, lambda estimate: 164.443	1.11532e-07	72.8341
+Total Steps: 2170, Runtime: 1.1, Compliance loss 328.885409
+objective, constraint, lambda estimate: 164.442	-5.05897e-07	72.8518
+Total Steps: 2171, Runtime: 1.1, Compliance loss 328.884586
+objective, constraint, lambda estimate: 164.442	5.74349e-07	72.9408
+Total Steps: 2172, Runtime: 1.1, Compliance loss 328.883947
+objective, constraint, lambda estimate: 164.442	6.80739e-07	72.9052
+Total Steps: 2173, Runtime: 1.0, Compliance loss 328.883355
+objective, constraint, lambda estimate: 164.441	5.60035e-07	72.9052
+Total Steps: 2174, Runtime: 1.1, Compliance loss 328.882785
+objective, constraint, lambda estimate: 164.441	-2.41943e-07	72.834
+Total Steps: 2175, Runtime: 1.1, Compliance loss 328.882336
+objective, constraint, lambda estimate: 164.441	-7.41056e-07	72.834
+Total Steps: 2176, Runtime: 1.0, Compliance loss 328.881970
+objective, constraint, lambda estimate: 164.441	8.2964e-07	72.834
+Total Steps: 2177, Runtime: 1.0, Compliance loss 328.882102
+objective, constraint, lambda estimate: 164.441	-1.1651e-07	72.7629
+Total Steps: 2178, Runtime: 1.1, Compliance loss 328.881842
+objective, constraint, lambda estimate: 164.441	-9.45216e-07	72.7629
+Total Steps: 2179, Runtime: 1.0, Compliance loss 328.881566
+objective, constraint, lambda estimate: 164.441	3.93242e-07	72.834
+Total Steps: 2180, Runtime: 1.0, Compliance loss 328.881563
+objective, constraint, lambda estimate: 164.441	4.64826e-07	72.8162
+Total Steps: 2181, Runtime: 1.0, Compliance loss 328.881322
+objective, constraint, lambda estimate: 164.44	-9.85203e-09	72.8162
+Total Steps: 2182, Runtime: 1.0, Compliance loss 328.880941
+objective, constraint, lambda estimate: 164.44	6.10536e-07	72.8696
+Total Steps: 2183, Runtime: 1.2, Compliance loss 328.880659
+objective, constraint, lambda estimate: 164.44	5.21296e-07	72.8696
+Total Steps: 2184, Runtime: 1.0, Compliance loss 328.880251
+objective, constraint, lambda estimate: 164.44	4.96539e-07	72.8696
+Total Steps: 2185, Runtime: 1.0, Compliance loss 328.879893
+objective, constraint, lambda estimate: 164.44	-7.11945e-07	72.7629
+Total Steps: 2186, Runtime: 1.1, Compliance loss 328.879537
+objective, constraint, lambda estimate: 164.44	-2.42545e-07	72.7984
+Total Steps: 2187, Runtime: 1.0, Compliance loss 328.879364
+objective, constraint, lambda estimate: 164.439	-3.52547e-07	72.7984
+Total Steps: 2188, Runtime: 1.0, Compliance loss 328.878995
+objective, constraint, lambda estimate: 164.439	4.27292e-07	72.8518
+Total Steps: 2189, Runtime: 1.1, Compliance loss 328.878599
+objective, constraint, lambda estimate: 164.439	-2.33683e-07	72.8518
+Total Steps: 2190, Runtime: 1.1, Compliance loss 328.877800
+objective, constraint, lambda estimate: 164.439	2.94709e-07	72.9051
+Total Steps: 2191, Runtime: 1.1, Compliance loss 328.877169
+objective, constraint, lambda estimate: 164.438	-9.0825e-08	72.9051
+Total Steps: 2192, Runtime: 1.0, Compliance loss 328.876393
+objective, constraint, lambda estimate: 164.438	5.43376e-07	72.9051
+Total Steps: 2193, Runtime: 1.0, Compliance loss 328.876052
+objective, constraint, lambda estimate: 164.438	5.12072e-07	72.8873
+Total Steps: 2194, Runtime: 1.0, Compliance loss 328.875686
+objective, constraint, lambda estimate: 164.438	-9.97198e-07	72.834
+Total Steps: 2195, Runtime: 1.1, Compliance loss 328.875162
+objective, constraint, lambda estimate: 164.438	-4.64021e-07	72.834
+Total Steps: 2196, Runtime: 1.3, Compliance loss 328.875112
+objective, constraint, lambda estimate: 164.438	-1.17613e-07	72.834
+Total Steps: 2197, Runtime: 1.1, Compliance loss 328.875013
+objective, constraint, lambda estimate: 164.437	-3.52828e-08	72.834
+Total Steps: 2198, Runtime: 1.1, Compliance loss 328.874848
+objective, constraint, lambda estimate: 164.437	-2.70289e-07	72.834
+Total Steps: 2199, Runtime: 1.1, Compliance loss 328.874607
+objective, constraint, lambda estimate: 164.437	-8.757e-07	72.834
+Total Steps: 2200, Runtime: 1.0, Compliance loss 328.874280
+objective, constraint, lambda estimate: 164.437	4.57159e-07	72.9051
+Total Steps: 2201, Runtime: 1.1, Compliance loss 328.874207
+objective, constraint, lambda estimate: 164.437	9.83872e-07	72.9051
+Total Steps: 2202, Runtime: 1.0, Compliance loss 328.873996
+objective, constraint, lambda estimate: 164.437	-7.47736e-08	72.834
+Total Steps: 2203, Runtime: 1.1, Compliance loss 328.873646
+objective, constraint, lambda estimate: 164.437	8.17922e-07	72.834
+Total Steps: 2204, Runtime: 1.0, Compliance loss 328.873692
+objective, constraint, lambda estimate: 164.437	-1.54218e-08	72.7628
+Total Steps: 2205, Runtime: 1.1, Compliance loss 328.873479
+objective, constraint, lambda estimate: 164.437	-2.3177e-07	72.7628
+Total Steps: 2206, Runtime: 1.1, Compliance loss 328.873332
+objective, constraint, lambda estimate: 164.437	-4.6584e-07	72.7628
+Total Steps: 2207, Runtime: 1.0, Compliance loss 328.873147
+objective, constraint, lambda estimate: 164.436	-9.0017e-07	72.7628
+Total Steps: 2208, Runtime: 1.0, Compliance loss 328.872888
+objective, constraint, lambda estimate: 164.436	6.01415e-07	72.8339
+Total Steps: 2209, Runtime: 1.0, Compliance loss 328.872863
+objective, constraint, lambda estimate: 164.436	-4.73297e-07	72.7806
+Total Steps: 2210, Runtime: 1.1, Compliance loss 328.872415
+objective, constraint, lambda estimate: 164.436	4.40684e-08	72.8339
+Total Steps: 2211, Runtime: 1.1, Compliance loss 328.872196
+objective, constraint, lambda estimate: 164.436	-9.22448e-07	72.7628
+Total Steps: 2212, Runtime: 1.1, Compliance loss 328.871885
+objective, constraint, lambda estimate: 164.436	-2.68676e-07	72.7628
+Total Steps: 2213, Runtime: 1.0, Compliance loss 328.871938
+objective, constraint, lambda estimate: 164.436	4.68759e-07	72.7628
+Total Steps: 2214, Runtime: 1.0, Compliance loss 328.871997
+objective, constraint, lambda estimate: 164.436	-4.87386e-07	72.7095
+Total Steps: 2215, Runtime: 1.0, Compliance loss 328.871801
+objective, constraint, lambda estimate: 164.436	5.35331e-07	72.7628
+Total Steps: 2216, Runtime: 1.0, Compliance loss 328.871882
+objective, constraint, lambda estimate: 164.436	-9.03489e-07	72.6918
+Total Steps: 2217, Runtime: 1.0, Compliance loss 328.871593
+objective, constraint, lambda estimate: 164.436	1.67308e-07	72.7628
+Total Steps: 2218, Runtime: 1.1, Compliance loss 328.871654
+objective, constraint, lambda estimate: 164.436	9.02047e-07	72.7628
+Total Steps: 2219, Runtime: 1.0, Compliance loss 328.871646
+objective, constraint, lambda estimate: 164.436	-9.00629e-07	72.6918
+Total Steps: 2220, Runtime: 1.0, Compliance loss 328.871244
+objective, constraint, lambda estimate: 164.436	8.13359e-07	72.7983
+Total Steps: 2221, Runtime: 1.0, Compliance loss 328.871324
+objective, constraint, lambda estimate: 164.436	6.84515e-07	72.7628
+Total Steps: 2222, Runtime: 1.0, Compliance loss 328.871098
+objective, constraint, lambda estimate: 164.435	1.98084e-07	72.7628
+Total Steps: 2223, Runtime: 1.0, Compliance loss 328.870774
+objective, constraint, lambda estimate: 164.435	-7.48803e-07	72.7628
+Total Steps: 2224, Runtime: 1.0, Compliance loss 328.870330
+objective, constraint, lambda estimate: 164.435	6.47891e-08	72.8339
+Total Steps: 2225, Runtime: 1.1, Compliance loss 328.870088
+objective, constraint, lambda estimate: 164.435	5.4822e-07	72.8161
+Total Steps: 2226, Runtime: 1.0, Compliance loss 328.869813
+objective, constraint, lambda estimate: 164.435	-2.68211e-07	72.7628
+Total Steps: 2227, Runtime: 1.2, Compliance loss 328.869401
+objective, constraint, lambda estimate: 164.435	-8.12984e-07	72.6917
+Total Steps: 2228, Runtime: 1.1, Compliance loss 328.869276
+objective, constraint, lambda estimate: 164.435	-9.80803e-07	72.6917
+Total Steps: 2229, Runtime: 1.0, Compliance loss 328.869200
+objective, constraint, lambda estimate: 164.435	-9.79569e-07	72.6917
+Total Steps: 2230, Runtime: 1.1, Compliance loss 328.869142
+objective, constraint, lambda estimate: 164.435	-8.86574e-07	72.6917
+Total Steps: 2231, Runtime: 1.0, Compliance loss 328.869088
+objective, constraint, lambda estimate: 164.435	-7.42901e-07	72.6917
+Total Steps: 2232, Runtime: 1.0, Compliance loss 328.869031
+objective, constraint, lambda estimate: 164.434	-5.90703e-07	72.6917
+Total Steps: 2233, Runtime: 1.1, Compliance loss 328.868962
+objective, constraint, lambda estimate: 164.434	-4.69255e-07	72.6917
+Total Steps: 2234, Runtime: 1.1, Compliance loss 328.868874
+objective, constraint, lambda estimate: 164.434	-4.14938e-07	72.6917
+Total Steps: 2235, Runtime: 1.0, Compliance loss 328.868757
+objective, constraint, lambda estimate: 164.434	-4.71432e-07	72.6917
+Total Steps: 2236, Runtime: 1.0, Compliance loss 328.868599
+objective, constraint, lambda estimate: 164.434	-6.85839e-07	72.6917
+Total Steps: 2237, Runtime: 1.0, Compliance loss 328.868388
+objective, constraint, lambda estimate: 164.434	-5.57169e-07	72.7095
+Total Steps: 2238, Runtime: 1.0, Compliance loss 328.868187
+objective, constraint, lambda estimate: 164.434	8.88421e-07	72.7627
+Total Steps: 2239, Runtime: 1.0, Compliance loss 328.868129
+objective, constraint, lambda estimate: 164.434	-7.04739e-07	72.6917
+Total Steps: 2240, Runtime: 1.1, Compliance loss 328.867568
+objective, constraint, lambda estimate: 164.434	-1.45899e-07	72.7627
+Total Steps: 2241, Runtime: 1.0, Compliance loss 328.867257
+objective, constraint, lambda estimate: 164.433	3.40351e-07	72.7627
+Total Steps: 2242, Runtime: 1.1, Compliance loss 328.866885
+objective, constraint, lambda estimate: 164.433	3.40155e-07	72.7627
+Total Steps: 2243, Runtime: 1.0, Compliance loss 328.866419
+objective, constraint, lambda estimate: 164.433	-4.96219e-07	72.6917
+Total Steps: 2244, Runtime: 1.1, Compliance loss 328.865967
+objective, constraint, lambda estimate: 164.433	5.32133e-07	72.745
+Total Steps: 2245, Runtime: 1.1, Compliance loss 328.865745
+objective, constraint, lambda estimate: 164.433	-5.3963e-07	72.7095
+Total Steps: 2246, Runtime: 1.1, Compliance loss 328.865116
+objective, constraint, lambda estimate: 164.432	5.64438e-07	72.7983
+Total Steps: 2247, Runtime: 1.1, Compliance loss 328.864706
+objective, constraint, lambda estimate: 164.432	9.33223e-07	72.7983
+Total Steps: 2248, Runtime: 1.1, Compliance loss 328.864138
+objective, constraint, lambda estimate: 164.432	-5.14455e-07	72.7095
+Total Steps: 2249, Runtime: 1.1, Compliance loss 328.863368
+objective, constraint, lambda estimate: 164.431	2.34518e-07	72.7983
+Total Steps: 2250, Runtime: 1.1, Compliance loss 328.862762
+objective, constraint, lambda estimate: 164.431	4.29527e-07	72.7983
+Total Steps: 2251, Runtime: 1.0, Compliance loss 328.862097
+objective, constraint, lambda estimate: 164.431	3.55407e-07	72.7627
+Total Steps: 2252, Runtime: 1.0, Compliance loss 328.861488
+objective, constraint, lambda estimate: 164.431	-2.46887e-07	72.6562
+Total Steps: 2253, Runtime: 1.1, Compliance loss 328.861192
+objective, constraint, lambda estimate: 164.431	-5.0213e-08	72.6562
+Total Steps: 2254, Runtime: 1.2, Compliance loss 328.861033
+objective, constraint, lambda estimate: 164.43	1.26922e-07	72.6562
+Total Steps: 2255, Runtime: 1.0, Compliance loss 328.860798
+objective, constraint, lambda estimate: 164.43	-1.19775e-08	72.6562
+Total Steps: 2256, Runtime: 1.0, Compliance loss 328.860415
+objective, constraint, lambda estimate: 164.43	-7.72827e-07	72.6562
+Total Steps: 2257, Runtime: 1.0, Compliance loss 328.859811
+objective, constraint, lambda estimate: 164.43	-6.7435e-07	72.6917
+Total Steps: 2258, Runtime: 1.0, Compliance loss 328.859297
+objective, constraint, lambda estimate: 164.429	-7.74217e-07	72.6917
+Total Steps: 2259, Runtime: 1.0, Compliance loss 328.858775
+objective, constraint, lambda estimate: 164.429	2.18813e-07	72.6917
+Total Steps: 2260, Runtime: 1.0, Compliance loss 328.858609
+objective, constraint, lambda estimate: 164.429	-7.70561e-08	72.6207
+Total Steps: 2261, Runtime: 1.0, Compliance loss 328.858406
+objective, constraint, lambda estimate: 164.429	-2.65862e-07	72.6207
+Total Steps: 2262, Runtime: 1.0, Compliance loss 328.858181
+objective, constraint, lambda estimate: 164.429	-6.02665e-07	72.6207
+Total Steps: 2263, Runtime: 1.1, Compliance loss 328.857886
+objective, constraint, lambda estimate: 164.429	4.43741e-07	72.6739
+Total Steps: 2264, Runtime: 1.1, Compliance loss 328.857733
+objective, constraint, lambda estimate: 164.429	-9.98583e-07	72.6207
+Total Steps: 2265, Runtime: 1.1, Compliance loss 328.857144
+objective, constraint, lambda estimate: 164.428	4.43794e-07	72.7272
+Total Steps: 2266, Runtime: 1.1, Compliance loss 328.856895
+objective, constraint, lambda estimate: 164.428	5.0507e-07	72.7272
+Total Steps: 2267, Runtime: 1.0, Compliance loss 328.856367
+objective, constraint, lambda estimate: 164.428	-8.40399e-08	72.7272
+Total Steps: 2268, Runtime: 1.0, Compliance loss 328.855748
+objective, constraint, lambda estimate: 164.428	8.22869e-07	72.7272
+Total Steps: 2269, Runtime: 1.0, Compliance loss 328.855535
+objective, constraint, lambda estimate: 164.428	-2.51765e-07	72.5853
+Total Steps: 2270, Runtime: 1.0, Compliance loss 328.855254
+objective, constraint, lambda estimate: 164.428	3.79774e-08	72.5853
+Total Steps: 2271, Runtime: 1.0, Compliance loss 328.855225
+objective, constraint, lambda estimate: 164.428	5.68853e-07	72.5853
+Total Steps: 2272, Runtime: 1.0, Compliance loss 328.855223
+objective, constraint, lambda estimate: 164.428	8.24798e-08	72.5498
+Total Steps: 2273, Runtime: 1.0, Compliance loss 328.855063
+objective, constraint, lambda estimate: 164.427	-2.00415e-07	72.5498
+Total Steps: 2274, Runtime: 1.0, Compliance loss 328.854921
+objective, constraint, lambda estimate: 164.427	-4.14964e-07	72.5498
+Total Steps: 2275, Runtime: 1.0, Compliance loss 328.854774
+objective, constraint, lambda estimate: 164.427	-6.70686e-07	72.5498
+Total Steps: 2276, Runtime: 1.0, Compliance loss 328.854601
+objective, constraint, lambda estimate: 164.427	-5.01842e-07	72.5675
+Total Steps: 2277, Runtime: 1.0, Compliance loss 328.854464
+objective, constraint, lambda estimate: 164.427	4.86007e-07	72.603
+Total Steps: 2278, Runtime: 1.1, Compliance loss 328.854413
+objective, constraint, lambda estimate: 164.427	-7.79446e-07	72.5498
+Total Steps: 2279, Runtime: 1.0, Compliance loss 328.853994
+objective, constraint, lambda estimate: 164.427	-1.27507e-07	72.6207
+Total Steps: 2280, Runtime: 1.1, Compliance loss 328.853801
+objective, constraint, lambda estimate: 164.427	-3.93426e-07	72.6207
+Total Steps: 2281, Runtime: 1.0, Compliance loss 328.853414
+objective, constraint, lambda estimate: 164.427	6.78149e-07	72.6916
+Total Steps: 2282, Runtime: 1.1, Compliance loss 328.853152
+objective, constraint, lambda estimate: 164.426	3.23877e-07	72.6916
+Total Steps: 2283, Runtime: 1.0, Compliance loss 328.852613
+objective, constraint, lambda estimate: 164.426	-9.56789e-07	72.6916
+Total Steps: 2284, Runtime: 1.1, Compliance loss 328.851924
+objective, constraint, lambda estimate: 164.426	4.42852e-07	72.7626
+Total Steps: 2285, Runtime: 1.0, Compliance loss 328.851735
+objective, constraint, lambda estimate: 164.426	-1.12312e-07	72.6916
+Total Steps: 2286, Runtime: 1.0, Compliance loss 328.851383
+objective, constraint, lambda estimate: 164.426	-4.79581e-07	72.7093
+Total Steps: 2287, Runtime: 1.1, Compliance loss 328.851046
+objective, constraint, lambda estimate: 164.425	3.08989e-07	72.7626
+Total Steps: 2288, Runtime: 1.0, Compliance loss 328.850875
+objective, constraint, lambda estimate: 164.425	6.11656e-07	72.7626
+Total Steps: 2289, Runtime: 1.0, Compliance loss 328.850657
+objective, constraint, lambda estimate: 164.425	-3.66793e-07	72.6561
+Total Steps: 2290, Runtime: 1.1, Compliance loss 328.850393
+objective, constraint, lambda estimate: 164.425	-4.74331e-07	72.6561
+Total Steps: 2291, Runtime: 1.0, Compliance loss 328.850273
+objective, constraint, lambda estimate: 164.425	-1.6991e-07	72.6561
+Total Steps: 2292, Runtime: 1.0, Compliance loss 328.850219
+objective, constraint, lambda estimate: 164.425	5.51967e-07	72.6561
+Total Steps: 2293, Runtime: 1.0, Compliance loss 328.850231
+objective, constraint, lambda estimate: 164.425	1.25183e-07	72.6206
+Total Steps: 2294, Runtime: 1.0, Compliance loss 328.850074
+objective, constraint, lambda estimate: 164.425	-1.39497e-07	72.6206
+Total Steps: 2295, Runtime: 1.0, Compliance loss 328.849937
+objective, constraint, lambda estimate: 164.425	-3.24594e-07	72.6206
+Total Steps: 2296, Runtime: 1.0, Compliance loss 328.849808
+objective, constraint, lambda estimate: 164.425	-4.09266e-07	72.6206
+Total Steps: 2297, Runtime: 1.0, Compliance loss 328.849687
+objective, constraint, lambda estimate: 164.425	2.30141e-07	72.6206
+Total Steps: 2298, Runtime: 1.0, Compliance loss 328.849672
+objective, constraint, lambda estimate: 164.425	7.76908e-07	72.6206
+Total Steps: 2299, Runtime: 1.0, Compliance loss 328.849626
+objective, constraint, lambda estimate: 164.425	-4.94624e-07	72.5673
+Total Steps: 2300, Runtime: 1.0, Compliance loss 328.849290
+objective, constraint, lambda estimate: 164.425	3.01091e-09	72.6205
+Total Steps: 2301, Runtime: 1.1, Compliance loss 328.849180
+objective, constraint, lambda estimate: 164.424	1.02495e-07	72.6205
+Total Steps: 2302, Runtime: 1.0, Compliance loss 328.848971
+objective, constraint, lambda estimate: 164.424	-2.35346e-07	72.6205
+Total Steps: 2303, Runtime: 1.0, Compliance loss 328.848650
+objective, constraint, lambda estimate: 164.424	-5.17171e-07	72.6382
+Total Steps: 2304, Runtime: 1.0, Compliance loss 328.848278
+objective, constraint, lambda estimate: 164.424	2.12449e-07	72.6914
+Total Steps: 2305, Runtime: 1.1, Compliance loss 328.847986
+objective, constraint, lambda estimate: 164.424	-1.15042e-07	72.6914
+Total Steps: 2306, Runtime: 1.0, Compliance loss 328.847472
+objective, constraint, lambda estimate: 164.423	-7.1245e-07	72.6914
+Total Steps: 2307, Runtime: 1.0, Compliance loss 328.846906
+objective, constraint, lambda estimate: 164.423	2.5097e-07	72.6914
+Total Steps: 2308, Runtime: 1.1, Compliance loss 328.846668
+objective, constraint, lambda estimate: 164.423	4.36917e-07	72.6914
+Total Steps: 2309, Runtime: 1.0, Compliance loss 328.846187
+objective, constraint, lambda estimate: 164.423	-1.76429e-07	72.6914
+Total Steps: 2310, Runtime: 1.1, Compliance loss 328.845440
+objective, constraint, lambda estimate: 164.422	-7.73868e-07	72.6914
+Total Steps: 2311, Runtime: 1.0, Compliance loss 328.844733
+objective, constraint, lambda estimate: 164.422	-4.59889e-07	72.6914
+Total Steps: 2312, Runtime: 1.0, Compliance loss 328.844216
+objective, constraint, lambda estimate: 164.422	-7.32728e-07	72.6205
+Total Steps: 2313, Runtime: 1.0, Compliance loss 328.843945
+objective, constraint, lambda estimate: 164.422	-3.47141e-07	72.6205
+Total Steps: 2314, Runtime: 1.0, Compliance loss 328.843846
+objective, constraint, lambda estimate: 164.422	-6.89732e-08	72.6205
+Total Steps: 2315, Runtime: 1.0, Compliance loss 328.843704
+objective, constraint, lambda estimate: 164.422	9.06616e-09	72.6205
+Total Steps: 2316, Runtime: 1.0, Compliance loss 328.843499
+objective, constraint, lambda estimate: 164.422	-2.03567e-07	72.6205
+Total Steps: 2317, Runtime: 1.0, Compliance loss 328.843211
+objective, constraint, lambda estimate: 164.421	-8.01237e-07	72.6205
+Total Steps: 2318, Runtime: 1.0, Compliance loss 328.842818
+objective, constraint, lambda estimate: 164.421	-9.28164e-07	72.6205
+Total Steps: 2319, Runtime: 1.0, Compliance loss 328.842468
+objective, constraint, lambda estimate: 164.421	4.92167e-07	72.6737
+Total Steps: 2320, Runtime: 1.1, Compliance loss 328.842294
+objective, constraint, lambda estimate: 164.421	-2.03551e-07	72.6205
+Total Steps: 2321, Runtime: 1.1, Compliance loss 328.841814
+objective, constraint, lambda estimate: 164.421	7.83915e-07	72.6205
+Total Steps: 2322, Runtime: 1.1, Compliance loss 328.841735
+objective, constraint, lambda estimate: 164.421	4.07781e-09	72.5495
+Total Steps: 2323, Runtime: 1.1, Compliance loss 328.841417
+objective, constraint, lambda estimate: 164.421	-7.95385e-07	72.5495
+Total Steps: 2324, Runtime: 1.0, Compliance loss 328.841023
+objective, constraint, lambda estimate: 164.42	2.78506e-07	72.6204
+Total Steps: 2325, Runtime: 1.0, Compliance loss 328.840806
+objective, constraint, lambda estimate: 164.42	3.24376e-07	72.6204
+Total Steps: 2326, Runtime: 1.0, Compliance loss 328.840325
+objective, constraint, lambda estimate: 164.42	-8.04966e-08	72.6204
+Total Steps: 2327, Runtime: 1.0, Compliance loss 328.839761
+objective, constraint, lambda estimate: 164.42	-7.5614e-07	72.6204
+Total Steps: 2328, Runtime: 1.0, Compliance loss 328.839172
+objective, constraint, lambda estimate: 164.42	3.66551e-07	72.6204
+Total Steps: 2329, Runtime: 1.0, Compliance loss 328.839122
+objective, constraint, lambda estimate: 164.419	-7.15808e-07	72.5495
+Total Steps: 2330, Runtime: 1.1, Compliance loss 328.838784
+objective, constraint, lambda estimate: 164.419	4.55457e-07	72.6204
+Total Steps: 2331, Runtime: 1.1, Compliance loss 328.838761
+objective, constraint, lambda estimate: 164.419	-5.22482e-07	72.5673
+Total Steps: 2332, Runtime: 1.0, Compliance loss 328.838419
+objective, constraint, lambda estimate: 164.419	-2.42718e-07	72.5673
+Total Steps: 2333, Runtime: 1.0, Compliance loss 328.838327
+objective, constraint, lambda estimate: 164.419	-9.0052e-07	72.5141
+Total Steps: 2334, Runtime: 1.0, Compliance loss 328.838133
+objective, constraint, lambda estimate: 164.419	8.34001e-07	72.585
+Total Steps: 2335, Runtime: 1.1, Compliance loss 328.838272
+objective, constraint, lambda estimate: 164.419	-3.59602e-09	72.5141
+Total Steps: 2336, Runtime: 1.1, Compliance loss 328.838025
+objective, constraint, lambda estimate: 164.419	-7.71289e-07	72.5141
+Total Steps: 2337, Runtime: 1.0, Compliance loss 328.837772
+objective, constraint, lambda estimate: 164.419	6.00835e-07	72.585
+Total Steps: 2338, Runtime: 1.0, Compliance loss 328.837811
+objective, constraint, lambda estimate: 164.419	-7.83106e-07	72.5141
+Total Steps: 2339, Runtime: 1.1, Compliance loss 328.837430
+objective, constraint, lambda estimate: 164.419	-1.99339e-08	72.585
+Total Steps: 2340, Runtime: 1.1, Compliance loss 328.837336
+objective, constraint, lambda estimate: 164.419	1.55798e-07	72.585
+Total Steps: 2341, Runtime: 1.0, Compliance loss 328.837130
+objective, constraint, lambda estimate: 164.418	-1.72102e-07	72.585
+Total Steps: 2342, Runtime: 1.0, Compliance loss 328.836818
+objective, constraint, lambda estimate: 164.418	-4.49328e-07	72.6027
+Total Steps: 2343, Runtime: 1.0, Compliance loss 328.836476
+objective, constraint, lambda estimate: 164.418	3.2009e-07	72.6558
+Total Steps: 2344, Runtime: 1.0, Compliance loss 328.836239
+objective, constraint, lambda estimate: 164.418	1.45646e-07	72.6558
+Total Steps: 2345, Runtime: 1.0, Compliance loss 328.835809
+objective, constraint, lambda estimate: 164.418	4.63459e-07	72.6558
+Total Steps: 2346, Runtime: 1.0, Compliance loss 328.835445
+objective, constraint, lambda estimate: 164.417	4.53968e-07	72.6558
+Total Steps: 2347, Runtime: 1.0, Compliance loss 328.834972
+objective, constraint, lambda estimate: 164.417	2.82008e-07	72.6558
+Total Steps: 2348, Runtime: 1.0, Compliance loss 328.834481
+objective, constraint, lambda estimate: 164.417	4.95517e-07	72.6381
+Total Steps: 2349, Runtime: 1.0, Compliance loss 328.834099
+objective, constraint, lambda estimate: 164.417	1.32358e-07	72.5495
+Total Steps: 2350, Runtime: 1.0, Compliance loss 328.833910
+objective, constraint, lambda estimate: 164.417	7.68979e-08	72.5495
+Total Steps: 2351, Runtime: 1.0, Compliance loss 328.833754
+objective, constraint, lambda estimate: 164.417	-4.81148e-08	72.5495
+Total Steps: 2352, Runtime: 1.0, Compliance loss 328.833548
+objective, constraint, lambda estimate: 164.417	-4.4851e-07	72.5495
+Total Steps: 2353, Runtime: 1.0, Compliance loss 328.833246
+objective, constraint, lambda estimate: 164.416	-2.18671e-07	72.5849
+Total Steps: 2354, Runtime: 1.0, Compliance loss 328.832965
+objective, constraint, lambda estimate: 164.416	-8.52804e-07	72.5849
+Total Steps: 2355, Runtime: 1.0, Compliance loss 328.832470
+objective, constraint, lambda estimate: 164.416	8.96579e-07	72.6913
+Total Steps: 2356, Runtime: 1.1, Compliance loss 328.832219
+objective, constraint, lambda estimate: 164.416	4.42073e-07	72.6558
+Total Steps: 2357, Runtime: 1.0, Compliance loss 328.831600
+objective, constraint, lambda estimate: 164.416	7.7859e-07	72.6558
+Total Steps: 2358, Runtime: 1.0, Compliance loss 328.831178
+objective, constraint, lambda estimate: 164.415	9.16935e-07	72.6558
+Total Steps: 2359, Runtime: 1.1, Compliance loss 328.830678
+objective, constraint, lambda estimate: 164.415	7.01803e-07	72.6558
+Total Steps: 2360, Runtime: 1.0, Compliance loss 328.830131
+objective, constraint, lambda estimate: 164.415	2.34436e-07	72.6558
+Total Steps: 2361, Runtime: 1.0, Compliance loss 328.829572
+objective, constraint, lambda estimate: 164.415	-8.59521e-07	72.5849
+Total Steps: 2362, Runtime: 1.1, Compliance loss 328.829209
+objective, constraint, lambda estimate: 164.415	9.99598e-07	72.6558
+Total Steps: 2363, Runtime: 1.1, Compliance loss 328.829342
+objective, constraint, lambda estimate: 164.414	-9.53643e-07	72.5495
+Total Steps: 2364, Runtime: 1.1, Compliance loss 328.828888
+objective, constraint, lambda estimate: 164.414	5.41758e-07	72.6558
+Total Steps: 2365, Runtime: 1.0, Compliance loss 328.828887
+objective, constraint, lambda estimate: 164.414	-5.6971e-07	72.5849
+Total Steps: 2366, Runtime: 1.1, Compliance loss 328.828442
+objective, constraint, lambda estimate: 164.414	1.5147e-07	72.6558
+Total Steps: 2367, Runtime: 1.1, Compliance loss 328.828161
+objective, constraint, lambda estimate: 164.414	-3.3338e-07	72.6558
+Total Steps: 2368, Runtime: 1.0, Compliance loss 328.827559
+objective, constraint, lambda estimate: 164.413	1.20197e-08	72.7268
+Total Steps: 2369, Runtime: 1.1, Compliance loss 328.826883
+objective, constraint, lambda estimate: 164.413	6.31161e-07	72.7978
+Total Steps: 2370, Runtime: 1.1, Compliance loss 328.826047
+objective, constraint, lambda estimate: 164.412	-1.89131e-07	72.7978
+Total Steps: 2371, Runtime: 1.0, Compliance loss 328.824998
+objective, constraint, lambda estimate: 164.412	9.02903e-07	72.8689
+Total Steps: 2372, Runtime: 1.1, Compliance loss 328.824290
+objective, constraint, lambda estimate: 164.412	-1.82741e-07	72.6911
+Total Steps: 2373, Runtime: 1.0, Compliance loss 328.823876
+objective, constraint, lambda estimate: 164.412	-7.9055e-07	72.6911
+Total Steps: 2374, Runtime: 1.0, Compliance loss 328.823576
+objective, constraint, lambda estimate: 164.412	5.70719e-07	72.7622
+Total Steps: 2375, Runtime: 1.0, Compliance loss 328.823548
+objective, constraint, lambda estimate: 164.412	7.03112e-08	72.7267
+Total Steps: 2376, Runtime: 1.0, Compliance loss 328.823240
+objective, constraint, lambda estimate: 164.411	-4.51947e-07	72.7267
+Total Steps: 2377, Runtime: 1.0, Compliance loss 328.822939
+objective, constraint, lambda estimate: 164.411	2.34665e-07	72.7267
+Total Steps: 2378, Runtime: 1.0, Compliance loss 328.822874
+objective, constraint, lambda estimate: 164.411	6.46667e-07	72.7267
+Total Steps: 2379, Runtime: 1.0, Compliance loss 328.822754
+objective, constraint, lambda estimate: 164.411	7.61736e-07	72.7267
+Total Steps: 2380, Runtime: 1.0, Compliance loss 328.822571
+objective, constraint, lambda estimate: 164.411	-6.09428e-07	72.6556
+Total Steps: 2381, Runtime: 1.1, Compliance loss 328.822180
+objective, constraint, lambda estimate: 164.411	5.87047e-07	72.7266
+Total Steps: 2382, Runtime: 1.0, Compliance loss 328.822136
+objective, constraint, lambda estimate: 164.411	-6.12127e-07	72.6556
+Total Steps: 2383, Runtime: 1.1, Compliance loss 328.821713
+objective, constraint, lambda estimate: 164.411	1.87644e-07	72.7266
+Total Steps: 2384, Runtime: 1.2, Compliance loss 328.821540
+objective, constraint, lambda estimate: 164.411	2.56604e-07	72.7266
+Total Steps: 2385, Runtime: 1.0, Compliance loss 328.821218
+objective, constraint, lambda estimate: 164.41	-3.18157e-07	72.7266
+Total Steps: 2386, Runtime: 1.0, Compliance loss 328.820752
+objective, constraint, lambda estimate: 164.41	-1.3089e-08	72.7266
+Total Steps: 2387, Runtime: 1.0, Compliance loss 328.820417
+objective, constraint, lambda estimate: 164.41	-2.05086e-07	72.7266
+Total Steps: 2388, Runtime: 1.0, Compliance loss 328.819911
+objective, constraint, lambda estimate: 164.41	6.10921e-07	72.7976
+Total Steps: 2389, Runtime: 1.1, Compliance loss 328.819397
+objective, constraint, lambda estimate: 164.409	-5.95722e-07	72.7976
+Total Steps: 2390, Runtime: 1.0, Compliance loss 328.818395
+objective, constraint, lambda estimate: 164.409	-6.61506e-07	72.9043
+Total Steps: 2391, Runtime: 1.0, Compliance loss 328.817334
+objective, constraint, lambda estimate: 164.408	-2.00409e-08	73.011
+Total Steps: 2392, Runtime: 1.1, Compliance loss 328.816195
+objective, constraint, lambda estimate: 164.407	-8.65289e-07	73.011
+Total Steps: 2393, Runtime: 1.0, Compliance loss 328.814898
+objective, constraint, lambda estimate: 164.407	-9.48115e-08	73.0823
+Total Steps: 2394, Runtime: 1.0, Compliance loss 328.813942
+objective, constraint, lambda estimate: 164.407	-5.87925e-07	72.9753
+Total Steps: 2395, Runtime: 1.1, Compliance loss 328.813252
+objective, constraint, lambda estimate: 164.407	-2.12415e-07	72.8684
+Total Steps: 2396, Runtime: 1.1, Compliance loss 328.813064
+objective, constraint, lambda estimate: 164.406	-1.87374e-07	72.7972
+Total Steps: 2397, Runtime: 1.1, Compliance loss 328.812923
+objective, constraint, lambda estimate: 164.406	1.52506e-07	72.7972
+Total Steps: 2398, Runtime: 1.0, Compliance loss 328.812792
+objective, constraint, lambda estimate: 164.406	4.80287e-07	72.7972
+Total Steps: 2399, Runtime: 1.0, Compliance loss 328.812609
+mbb-900x300-uniform-to-endr13_voxelfem_optim-OC_900x300_3000_MbbBeamS88_Vol0.3_iter2399.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/mbb-900x300-uniform-to-endr13/.
+objective, constraint, lambda estimate: 164.406	5.5361e-07	72.7972
+Total Steps: 2400, Runtime: 1.0, Compliance loss 328.812324
+objective, constraint, lambda estimate: 164.406	2.29905e-07	72.7972
+Total Steps: 2401, Runtime: 1.0, Compliance loss 328.811901
+objective, constraint, lambda estimate: 164.406	-3.30474e-07	72.7972
+Total Steps: 2402, Runtime: 1.0, Compliance loss 328.811385
+objective, constraint, lambda estimate: 164.405	-4.45227e-07	72.7972
+Total Steps: 2403, Runtime: 1.0, Compliance loss 328.810975
+objective, constraint, lambda estimate: 164.405	4.4076e-07	72.7972
+Total Steps: 2404, Runtime: 1.0, Compliance loss 328.810859
+objective, constraint, lambda estimate: 164.405	-4.64261e-07	72.6906
+Total Steps: 2405, Runtime: 1.0, Compliance loss 328.810671
+objective, constraint, lambda estimate: 164.405	-8.45451e-07	72.6906
+Total Steps: 2406, Runtime: 1.0, Compliance loss 328.810561
+objective, constraint, lambda estimate: 164.405	-9.3269e-07	72.6906
+Total Steps: 2407, Runtime: 1.0, Compliance loss 328.810495
+objective, constraint, lambda estimate: 164.405	-5.9823e-07	72.6906
+Total Steps: 2408, Runtime: 1.0, Compliance loss 328.810496
+objective, constraint, lambda estimate: 164.405	3.73246e-07	72.6906
+Total Steps: 2409, Runtime: 1.0, Compliance loss 328.810597
+objective, constraint, lambda estimate: 164.405	3.41664e-07	72.6551
+Total Steps: 2410, Runtime: 1.0, Compliance loss 328.810549
+objective, constraint, lambda estimate: 164.405	5.32576e-07	72.6551
+Total Steps: 2411, Runtime: 1.0, Compliance loss 328.810531
+objective, constraint, lambda estimate: 164.405	8.4465e-07	72.6551
+Total Steps: 2412, Runtime: 1.0, Compliance loss 328.810527
+objective, constraint, lambda estimate: 164.405	-9.2415e-07	72.5841
+Total Steps: 2413, Runtime: 1.1, Compliance loss 328.810216
+objective, constraint, lambda estimate: 164.405	9.37132e-07	72.6905
+Total Steps: 2414, Runtime: 1.1, Compliance loss 328.810427
+objective, constraint, lambda estimate: 164.405	-7.56018e-07	72.5841
+Total Steps: 2415, Runtime: 1.1, Compliance loss 328.810114
+objective, constraint, lambda estimate: 164.405	7.16758e-08	72.655
+Total Steps: 2416, Runtime: 1.1, Compliance loss 328.810157
+objective, constraint, lambda estimate: 164.405	7.2097e-07	72.655
+Total Steps: 2417, Runtime: 1.0, Compliance loss 328.810161
+objective, constraint, lambda estimate: 164.405	-9.33511e-07	72.5841
+Total Steps: 2418, Runtime: 1.0, Compliance loss 328.809813
+objective, constraint, lambda estimate: 164.405	8.27431e-07	72.6905
+Total Steps: 2419, Runtime: 1.1, Compliance loss 328.809937
+objective, constraint, lambda estimate: 164.405	9.51893e-07	72.655
+Total Steps: 2420, Runtime: 1.1, Compliance loss 328.809792
+objective, constraint, lambda estimate: 164.405	7.92163e-07	72.655
+Total Steps: 2421, Runtime: 1.0, Compliance loss 328.809564
+objective, constraint, lambda estimate: 164.405	2.35354e-07	72.655
+Total Steps: 2422, Runtime: 1.0, Compliance loss 328.809222
+objective, constraint, lambda estimate: 164.404	-8.70642e-07	72.655
+Total Steps: 2423, Runtime: 1.0, Compliance loss 328.808729
+objective, constraint, lambda estimate: 164.404	5.88614e-07	72.7615
+Total Steps: 2424, Runtime: 1.0, Compliance loss 328.808521
+objective, constraint, lambda estimate: 164.404	5.81705e-07	72.7615
+Total Steps: 2425, Runtime: 1.0, Compliance loss 328.807996
+objective, constraint, lambda estimate: 164.404	-5.33355e-07	72.7615
+Total Steps: 2426, Runtime: 1.1, Compliance loss 328.807230
+objective, constraint, lambda estimate: 164.403	5.30122e-07	72.8502
+Total Steps: 2427, Runtime: 1.1, Compliance loss 328.806747
+objective, constraint, lambda estimate: 164.403	-4.655e-07	72.7613
+Total Steps: 2428, Runtime: 1.1, Compliance loss 328.806071
+objective, constraint, lambda estimate: 164.403	8.66151e-07	72.868
+Total Steps: 2429, Runtime: 1.1, Compliance loss 328.805567
+objective, constraint, lambda estimate: 164.402	9.36553e-07	72.868
+Total Steps: 2430, Runtime: 1.0, Compliance loss 328.804831
+objective, constraint, lambda estimate: 164.402	3.917e-07	72.868
+Total Steps: 2431, Runtime: 1.1, Compliance loss 328.804044
+objective, constraint, lambda estimate: 164.402	2.18132e-07	72.868
+Total Steps: 2432, Runtime: 1.0, Compliance loss 328.803481
+objective, constraint, lambda estimate: 164.402	9.72823e-07	72.7613
+Total Steps: 2433, Runtime: 1.1, Compliance loss 328.803471
+objective, constraint, lambda estimate: 164.402	5.03004e-07	72.708
+Total Steps: 2434, Runtime: 1.0, Compliance loss 328.803280
+objective, constraint, lambda estimate: 164.402	3.57665e-07	72.708
+Total Steps: 2435, Runtime: 1.0, Compliance loss 328.803128
+objective, constraint, lambda estimate: 164.402	4.42386e-07	72.708
+Total Steps: 2436, Runtime: 1.0, Compliance loss 328.803002
+objective, constraint, lambda estimate: 164.401	-4.72453e-07	72.6724
+Total Steps: 2437, Runtime: 1.1, Compliance loss 328.802723
+objective, constraint, lambda estimate: 164.401	4.27997e-07	72.7257
+Total Steps: 2438, Runtime: 1.1, Compliance loss 328.802701
+objective, constraint, lambda estimate: 164.401	-9.5072e-07	72.6547
+Total Steps: 2439, Runtime: 1.1, Compliance loss 328.802338
+objective, constraint, lambda estimate: 164.401	2.17828e-08	72.7257
+Total Steps: 2440, Runtime: 1.1, Compliance loss 328.802309
+objective, constraint, lambda estimate: 164.401	7.45788e-07	72.7257
+Total Steps: 2441, Runtime: 1.0, Compliance loss 328.802233
+objective, constraint, lambda estimate: 164.401	-8.5018e-07	72.6547
+Total Steps: 2442, Runtime: 1.1, Compliance loss 328.801808
+objective, constraint, lambda estimate: 164.401	-1.26167e-08	72.7257
+Total Steps: 2443, Runtime: 1.1, Compliance loss 328.801724
+objective, constraint, lambda estimate: 164.401	5.19336e-07	72.7257
+Total Steps: 2444, Runtime: 1.0, Compliance loss 328.801580
+objective, constraint, lambda estimate: 164.401	-9.47241e-07	72.6547
+Total Steps: 2445, Runtime: 1.1, Compliance loss 328.801130
+objective, constraint, lambda estimate: 164.401	7.54179e-07	72.7612
+Total Steps: 2446, Runtime: 1.2, Compliance loss 328.801120
+objective, constraint, lambda estimate: 164.4	6.71121e-07	72.7257
+Total Steps: 2447, Runtime: 1.0, Compliance loss 328.800825
+objective, constraint, lambda estimate: 164.4	7.35118e-07	72.7257
+Total Steps: 2448, Runtime: 1.0, Compliance loss 328.800533
+objective, constraint, lambda estimate: 164.4	4.9209e-07	72.7257
+Total Steps: 2449, Runtime: 1.0, Compliance loss 328.800167
+objective, constraint, lambda estimate: 164.4	-2.22552e-07	72.7257
+Total Steps: 2450, Runtime: 1.0, Compliance loss 328.799700
+objective, constraint, lambda estimate: 164.4	-3.66547e-07	72.7257
+Total Steps: 2451, Runtime: 1.0, Compliance loss 328.799317
+objective, constraint, lambda estimate: 164.4	8.44506e-07	72.7967
+Total Steps: 2452, Runtime: 1.1, Compliance loss 328.799086
+objective, constraint, lambda estimate: 164.399	9.36241e-07	72.7967
+Total Steps: 2453, Runtime: 1.0, Compliance loss 328.798656
+objective, constraint, lambda estimate: 164.399	-4.6433e-07	72.7257
+Total Steps: 2454, Runtime: 1.1, Compliance loss 328.798104
+objective, constraint, lambda estimate: 164.399	5.30384e-07	72.7257
+Total Steps: 2455, Runtime: 1.0, Compliance loss 328.798016
+objective, constraint, lambda estimate: 164.399	4.98433e-07	72.7079
+Total Steps: 2456, Runtime: 1.0, Compliance loss 328.797722
+objective, constraint, lambda estimate: 164.399	-1.2211e-07	72.7079
+Total Steps: 2457, Runtime: 1.0, Compliance loss 328.797272
+objective, constraint, lambda estimate: 164.398	4.88148e-08	72.7612
+Total Steps: 2458, Runtime: 1.1, Compliance loss 328.796850
+objective, constraint, lambda estimate: 164.398	-4.77744e-07	72.7789
+Total Steps: 2459, Runtime: 1.0, Compliance loss 328.796221
+objective, constraint, lambda estimate: 164.398	7.74354e-07	72.8678
+Total Steps: 2460, Runtime: 1.1, Compliance loss 328.795787
+objective, constraint, lambda estimate: 164.398	5.11368e-07	72.8322
+Total Steps: 2461, Runtime: 1.1, Compliance loss 328.795132
+objective, constraint, lambda estimate: 164.397	8.1159e-07	72.8322
+Total Steps: 2462, Runtime: 1.1, Compliance loss 328.794553
+objective, constraint, lambda estimate: 164.397	4.72153e-07	72.8322
+Total Steps: 2463, Runtime: 1.0, Compliance loss 328.793640
+objective, constraint, lambda estimate: 164.396	-1.24888e-07	72.8322
+Total Steps: 2464, Runtime: 1.0, Compliance loss 328.792626
+objective, constraint, lambda estimate: 164.396	9.43466e-07	72.9033
+Total Steps: 2465, Runtime: 1.1, Compliance loss 328.791836
+objective, constraint, lambda estimate: 164.395	-9.26032e-07	72.8322
+Total Steps: 2466, Runtime: 1.0, Compliance loss 328.790651
+objective, constraint, lambda estimate: 164.395	-9.04077e-07	72.8322
+Total Steps: 2467, Runtime: 1.0, Compliance loss 328.790129
+objective, constraint, lambda estimate: 164.395	5.20956e-07	72.9033
+Total Steps: 2468, Runtime: 1.1, Compliance loss 328.789787
+objective, constraint, lambda estimate: 164.395	2.48214e-07	72.7966
+Total Steps: 2469, Runtime: 1.0, Compliance loss 328.789386
+objective, constraint, lambda estimate: 164.395	4.56954e-07	72.761
+Total Steps: 2470, Runtime: 1.0, Compliance loss 328.789240
+objective, constraint, lambda estimate: 164.395	-1.57988e-07	72.6899
+Total Steps: 2471, Runtime: 1.1, Compliance loss 328.789101
+objective, constraint, lambda estimate: 164.395	-4.40123e-07	72.6899
+Total Steps: 2472, Runtime: 1.0, Compliance loss 328.789003
+objective, constraint, lambda estimate: 164.394	-5.47897e-07	72.6899
+Total Steps: 2473, Runtime: 1.0, Compliance loss 328.788921
+objective, constraint, lambda estimate: 164.394	-5.94305e-07	72.6899
+Total Steps: 2474, Runtime: 1.0, Compliance loss 328.788834
+objective, constraint, lambda estimate: 164.394	-6.70397e-07	72.6899
+Total Steps: 2475, Runtime: 1.0, Compliance loss 328.788723
+objective, constraint, lambda estimate: 164.394	-8.58406e-07	72.6899
+Total Steps: 2476, Runtime: 1.0, Compliance loss 328.788568
+objective, constraint, lambda estimate: 164.394	8.17158e-07	72.761
+Total Steps: 2477, Runtime: 1.1, Compliance loss 328.788646
+objective, constraint, lambda estimate: 164.394	-2.09346e-07	72.6899
+Total Steps: 2478, Runtime: 1.0, Compliance loss 328.788279
+objective, constraint, lambda estimate: 164.394	4.75927e-07	72.761
+Total Steps: 2479, Runtime: 1.1, Compliance loss 328.788086
+objective, constraint, lambda estimate: 164.394	2.34044e-07	72.761
+Total Steps: 2480, Runtime: 1.0, Compliance loss 328.787657
+objective, constraint, lambda estimate: 164.394	9.8679e-07	72.832
+Total Steps: 2481, Runtime: 1.1, Compliance loss 328.787234
+objective, constraint, lambda estimate: 164.393	1.61171e-08	72.832
+Total Steps: 2482, Runtime: 1.0, Compliance loss 328.786377
+objective, constraint, lambda estimate: 164.393	2.59145e-07	72.9387
+Total Steps: 2483, Runtime: 1.1, Compliance loss 328.785469
+objective, constraint, lambda estimate: 164.392	-5.76819e-07	72.9743
+Total Steps: 2484, Runtime: 1.0, Compliance loss 328.784251
+objective, constraint, lambda estimate: 164.392	-3.78839e-07	73.0812
+Total Steps: 2485, Runtime: 1.1, Compliance loss 328.783018
+objective, constraint, lambda estimate: 164.391	5.14072e-08	73.0812
+Total Steps: 2486, Runtime: 1.0, Compliance loss 328.781946
+objective, constraint, lambda estimate: 164.39	-6.15057e-07	73.0812
+Total Steps: 2487, Runtime: 1.0, Compliance loss 328.780595
+objective, constraint, lambda estimate: 164.39	1.24103e-07	73.0455
+Total Steps: 2488, Runtime: 1.0, Compliance loss 328.779634
+objective, constraint, lambda estimate: 164.389	3.85048e-07	73.0455
+Total Steps: 2489, Runtime: 1.0, Compliance loss 328.778629
+objective, constraint, lambda estimate: 164.389	4.34948e-07	73.0455
+Total Steps: 2490, Runtime: 1.0, Compliance loss 328.777661
+objective, constraint, lambda estimate: 164.389	1.77849e-07	72.9386
+Total Steps: 2491, Runtime: 1.1, Compliance loss 328.777159
+objective, constraint, lambda estimate: 164.388	2.53218e-07	72.9386
+Total Steps: 2492, Runtime: 1.0, Compliance loss 328.776759
+objective, constraint, lambda estimate: 164.388	-1.69812e-07	72.9386
+Total Steps: 2493, Runtime: 1.0, Compliance loss 328.776243
+objective, constraint, lambda estimate: 164.388	-6.9053e-07	72.9386
+Total Steps: 2494, Runtime: 1.0, Compliance loss 328.775741
+objective, constraint, lambda estimate: 164.388	8.27595e-07	72.9386
+Total Steps: 2495, Runtime: 1.0, Compliance loss 328.775774
+objective, constraint, lambda estimate: 164.388	-4.77773e-07	72.8317
+Total Steps: 2496, Runtime: 1.1, Compliance loss 328.775440
+objective, constraint, lambda estimate: 164.388	8.71589e-07	72.9029
+Total Steps: 2497, Runtime: 1.2, Compliance loss 328.775502
+objective, constraint, lambda estimate: 164.388	-2.07156e-07	72.7961
+Total Steps: 2498, Runtime: 1.0, Compliance loss 328.775239
+objective, constraint, lambda estimate: 164.388	-2.98102e-07	72.7961
+Total Steps: 2499, Runtime: 1.0, Compliance loss 328.775135
+objective, constraint, lambda estimate: 164.388	-3.08697e-07	72.7961
+Total Steps: 2500, Runtime: 1.0, Compliance loss 328.775037
+objective, constraint, lambda estimate: 164.387	-3.16565e-07	72.7961
+Total Steps: 2501, Runtime: 1.0, Compliance loss 328.774933
+objective, constraint, lambda estimate: 164.387	-3.56088e-07	72.7961
+Total Steps: 2502, Runtime: 1.0, Compliance loss 328.774817
+objective, constraint, lambda estimate: 164.387	-4.51875e-07	72.7961
+Total Steps: 2503, Runtime: 1.0, Compliance loss 328.774685
+objective, constraint, lambda estimate: 164.387	-3.77118e-07	72.7961
+Total Steps: 2504, Runtime: 1.0, Compliance loss 328.774574
+objective, constraint, lambda estimate: 164.387	3.50095e-07	72.7961
+Total Steps: 2505, Runtime: 1.0, Compliance loss 328.774563
+objective, constraint, lambda estimate: 164.387	8.30268e-07	72.7961
+Total Steps: 2506, Runtime: 1.0, Compliance loss 328.774497
+objective, constraint, lambda estimate: 164.387	-6.29035e-10	72.7605
+Total Steps: 2507, Runtime: 1.1, Compliance loss 328.774221
+objective, constraint, lambda estimate: 164.387	-9.93372e-07	72.7605
+Total Steps: 2508, Runtime: 1.2, Compliance loss 328.773904
+objective, constraint, lambda estimate: 164.387	8.94169e-07	72.8672
+Total Steps: 2509, Runtime: 1.1, Compliance loss 328.773992
+objective, constraint, lambda estimate: 164.387	5.06553e-07	72.8139
+Total Steps: 2510, Runtime: 1.0, Compliance loss 328.773741
+objective, constraint, lambda estimate: 164.387	-1.05235e-07	72.8139
+Total Steps: 2511, Runtime: 1.0, Compliance loss 328.773459
+objective, constraint, lambda estimate: 164.387	-4.97141e-07	72.8139
+Total Steps: 2512, Runtime: 1.0, Compliance loss 328.773241
+objective, constraint, lambda estimate: 164.387	-9.81678e-07	72.7606
+Total Steps: 2513, Runtime: 1.1, Compliance loss 328.773095
+objective, constraint, lambda estimate: 164.387	7.47594e-07	72.8317
+Total Steps: 2514, Runtime: 1.1, Compliance loss 328.773275
+objective, constraint, lambda estimate: 164.386	-8.40809e-07	72.725
+Total Steps: 2515, Runtime: 1.1, Compliance loss 328.772975
+objective, constraint, lambda estimate: 164.387	4.8854e-07	72.8139
+Total Steps: 2516, Runtime: 1.1, Compliance loss 328.773100
+objective, constraint, lambda estimate: 164.386	-9.32918e-07	72.725
+Total Steps: 2517, Runtime: 1.3, Compliance loss 328.772824
+objective, constraint, lambda estimate: 164.386	5.19752e-07	72.8139
+Total Steps: 2518, Runtime: 1.4, Compliance loss 328.772961
+objective, constraint, lambda estimate: 164.386	-8.35506e-07	72.725
+Total Steps: 2519, Runtime: 1.2, Compliance loss 328.772679
+objective, constraint, lambda estimate: 164.386	-9.32957e-07	72.7606
+Total Steps: 2520, Runtime: 1.2, Compliance loss 328.772564
+objective, constraint, lambda estimate: 164.386	-7.68676e-07	72.7606
+Total Steps: 2521, Runtime: 1.1, Compliance loss 328.772466
+objective, constraint, lambda estimate: 164.386	-8.2995e-07	72.7606
+Total Steps: 2522, Runtime: 1.0, Compliance loss 328.772300
+objective, constraint, lambda estimate: 164.386	8.63346e-07	72.8317
+Total Steps: 2523, Runtime: 1.2, Compliance loss 328.772343
+objective, constraint, lambda estimate: 164.386	-2.76286e-07	72.7606
+Total Steps: 2524, Runtime: 1.1, Compliance loss 328.771916
+objective, constraint, lambda estimate: 164.386	2.17188e-07	72.8317
+Total Steps: 2525, Runtime: 1.1, Compliance loss 328.771664
+objective, constraint, lambda estimate: 164.386	6.53284e-08	72.8317
+Total Steps: 2526, Runtime: 1.0, Compliance loss 328.771295
+objective, constraint, lambda estimate: 164.385	-2.82412e-07	72.8317
+Total Steps: 2527, Runtime: 1.0, Compliance loss 328.770926
+objective, constraint, lambda estimate: 164.385	-5.29132e-07	72.7606
+Total Steps: 2528, Runtime: 1.0, Compliance loss 328.770829
+objective, constraint, lambda estimate: 164.385	-3.21329e-07	72.7606
+Total Steps: 2529, Runtime: 1.0, Compliance loss 328.770806
+objective, constraint, lambda estimate: 164.385	1.05216e-07	72.7606
+Total Steps: 2530, Runtime: 1.1, Compliance loss 328.770807
+objective, constraint, lambda estimate: 164.385	4.91607e-07	72.7606
+Total Steps: 2531, Runtime: 1.1, Compliance loss 328.770791
+objective, constraint, lambda estimate: 164.385	7.91589e-07	72.7606
+Total Steps: 2532, Runtime: 1.1, Compliance loss 328.770748
+objective, constraint, lambda estimate: 164.385	9.40564e-07	72.7606
+Total Steps: 2533, Runtime: 1.1, Compliance loss 328.770665
+objective, constraint, lambda estimate: 164.385	9.05882e-07	72.7606
+Total Steps: 2534, Runtime: 1.1, Compliance loss 328.770534
+objective, constraint, lambda estimate: 164.385	6.01788e-07	72.7606
+Total Steps: 2535, Runtime: 1.1, Compliance loss 328.770337
+objective, constraint, lambda estimate: 164.385	-4.94695e-08	72.7606
+Total Steps: 2536, Runtime: 1.0, Compliance loss 328.770057
+objective, constraint, lambda estimate: 164.385	9.28078e-07	72.8317
+Total Steps: 2537, Runtime: 1.1, Compliance loss 328.769978
+objective, constraint, lambda estimate: 164.385	-9.79052e-07	72.7606
+Total Steps: 2538, Runtime: 1.1, Compliance loss 328.769435
+objective, constraint, lambda estimate: 164.385	-2.70766e-07	72.8672
+Total Steps: 2539, Runtime: 1.0, Compliance loss 328.769224
+objective, constraint, lambda estimate: 164.384	-6.90069e-07	72.8672
+Total Steps: 2540, Runtime: 1.0, Compliance loss 328.768792
+objective, constraint, lambda estimate: 164.384	5.1786e-07	72.9561
+Total Steps: 2541, Runtime: 1.2, Compliance loss 328.768532
+objective, constraint, lambda estimate: 164.384	-5.31394e-07	72.9027
+Total Steps: 2542, Runtime: 1.1, Compliance loss 328.767907
+objective, constraint, lambda estimate: 164.384	6.70761e-07	72.9739
+Total Steps: 2543, Runtime: 1.0, Compliance loss 328.767559
+objective, constraint, lambda estimate: 164.383	1.83515e-07	72.9739
+Total Steps: 2544, Runtime: 1.0, Compliance loss 328.766811
+objective, constraint, lambda estimate: 164.383	7.18504e-08	73.0452
+Total Steps: 2545, Runtime: 1.0, Compliance loss 328.765926
+objective, constraint, lambda estimate: 164.383	3.89992e-07	73.1165
+Total Steps: 2546, Runtime: 1.1, Compliance loss 328.765012
+objective, constraint, lambda estimate: 164.382	5.19674e-07	73.1165
+Total Steps: 2547, Runtime: 1.0, Compliance loss 328.764147
+objective, constraint, lambda estimate: 164.382	-6.57975e-07	73.0095
+Total Steps: 2548, Runtime: 1.0, Compliance loss 328.763328
+objective, constraint, lambda estimate: 164.382	-8.5027e-07	72.8669
+Total Steps: 2549, Runtime: 1.0, Compliance loss 328.763215
+objective, constraint, lambda estimate: 164.382	-4.78367e-07	72.8669
+Total Steps: 2550, Runtime: 1.0, Compliance loss 328.763182
+objective, constraint, lambda estimate: 164.382	-7.72568e-08	72.8669
+Total Steps: 2551, Runtime: 1.0, Compliance loss 328.763134
+objective, constraint, lambda estimate: 164.382	1.96233e-07	72.8669
+Total Steps: 2552, Runtime: 1.0, Compliance loss 328.763041
+objective, constraint, lambda estimate: 164.381	2.34155e-07	72.8669
+Total Steps: 2553, Runtime: 1.0, Compliance loss 328.762881
+objective, constraint, lambda estimate: 164.381	-7.23756e-08	72.8669
+Total Steps: 2554, Runtime: 1.0, Compliance loss 328.762628
+objective, constraint, lambda estimate: 164.381	-8.52093e-07	72.8669
+Total Steps: 2555, Runtime: 1.0, Compliance loss 328.762252
+objective, constraint, lambda estimate: 164.381	9.62829e-07	72.9737
+Total Steps: 2556, Runtime: 1.0, Compliance loss 328.762192
+objective, constraint, lambda estimate: 164.381	-6.32677e-07	72.9025
+Total Steps: 2557, Runtime: 1.0, Compliance loss 328.761564
+objective, constraint, lambda estimate: 164.381	4.18605e-07	73.0093
+Total Steps: 2558, Runtime: 1.0, Compliance loss 328.761287
+objective, constraint, lambda estimate: 164.38	7.24952e-07	73.0093
+Total Steps: 2559, Runtime: 1.0, Compliance loss 328.760931
+objective, constraint, lambda estimate: 164.38	-6.49678e-07	72.9025
+Total Steps: 2560, Runtime: 1.1, Compliance loss 328.760569
+objective, constraint, lambda estimate: 164.38	6.78322e-07	72.9737
+Total Steps: 2561, Runtime: 1.1, Compliance loss 328.760647
+objective, constraint, lambda estimate: 164.38	-4.38177e-07	72.9025
+Total Steps: 2562, Runtime: 1.1, Compliance loss 328.760375
+objective, constraint, lambda estimate: 164.38	-5.93885e-07	72.9025
+Total Steps: 2563, Runtime: 1.0, Compliance loss 328.760276
+objective, constraint, lambda estimate: 164.38	3.89028e-07	72.9025
+Total Steps: 2564, Runtime: 1.0, Compliance loss 328.760371
+objective, constraint, lambda estimate: 164.38	-6.1937e-07	72.8313
+Total Steps: 2565, Runtime: 1.1, Compliance loss 328.760177
+objective, constraint, lambda estimate: 164.38	7.71811e-07	72.9024
+Total Steps: 2566, Runtime: 1.0, Compliance loss 328.760333
+objective, constraint, lambda estimate: 164.38	-5.92658e-08	72.8313
+Total Steps: 2567, Runtime: 1.1, Compliance loss 328.760167
+objective, constraint, lambda estimate: 164.38	-6.29352e-07	72.8313
+Total Steps: 2568, Runtime: 1.0, Compliance loss 328.760042
+objective, constraint, lambda estimate: 164.38	-5.03782e-07	72.8491
+Total Steps: 2569, Runtime: 1.0, Compliance loss 328.760021
+objective, constraint, lambda estimate: 164.38	-3.02992e-07	72.8491
+Total Steps: 2570, Runtime: 1.0, Compliance loss 328.760015
+objective, constraint, lambda estimate: 164.38	-8.57703e-07	72.7957
+Total Steps: 2571, Runtime: 1.0, Compliance loss 328.759917
+objective, constraint, lambda estimate: 164.38	-9.55966e-07	72.7957
+Total Steps: 2572, Runtime: 1.0, Compliance loss 328.759888
+objective, constraint, lambda estimate: 164.38	-8.85467e-07	72.7957
+Total Steps: 2573, Runtime: 1.0, Compliance loss 328.759882
+objective, constraint, lambda estimate: 164.38	-6.90668e-07	72.7957
+Total Steps: 2574, Runtime: 1.0, Compliance loss 328.759892
+objective, constraint, lambda estimate: 164.38	-4.02868e-07	72.7957
+Total Steps: 2575, Runtime: 1.0, Compliance loss 328.759913
+objective, constraint, lambda estimate: 164.38	-5.42991e-08	72.7957
+Total Steps: 2576, Runtime: 1.0, Compliance loss 328.759940
+objective, constraint, lambda estimate: 164.38	3.26568e-07	72.7957
+Total Steps: 2577, Runtime: 1.0, Compliance loss 328.759966
+objective, constraint, lambda estimate: 164.38	7.16957e-07	72.7957
+Total Steps: 2578, Runtime: 1.0, Compliance loss 328.759987
+objective, constraint, lambda estimate: 164.38	-9.47553e-07	72.7246
+Total Steps: 2579, Runtime: 1.1, Compliance loss 328.759701
+objective, constraint, lambda estimate: 164.38	7.13683e-07	72.8312
+Total Steps: 2580, Runtime: 1.0, Compliance loss 328.759888
+objective, constraint, lambda estimate: 164.38	9.88084e-07	72.7957
+Total Steps: 2581, Runtime: 1.0, Compliance loss 328.759857
+objective, constraint, lambda estimate: 164.38	-9.12723e-07	72.7246
+Total Steps: 2582, Runtime: 1.0, Compliance loss 328.759489
+objective, constraint, lambda estimate: 164.38	3.66479e-07	72.8312
+Total Steps: 2583, Runtime: 1.1, Compliance loss 328.759557
+objective, constraint, lambda estimate: 164.38	8.27016e-08	72.7957
+Total Steps: 2584, Runtime: 1.0, Compliance loss 328.759360
+objective, constraint, lambda estimate: 164.38	-5.4101e-07	72.7957
+Total Steps: 2585, Runtime: 1.0, Compliance loss 328.759065
+objective, constraint, lambda estimate: 164.379	3.88599e-07	72.8668
+Total Steps: 2586, Runtime: 1.1, Compliance loss 328.758934
+objective, constraint, lambda estimate: 164.379	3.37674e-07	72.8668
+Total Steps: 2587, Runtime: 1.0, Compliance loss 328.758583
+objective, constraint, lambda estimate: 164.379	-7.43625e-07	72.8668
+Total Steps: 2588, Runtime: 1.0, Compliance loss 328.757994
+objective, constraint, lambda estimate: 164.379	3.25798e-07	72.9735
+Total Steps: 2589, Runtime: 1.0, Compliance loss 328.757641
+objective, constraint, lambda estimate: 164.379	3.46396e-07	72.9735
+Total Steps: 2590, Runtime: 1.0, Compliance loss 328.757136
+objective, constraint, lambda estimate: 164.378	5.33507e-08	72.9379
+Total Steps: 2591, Runtime: 1.0, Compliance loss 328.756746
+objective, constraint, lambda estimate: 164.378	-2.26667e-09	72.9379
+Total Steps: 2592, Runtime: 1.0, Compliance loss 328.756445
+objective, constraint, lambda estimate: 164.378	-7.29531e-07	72.9379
+Total Steps: 2593, Runtime: 1.0, Compliance loss 328.756008
+objective, constraint, lambda estimate: 164.378	1.15904e-07	73.0092
+Total Steps: 2594, Runtime: 1.1, Compliance loss 328.755783
+objective, constraint, lambda estimate: 164.378	-7.93322e-07	72.9379
+Total Steps: 2595, Runtime: 1.0, Compliance loss 328.755398
+objective, constraint, lambda estimate: 164.378	-1.82576e-07	72.9379
+Total Steps: 2596, Runtime: 0.9, Compliance loss 328.755357
+objective, constraint, lambda estimate: 164.378	2.50651e-07	72.9379
+Total Steps: 2597, Runtime: 1.0, Compliance loss 328.755263
+objective, constraint, lambda estimate: 164.378	7.20192e-07	72.9379
+Total Steps: 2598, Runtime: 1.0, Compliance loss 328.755133
+objective, constraint, lambda estimate: 164.377	9.28853e-07	72.9379
+Total Steps: 2599, Runtime: 1.0, Compliance loss 328.754895
+objective, constraint, lambda estimate: 164.377	4.78078e-07	72.9379
+Total Steps: 2600, Runtime: 1.0, Compliance loss 328.754454
+objective, constraint, lambda estimate: 164.377	-8.63121e-07	72.9379
+Total Steps: 2601, Runtime: 1.0, Compliance loss 328.753734
+objective, constraint, lambda estimate: 164.377	2.86398e-07	73.0448
+Total Steps: 2602, Runtime: 1.1, Compliance loss 328.753284
+objective, constraint, lambda estimate: 164.376	7.34131e-07	73.0448
+Total Steps: 2603, Runtime: 1.0, Compliance loss 328.752770
+objective, constraint, lambda estimate: 164.376	8.42823e-07	73.0448
+Total Steps: 2604, Runtime: 1.0, Compliance loss 328.752263
+objective, constraint, lambda estimate: 164.376	-2.67547e-07	72.9379
+Total Steps: 2605, Runtime: 1.0, Compliance loss 328.751997
+objective, constraint, lambda estimate: 164.376	5.24033e-07	72.9913
+Total Steps: 2606, Runtime: 1.1, Compliance loss 328.752007
+objective, constraint, lambda estimate: 164.376	-1.28375e-07	72.9379
+Total Steps: 2607, Runtime: 1.0, Compliance loss 328.751812
+objective, constraint, lambda estimate: 164.376	2.23221e-07	72.9379
+Total Steps: 2608, Runtime: 1.0, Compliance loss 328.751777
+objective, constraint, lambda estimate: 164.376	6.09042e-07	72.9379
+Total Steps: 2609, Runtime: 1.0, Compliance loss 328.751728
+objective, constraint, lambda estimate: 164.376	-8.64492e-07	72.8667
+Total Steps: 2610, Runtime: 1.0, Compliance loss 328.751384
+objective, constraint, lambda estimate: 164.376	8.83207e-07	72.9735
+Total Steps: 2611, Runtime: 1.0, Compliance loss 328.751469
+objective, constraint, lambda estimate: 164.376	8.64626e-07	72.9379
+Total Steps: 2612, Runtime: 1.0, Compliance loss 328.751245
+objective, constraint, lambda estimate: 164.375	3.38418e-07	72.9379
+Total Steps: 2613, Runtime: 1.0, Compliance loss 328.750885
+objective, constraint, lambda estimate: 164.375	-8.53994e-07	72.9379
+Total Steps: 2614, Runtime: 1.0, Compliance loss 328.750361
+objective, constraint, lambda estimate: 164.375	7.12387e-07	73.0447
+Total Steps: 2615, Runtime: 1.0, Compliance loss 328.750207
+objective, constraint, lambda estimate: 164.375	-7.87765e-07	72.9378
+Total Steps: 2616, Runtime: 1.0, Compliance loss 328.749682
+objective, constraint, lambda estimate: 164.375	-8.67342e-07	72.9378
+Total Steps: 2617, Runtime: 0.9, Compliance loss 328.749467
+objective, constraint, lambda estimate: 164.375	7.44057e-07	73.0091
+Total Steps: 2618, Runtime: 1.0, Compliance loss 328.749437
+objective, constraint, lambda estimate: 164.374	-7.38136e-07	72.9378
+Total Steps: 2619, Runtime: 1.1, Compliance loss 328.748887
+objective, constraint, lambda estimate: 164.374	8.26912e-07	73.0447
+Total Steps: 2620, Runtime: 1.0, Compliance loss 328.748772
+objective, constraint, lambda estimate: 164.374	9.16099e-07	73.0091
+Total Steps: 2621, Runtime: 1.0, Compliance loss 328.748484
+objective, constraint, lambda estimate: 164.374	5.60191e-09	72.9022
+Total Steps: 2622, Runtime: 1.0, Compliance loss 328.748318
+objective, constraint, lambda estimate: 164.374	-5.2672e-07	72.9022
+Total Steps: 2623, Runtime: 1.0, Compliance loss 328.748204
+objective, constraint, lambda estimate: 164.374	-9.10787e-07	72.9022
+Total Steps: 2624, Runtime: 1.0, Compliance loss 328.748108
+objective, constraint, lambda estimate: 164.374	-1.7188e-07	72.9378
+Total Steps: 2625, Runtime: 1.0, Compliance loss 328.748172
+objective, constraint, lambda estimate: 164.374	4.19857e-07	72.9378
+Total Steps: 2626, Runtime: 1.0, Compliance loss 328.748208
+objective, constraint, lambda estimate: 164.374	8.82842e-07	72.9378
+Total Steps: 2627, Runtime: 0.9, Compliance loss 328.748220
+objective, constraint, lambda estimate: 164.374	-8.69911e-07	72.8666
+Total Steps: 2628, Runtime: 1.0, Compliance loss 328.747901
+objective, constraint, lambda estimate: 164.374	6.7872e-07	72.9734
+Total Steps: 2629, Runtime: 1.0, Compliance loss 328.748054
+objective, constraint, lambda estimate: 164.374	7.00263e-07	72.9378
+Total Steps: 2630, Runtime: 1.0, Compliance loss 328.747973
+objective, constraint, lambda estimate: 164.374	5.38618e-07	72.9378
+Total Steps: 2631, Runtime: 1.0, Compliance loss 328.747851
+objective, constraint, lambda estimate: 164.374	1.37397e-07	72.9378
+Total Steps: 2632, Runtime: 1.0, Compliance loss 328.747678
+objective, constraint, lambda estimate: 164.374	-5.45027e-07	72.9378
+Total Steps: 2633, Runtime: 1.0, Compliance loss 328.747441
+objective, constraint, lambda estimate: 164.374	5.61396e-07	73.009
+Total Steps: 2634, Runtime: 1.0, Compliance loss 328.747438
+objective, constraint, lambda estimate: 164.374	9.34897e-07	73.009
+Total Steps: 2635, Runtime: 1.0, Compliance loss 328.747293
+objective, constraint, lambda estimate: 164.374	6.48827e-07	73.009
+Total Steps: 2636, Runtime: 0.9, Compliance loss 328.747005
+objective, constraint, lambda estimate: 164.373	-3.26951e-07	73.009
+Total Steps: 2637, Runtime: 1.0, Compliance loss 328.746555
+objective, constraint, lambda estimate: 164.373	8.10027e-08	73.0803
+Total Steps: 2638, Runtime: 1.1, Compliance loss 328.746228
+objective, constraint, lambda estimate: 164.373	-7.77039e-07	73.0803
+Total Steps: 2639, Runtime: 1.0, Compliance loss 328.745621
+objective, constraint, lambda estimate: 164.373	7.69207e-07	73.1874
+Total Steps: 2640, Runtime: 1.0, Compliance loss 328.745301
+objective, constraint, lambda estimate: 164.372	-5.85461e-07	73.0803
+Total Steps: 2641, Runtime: 1.1, Compliance loss 328.744634
+objective, constraint, lambda estimate: 164.372	5.28466e-07	73.1338
+Total Steps: 2642, Runtime: 1.1, Compliance loss 328.744467
+objective, constraint, lambda estimate: 164.372	4.41124e-08	73.0446
+Total Steps: 2643, Runtime: 1.3, Compliance loss 328.744274
+objective, constraint, lambda estimate: 164.372	-3.7066e-07	73.0446
+Total Steps: 2644, Runtime: 1.1, Compliance loss 328.744077
+objective, constraint, lambda estimate: 164.372	-2.57179e-07	73.0446
+Total Steps: 2645, Runtime: 1.0, Compliance loss 328.743956
+objective, constraint, lambda estimate: 164.372	8.17335e-07	73.0446
+Total Steps: 2646, Runtime: 1.0, Compliance loss 328.743975
+objective, constraint, lambda estimate: 164.372	4.99957e-07	73.0089
+Total Steps: 2647, Runtime: 1.0, Compliance loss 328.743738
+objective, constraint, lambda estimate: 164.372	-1.17007e-07	73.0089
+Total Steps: 2648, Runtime: 0.9, Compliance loss 328.743388
+objective, constraint, lambda estimate: 164.372	8.70981e-07	73.0803
+Total Steps: 2649, Runtime: 1.0, Compliance loss 328.743189
+objective, constraint, lambda estimate: 164.371	8.82465e-07	73.0803
+Total Steps: 2650, Runtime: 0.9, Compliance loss 328.742771
+objective, constraint, lambda estimate: 164.371	5.11845e-07	73.0803
+Total Steps: 2651, Runtime: 1.0, Compliance loss 328.742290
+objective, constraint, lambda estimate: 164.371	-8.85791e-07	73.0089
+Total Steps: 2652, Runtime: 1.1, Compliance loss 328.741795
+objective, constraint, lambda estimate: 164.371	5.57222e-07	73.0803
+Total Steps: 2653, Runtime: 1.1, Compliance loss 328.741732
+objective, constraint, lambda estimate: 164.371	-4.94512e-07	73.0268
+Total Steps: 2654, Runtime: 1.1, Compliance loss 328.741182
+objective, constraint, lambda estimate: 164.37	2.87035e-07	73.1159
+Total Steps: 2655, Runtime: 1.1, Compliance loss 328.740733
+objective, constraint, lambda estimate: 164.37	-6.75844e-07	73.1159
+Total Steps: 2656, Runtime: 1.0, Compliance loss 328.739816
+objective, constraint, lambda estimate: 164.37	5.81869e-07	73.223
+Total Steps: 2657, Runtime: 1.2, Compliance loss 328.739151
+objective, constraint, lambda estimate: 164.369	-9.07996e-07	73.1515
+Total Steps: 2658, Runtime: 1.1, Compliance loss 328.738174
+objective, constraint, lambda estimate: 164.369	1.92042e-07	73.1515
+Total Steps: 2659, Runtime: 1.0, Compliance loss 328.737932
+objective, constraint, lambda estimate: 164.369	-3.09619e-07	73.0444
+Total Steps: 2660, Runtime: 1.1, Compliance loss 328.737777
+objective, constraint, lambda estimate: 164.369	-5.36069e-07	73.0444
+Total Steps: 2661, Runtime: 1.0, Compliance loss 328.737653
+objective, constraint, lambda estimate: 164.369	-7.14735e-07	73.0444
+Total Steps: 2662, Runtime: 1.0, Compliance loss 328.737529
+objective, constraint, lambda estimate: 164.369	-9.08968e-07	73.0444
+Total Steps: 2663, Runtime: 1.2, Compliance loss 328.737401
+objective, constraint, lambda estimate: 164.369	-5.20547e-08	73.0801
+Total Steps: 2664, Runtime: 1.1, Compliance loss 328.737431
+objective, constraint, lambda estimate: 164.369	6.583e-07	73.0801
+Total Steps: 2665, Runtime: 1.0, Compliance loss 328.737448
+objective, constraint, lambda estimate: 164.369	-7.90166e-07	73.0087
+Total Steps: 2666, Runtime: 1.0, Compliance loss 328.737161
+objective, constraint, lambda estimate: 164.369	2.68839e-07	73.08
+Total Steps: 2667, Runtime: 1.1, Compliance loss 328.737251
+objective, constraint, lambda estimate: 164.369	-2.98374e-07	73.0087
+Total Steps: 2668, Runtime: 1.1, Compliance loss 328.737125
+objective, constraint, lambda estimate: 164.369	-1.06167e-07	73.0087
+Total Steps: 2669, Runtime: 1.0, Compliance loss 328.737120
+objective, constraint, lambda estimate: 164.369	1.61869e-07	73.0087
+Total Steps: 2670, Runtime: 1.0, Compliance loss 328.737120
+objective, constraint, lambda estimate: 164.369	4.45021e-07	73.0087
+Total Steps: 2671, Runtime: 1.0, Compliance loss 328.737115
+objective, constraint, lambda estimate: 164.369	7.00503e-07	73.0087
+Total Steps: 2672, Runtime: 1.0, Compliance loss 328.737096
+objective, constraint, lambda estimate: 164.369	8.86822e-07	73.0087
+Total Steps: 2673, Runtime: 1.0, Compliance loss 328.737054
+objective, constraint, lambda estimate: 164.368	9.80368e-07	73.0087
+Total Steps: 2674, Runtime: 1.0, Compliance loss 328.736981
+objective, constraint, lambda estimate: 164.368	9.64895e-07	73.0087
+Total Steps: 2675, Runtime: 1.0, Compliance loss 328.736868
+objective, constraint, lambda estimate: 164.368	7.08451e-07	73.0087
+Total Steps: 2676, Runtime: 1.0, Compliance loss 328.736688
+objective, constraint, lambda estimate: 164.368	1.28336e-07	73.0087
+Total Steps: 2677, Runtime: 1.0, Compliance loss 328.736419
+objective, constraint, lambda estimate: 164.368	-8.8133e-07	73.0087
+Total Steps: 2678, Runtime: 1.0, Compliance loss 328.736032
+objective, constraint, lambda estimate: 164.368	7.49183e-07	73.1157
+Total Steps: 2679, Runtime: 1.1, Compliance loss 328.735965
+objective, constraint, lambda estimate: 164.368	7.05137e-08	73.08
+Total Steps: 2680, Runtime: 1.0, Compliance loss 328.735486
+objective, constraint, lambda estimate: 164.368	-5.04332e-07	73.0979
+Total Steps: 2681, Runtime: 1.0, Compliance loss 328.735021
+objective, constraint, lambda estimate: 164.367	4.73491e-07	73.1514
+Total Steps: 2682, Runtime: 1.1, Compliance loss 328.734839
+objective, constraint, lambda estimate: 164.367	-6.66827e-08	73.0443
+Total Steps: 2683, Runtime: 1.1, Compliance loss 328.734689
+objective, constraint, lambda estimate: 164.367	-4.25171e-07	73.0443
+Total Steps: 2684, Runtime: 1.0, Compliance loss 328.734559
+objective, constraint, lambda estimate: 164.367	-8.00628e-07	73.0443
+Total Steps: 2685, Runtime: 1.0, Compliance loss 328.734419
+objective, constraint, lambda estimate: 164.367	-1.97118e-07	73.08
+Total Steps: 2686, Runtime: 1.1, Compliance loss 328.734413
+objective, constraint, lambda estimate: 164.367	1.18584e-07	73.08
+Total Steps: 2687, Runtime: 1.0, Compliance loss 328.734356
+objective, constraint, lambda estimate: 164.367	1.88708e-07	73.08
+Total Steps: 2688, Runtime: 1.0, Compliance loss 328.734254
+objective, constraint, lambda estimate: 164.367	2.42069e-08	73.08
+Total Steps: 2689, Runtime: 1.0, Compliance loss 328.734110
+objective, constraint, lambda estimate: 164.367	-3.63351e-07	73.08
+Total Steps: 2690, Runtime: 1.0, Compliance loss 328.733928
+objective, constraint, lambda estimate: 164.367	-9.49096e-07	73.08
+Total Steps: 2691, Runtime: 1.0, Compliance loss 328.733717
+objective, constraint, lambda estimate: 164.367	4.59568e-07	73.1514
+Total Steps: 2692, Runtime: 1.0, Compliance loss 328.733802
+objective, constraint, lambda estimate: 164.367	-3.15805e-07	73.0443
+Total Steps: 2693, Runtime: 1.1, Compliance loss 328.733632
+objective, constraint, lambda estimate: 164.367	6.19937e-08	73.0443
+Total Steps: 2694, Runtime: 1.0, Compliance loss 328.733659
+objective, constraint, lambda estimate: 164.367	5.35974e-07	73.0443
+Total Steps: 2695, Runtime: 1.0, Compliance loss 328.733693
+objective, constraint, lambda estimate: 164.367	-8.3566e-09	73.0086
+Total Steps: 2696, Runtime: 1.1, Compliance loss 328.733569
+objective, constraint, lambda estimate: 164.367	-3.58724e-07	73.0086
+Total Steps: 2697, Runtime: 1.1, Compliance loss 328.733460
+objective, constraint, lambda estimate: 164.367	-6.9418e-07	73.0086
+Total Steps: 2698, Runtime: 1.1, Compliance loss 328.733335
+objective, constraint, lambda estimate: 164.367	4.78798e-07	73.0621
+Total Steps: 2699, Runtime: 1.1, Compliance loss 328.733408
+mbb-900x300-uniform-to-endr13_voxelfem_optim-OC_900x300_3000_MbbBeamS88_Vol0.3_iter2699.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/mbb-900x300-uniform-to-endr13/.
+objective, constraint, lambda estimate: 164.367	-3.46597e-07	73.0086
+Total Steps: 2700, Runtime: 1.1, Compliance loss 328.733159
+objective, constraint, lambda estimate: 164.367	7.89363e-07	73.08
+Total Steps: 2701, Runtime: 1.1, Compliance loss 328.733158
+objective, constraint, lambda estimate: 164.366	-8.54922e-07	73.0086
+Total Steps: 2702, Runtime: 1.1, Compliance loss 328.732704
+objective, constraint, lambda estimate: 164.366	3.79954e-07	73.1156
+Total Steps: 2703, Runtime: 1.1, Compliance loss 328.732616
+objective, constraint, lambda estimate: 164.366	5.62921e-07	73.1156
+Total Steps: 2704, Runtime: 1.0, Compliance loss 328.732312
+objective, constraint, lambda estimate: 164.366	-1.6665e-07	73.1156
+Total Steps: 2705, Runtime: 1.0, Compliance loss 328.731815
+objective, constraint, lambda estimate: 164.366	-3.25892e-07	73.1156
+Total Steps: 2706, Runtime: 1.0, Compliance loss 328.731452
+objective, constraint, lambda estimate: 164.366	1.53882e-07	73.1156
+Total Steps: 2707, Runtime: 1.0, Compliance loss 328.731197
+objective, constraint, lambda estimate: 164.365	-3.00575e-07	73.1156
+Total Steps: 2708, Runtime: 1.0, Compliance loss 328.730666
+objective, constraint, lambda estimate: 164.365	-9.41783e-07	73.1513
+Total Steps: 2709, Runtime: 1.0, Compliance loss 328.729916
+objective, constraint, lambda estimate: 164.365	-1.46386e-07	73.2584
+Total Steps: 2710, Runtime: 1.1, Compliance loss 328.729132
+objective, constraint, lambda estimate: 164.364	-8.75882e-07	73.2584
+Total Steps: 2711, Runtime: 1.0, Compliance loss 328.728101
+objective, constraint, lambda estimate: 164.364	5.56585e-07	73.3478
+Total Steps: 2712, Runtime: 1.0, Compliance loss 328.727455
+objective, constraint, lambda estimate: 164.364	9.16613e-08	73.2225
+Total Steps: 2713, Runtime: 1.0, Compliance loss 328.727027
+objective, constraint, lambda estimate: 164.363	-6.84168e-07	73.151
+Total Steps: 2714, Runtime: 1.1, Compliance loss 328.726812
+objective, constraint, lambda estimate: 164.363	9.60854e-07	73.2224
+Total Steps: 2715, Runtime: 1.1, Compliance loss 328.726950
+objective, constraint, lambda estimate: 164.363	-1.35437e-07	73.1152
+Total Steps: 2716, Runtime: 1.1, Compliance loss 328.726709
+objective, constraint, lambda estimate: 164.363	-7.41496e-07	73.1152
+Total Steps: 2717, Runtime: 1.0, Compliance loss 328.726539
+objective, constraint, lambda estimate: 164.363	-2.16096e-07	73.151
+Total Steps: 2718, Runtime: 1.0, Compliance loss 328.726528
+objective, constraint, lambda estimate: 164.363	1.02472e-07	73.151
+Total Steps: 2719, Runtime: 1.0, Compliance loss 328.726481
+objective, constraint, lambda estimate: 164.363	2.57767e-07	73.151
+Total Steps: 2720, Runtime: 1.0, Compliance loss 328.726408
+objective, constraint, lambda estimate: 164.363	2.77503e-07	73.151
+Total Steps: 2721, Runtime: 1.0, Compliance loss 328.726314
+objective, constraint, lambda estimate: 164.363	1.85752e-07	73.151
+Total Steps: 2722, Runtime: 1.0, Compliance loss 328.726206
+objective, constraint, lambda estimate: 164.363	1.99833e-08	73.151
+Total Steps: 2723, Runtime: 1.0, Compliance loss 328.726092
+objective, constraint, lambda estimate: 164.363	3.61964e-07	73.151
+Total Steps: 2724, Runtime: 1.0, Compliance loss 328.726078
+objective, constraint, lambda estimate: 164.363	-6.15509e-07	73.0795
+Total Steps: 2725, Runtime: 1.1, Compliance loss 328.725902
+objective, constraint, lambda estimate: 164.363	8.83311e-07	73.1509
+Total Steps: 2726, Runtime: 1.1, Compliance loss 328.726090
+objective, constraint, lambda estimate: 164.363	6.65457e-08	73.0795
+Total Steps: 2727, Runtime: 1.1, Compliance loss 328.725940
+objective, constraint, lambda estimate: 164.363	-4.56563e-07	73.0795
+Total Steps: 2728, Runtime: 1.0, Compliance loss 328.725834
+objective, constraint, lambda estimate: 164.363	-7.88015e-07	73.0795
+Total Steps: 2729, Runtime: 1.0, Compliance loss 328.725756
+objective, constraint, lambda estimate: 164.363	-9.9988e-07	73.0795
+Total Steps: 2730, Runtime: 1.0, Compliance loss 328.725693
+objective, constraint, lambda estimate: 164.363	5.12662e-07	73.1331
+Total Steps: 2731, Runtime: 1.2, Compliance loss 328.725881
+objective, constraint, lambda estimate: 164.363	-6.66425e-07	73.0438
+Total Steps: 2732, Runtime: 1.1, Compliance loss 328.725671
+objective, constraint, lambda estimate: 164.363	-2.98817e-07	73.0795
+Total Steps: 2733, Runtime: 1.0, Compliance loss 328.725681
+objective, constraint, lambda estimate: 164.363	-1.39294e-08	73.0795
+Total Steps: 2734, Runtime: 1.0, Compliance loss 328.725668
+objective, constraint, lambda estimate: 164.363	1.73628e-07	73.0795
+Total Steps: 2735, Runtime: 1.0, Compliance loss 328.725623
+objective, constraint, lambda estimate: 164.363	2.19981e-07	73.0795
+Total Steps: 2736, Runtime: 1.0, Compliance loss 328.725534
+objective, constraint, lambda estimate: 164.363	5.86271e-08	73.0795
+Total Steps: 2737, Runtime: 1.0, Compliance loss 328.725382
+objective, constraint, lambda estimate: 164.363	-4.02304e-07	73.0795
+Total Steps: 2738, Runtime: 1.0, Compliance loss 328.725139
+objective, constraint, lambda estimate: 164.363	8.64623e-07	73.1509
+Total Steps: 2739, Runtime: 1.1, Compliance loss 328.725089
+objective, constraint, lambda estimate: 164.362	-9.51049e-07	73.0795
+Total Steps: 2740, Runtime: 1.1, Compliance loss 328.724514
+objective, constraint, lambda estimate: 164.362	-1.08032e-07	73.1866
+Total Steps: 2741, Runtime: 1.1, Compliance loss 328.724246
+objective, constraint, lambda estimate: 164.362	-2.54075e-08	73.1866
+Total Steps: 2742, Runtime: 1.0, Compliance loss 328.723868
+objective, constraint, lambda estimate: 164.362	6.57715e-08	73.1866
+Total Steps: 2743, Runtime: 1.0, Compliance loss 328.723562
+objective, constraint, lambda estimate: 164.362	6.98612e-07	73.1509
+Total Steps: 2744, Runtime: 1.0, Compliance loss 328.723557
+objective, constraint, lambda estimate: 164.362	-4.79768e-07	73.0974
+Total Steps: 2745, Runtime: 1.1, Compliance loss 328.723268
+objective, constraint, lambda estimate: 164.362	-7.8494e-08	73.1509
+Total Steps: 2746, Runtime: 1.2, Compliance loss 328.723186
+objective, constraint, lambda estimate: 164.362	-1.77619e-07	73.1509
+Total Steps: 2747, Runtime: 1.0, Compliance loss 328.723004
+objective, constraint, lambda estimate: 164.361	-7.71208e-07	73.1509
+Total Steps: 2748, Runtime: 1.0, Compliance loss 328.722719
+objective, constraint, lambda estimate: 164.361	2.73369e-07	73.2224
+Total Steps: 2749, Runtime: 1.1, Compliance loss 328.722642
+objective, constraint, lambda estimate: 164.361	3.62036e-07	73.2224
+Total Steps: 2750, Runtime: 1.0, Compliance loss 328.722394
+objective, constraint, lambda estimate: 164.361	-3.74818e-07	73.2224
+Total Steps: 2751, Runtime: 1.0, Compliance loss 328.721995
+objective, constraint, lambda estimate: 164.361	-5.39979e-07	73.2402
+Total Steps: 2752, Runtime: 1.0, Compliance loss 328.721696
+objective, constraint, lambda estimate: 164.361	-1.66141e-07	73.2402
+Total Steps: 2753, Runtime: 1.0, Compliance loss 328.721511
+objective, constraint, lambda estimate: 164.361	-5.48291e-07	73.2402
+Total Steps: 2754, Runtime: 1.0, Compliance loss 328.721170
+objective, constraint, lambda estimate: 164.36	-1.0602e-07	73.2939
+Total Steps: 2755, Runtime: 1.1, Compliance loss 328.720897
+objective, constraint, lambda estimate: 164.36	-8.55312e-07	73.2939
+Total Steps: 2756, Runtime: 1.0, Compliance loss 328.720388
+objective, constraint, lambda estimate: 164.36	6.16805e-07	73.4012
+Total Steps: 2757, Runtime: 1.0, Compliance loss 328.720136
+objective, constraint, lambda estimate: 164.36	9.47516e-07	73.4012
+Total Steps: 2758, Runtime: 1.0, Compliance loss 328.719663
+objective, constraint, lambda estimate: 164.36	7.76307e-07	73.4012
+Total Steps: 2759, Runtime: 1.1, Compliance loss 328.719062
+objective, constraint, lambda estimate: 164.359	-4.83742e-07	73.4012
+Total Steps: 2760, Runtime: 1.0, Compliance loss 328.718228
+objective, constraint, lambda estimate: 164.359	-5.27082e-07	73.4012
+Total Steps: 2761, Runtime: 1.1, Compliance loss 328.717635
+objective, constraint, lambda estimate: 164.358	-7.18475e-07	73.4012
+Total Steps: 2762, Runtime: 1.0, Compliance loss 328.716980
+objective, constraint, lambda estimate: 164.358	5.31771e-07	73.4908
+Total Steps: 2763, Runtime: 1.1, Compliance loss 328.716388
+objective, constraint, lambda estimate: 164.358	-4.79026e-07	73.4549
+Total Steps: 2764, Runtime: 1.0, Compliance loss 328.715495
+objective, constraint, lambda estimate: 164.357	-7.85503e-07	73.4011
+Total Steps: 2765, Runtime: 1.1, Compliance loss 328.714884
+objective, constraint, lambda estimate: 164.357	-4.6652e-07	73.3474
+Total Steps: 2766, Runtime: 1.1, Compliance loss 328.714739
+objective, constraint, lambda estimate: 164.357	1.05282e-07	73.3474
+Total Steps: 2767, Runtime: 1.0, Compliance loss 328.714652
+objective, constraint, lambda estimate: 164.357	3.31486e-07	73.3474
+Total Steps: 2768, Runtime: 1.0, Compliance loss 328.714464
+objective, constraint, lambda estimate: 164.357	3.87704e-08	73.3474
+Total Steps: 2769, Runtime: 1.0, Compliance loss 328.714133
+objective, constraint, lambda estimate: 164.357	7.25378e-07	73.4011
+Total Steps: 2770, Runtime: 1.1, Compliance loss 328.713865
+objective, constraint, lambda estimate: 164.357	2.31619e-07	73.4011
+Total Steps: 2771, Runtime: 1.0, Compliance loss 328.713335
+objective, constraint, lambda estimate: 164.356	-9.05184e-07	73.4011
+Total Steps: 2772, Runtime: 1.0, Compliance loss 328.712699
+objective, constraint, lambda estimate: 164.356	-1.27349e-08	73.4728
+Total Steps: 2773, Runtime: 1.0, Compliance loss 328.712403
+objective, constraint, lambda estimate: 164.356	6.04094e-08	73.4011
+Total Steps: 2774, Runtime: 1.0, Compliance loss 328.712243
+objective, constraint, lambda estimate: 164.356	-5.16723e-08	73.4011
+Total Steps: 2775, Runtime: 1.0, Compliance loss 328.712046
+objective, constraint, lambda estimate: 164.356	-4.8998e-07	73.4011
+Total Steps: 2776, Runtime: 1.0, Compliance loss 328.711796
+objective, constraint, lambda estimate: 164.356	4.53702e-07	73.4548
+Total Steps: 2777, Runtime: 1.1, Compliance loss 328.711752
+objective, constraint, lambda estimate: 164.356	-4.37426e-07	73.3652
+Total Steps: 2778, Runtime: 1.0, Compliance loss 328.711524
+objective, constraint, lambda estimate: 164.356	-4.12807e-07	73.3652
+Total Steps: 2779, Runtime: 1.0, Compliance loss 328.711463
+objective, constraint, lambda estimate: 164.356	-3.09222e-07	73.3652
+Total Steps: 2780, Runtime: 1.0, Compliance loss 328.711414
+objective, constraint, lambda estimate: 164.356	2.12986e-07	73.3652
+Total Steps: 2781, Runtime: 1.0, Compliance loss 328.711430
+objective, constraint, lambda estimate: 164.356	9.14628e-07	73.3652
+Total Steps: 2782, Runtime: 1.0, Compliance loss 328.711474
+objective, constraint, lambda estimate: 164.356	5.22537e-07	73.3293
+Total Steps: 2783, Runtime: 1.0, Compliance loss 328.711353
+objective, constraint, lambda estimate: 164.356	3.34702e-07	73.3293
+Total Steps: 2784, Runtime: 1.0, Compliance loss 328.711258
+objective, constraint, lambda estimate: 164.356	2.98755e-07	73.3293
+Total Steps: 2785, Runtime: 1.0, Compliance loss 328.711180
+objective, constraint, lambda estimate: 164.356	6.48547e-07	73.3293
+Total Steps: 2786, Runtime: 1.0, Compliance loss 328.711154
+objective, constraint, lambda estimate: 164.356	9.05249e-07	73.3293
+Total Steps: 2787, Runtime: 1.0, Compliance loss 328.711100
+objective, constraint, lambda estimate: 164.355	4.83297e-07	73.3114
+Total Steps: 2788, Runtime: 1.0, Compliance loss 328.710929
+objective, constraint, lambda estimate: 164.355	-2.48084e-08	73.3114
+Total Steps: 2789, Runtime: 1.0, Compliance loss 328.710720
+objective, constraint, lambda estimate: 164.355	9.22709e-07	73.3651
+Total Steps: 2790, Runtime: 1.0, Compliance loss 328.710689
+objective, constraint, lambda estimate: 164.355	-9.17026e-07	73.2935
+Total Steps: 2791, Runtime: 1.0, Compliance loss 328.710197
+objective, constraint, lambda estimate: 164.355	3.40531e-07	73.4009
+Total Steps: 2792, Runtime: 1.1, Compliance loss 328.710089
+objective, constraint, lambda estimate: 164.355	4.79303e-07	73.4009
+Total Steps: 2793, Runtime: 1.0, Compliance loss 328.709720
+objective, constraint, lambda estimate: 164.355	-4.88925e-07	73.4009
+Total Steps: 2794, Runtime: 1.1, Compliance loss 328.709065
+objective, constraint, lambda estimate: 164.354	7.31047e-07	73.5084
+Total Steps: 2795, Runtime: 1.1, Compliance loss 328.708608
+objective, constraint, lambda estimate: 164.354	7.33004e-07	73.5084
+Total Steps: 2796, Runtime: 1.1, Compliance loss 328.707958
+objective, constraint, lambda estimate: 164.354	3.38451e-07	73.5084
+Total Steps: 2797, Runtime: 1.2, Compliance loss 328.707304
+objective, constraint, lambda estimate: 164.353	8.8182e-07	73.5084
+Total Steps: 2798, Runtime: 1.1, Compliance loss 328.706983
+objective, constraint, lambda estimate: 164.353	6.46595e-07	73.5084
+Total Steps: 2799, Runtime: 1.0, Compliance loss 328.706478
+objective, constraint, lambda estimate: 164.353	-7.61283e-07	73.5084
+Total Steps: 2800, Runtime: 1.0, Compliance loss 328.705726
+objective, constraint, lambda estimate: 164.353	1.27047e-07	73.5802
+Total Steps: 2801, Runtime: 1.1, Compliance loss 328.705325
+objective, constraint, lambda estimate: 164.352	-8.64956e-07	73.5084
+Total Steps: 2802, Runtime: 1.1, Compliance loss 328.704744
+objective, constraint, lambda estimate: 164.352	-6.87446e-07	73.5084
+Total Steps: 2803, Runtime: 1.0, Compliance loss 328.704415
+objective, constraint, lambda estimate: 164.352	-2.16512e-07	73.4366
+Total Steps: 2804, Runtime: 1.2, Compliance loss 328.704425
+objective, constraint, lambda estimate: 164.352	5.86811e-07	73.4366
+Total Steps: 2805, Runtime: 1.0, Compliance loss 328.704484
+objective, constraint, lambda estimate: 164.352	-6.89944e-07	73.3649
+Total Steps: 2806, Runtime: 1.3, Compliance loss 328.704237
+objective, constraint, lambda estimate: 164.352	-9.10029e-07	73.3649
+Total Steps: 2807, Runtime: 1.0, Compliance loss 328.704154
+objective, constraint, lambda estimate: 164.352	-5.84661e-07	73.3649
+Total Steps: 2808, Runtime: 1.0, Compliance loss 328.704153
+objective, constraint, lambda estimate: 164.352	-1.63379e-07	73.3649
+Total Steps: 2809, Runtime: 1.0, Compliance loss 328.704158
+objective, constraint, lambda estimate: 164.352	2.9146e-07	73.3649
+Total Steps: 2810, Runtime: 1.1, Compliance loss 328.704160
+objective, constraint, lambda estimate: 164.352	7.31885e-07	73.3649
+Total Steps: 2811, Runtime: 1.2, Compliance loss 328.704151
+objective, constraint, lambda estimate: 164.352	-5.26332e-07	73.3112
+Total Steps: 2812, Runtime: 1.3, Compliance loss 328.703885
+objective, constraint, lambda estimate: 164.352	1.4479e-07	73.3649
+Total Steps: 2813, Runtime: 1.1, Compliance loss 328.703895
+objective, constraint, lambda estimate: 164.352	5.87163e-07	73.3649
+Total Steps: 2814, Runtime: 1.0, Compliance loss 328.703866
+objective, constraint, lambda estimate: 164.352	8.77986e-07	73.3649
+Total Steps: 2815, Runtime: 1.0, Compliance loss 328.703811
+objective, constraint, lambda estimate: 164.352	5.05223e-07	73.347
+Total Steps: 2816, Runtime: 1.0, Compliance loss 328.703659
+objective, constraint, lambda estimate: 164.352	1.56053e-07	73.347
+Total Steps: 2817, Runtime: 1.0, Compliance loss 328.703512
+objective, constraint, lambda estimate: 164.352	-6.39582e-07	73.2933
+Total Steps: 2818, Runtime: 1.1, Compliance loss 328.703345
+objective, constraint, lambda estimate: 164.352	-8.0275e-07	73.2933
+Total Steps: 2819, Runtime: 1.0, Compliance loss 328.703277
+objective, constraint, lambda estimate: 164.352	-8.22881e-07	73.2933
+Total Steps: 2820, Runtime: 1.0, Compliance loss 328.703222
+objective, constraint, lambda estimate: 164.352	-7.76534e-07	73.2933
+Total Steps: 2821, Runtime: 0.9, Compliance loss 328.703166
+objective, constraint, lambda estimate: 164.352	-7.17762e-07	73.2933
+Total Steps: 2822, Runtime: 1.0, Compliance loss 328.703100
+objective, constraint, lambda estimate: 164.352	-7.01937e-07	73.2933
+Total Steps: 2823, Runtime: 1.0, Compliance loss 328.703013
+objective, constraint, lambda estimate: 164.351	-7.82597e-07	73.2933
+Total Steps: 2824, Runtime: 1.0, Compliance loss 328.702893
+Command terminated by signal 15
+	Command being timed: "/tmp/ndr-paper-cuda/bin/python -u training/train_voxelfem.py --jid mbb-900x300-uniform-to-endr13 --prob problems/2d/mbb_beam.json --grid [900,300] --v0 .3 --mgl 0 --optim OC --radius 1 --iter 3000 --target-compliance 290.884"
+	User time (seconds): 2865.29
+	System time (seconds): 177.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 50:45.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1947240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 339
+	Minor (reclaiming a frame) page faults: 114078247
+	Voluntary context switches: 2104
+	Involuntary context switches: 12192
+	Swaps: 0
+	File system inputs: 2452792
+	File system outputs: 77608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
