@@ -76,6 +76,8 @@ def compare_prefix(reference_log, replay_log, steps):
 
 def check_run(case, output_dir):
     import numpy as np
+    from ndr.density_io import read_legacy_density
+
     from .report import independent_compliances
 
     width, _, published = PAPER_CASES[case]
@@ -87,7 +89,7 @@ def check_run(case, output_dir):
     logged_j, logged_volume = final
     paths = output_dir / "densities" / "ff" / case
     density_path, = paths.glob("*_test)*_pred.npy")
-    field = -np.load(density_path, allow_pickle=False)
+    field = read_legacy_density(density_path)
     if field.shape != grid[::-1] or not np.isfinite(field).all():
         raise ValueError("The final density field has an invalid shape or nonfinite values")
     if field.min() < 0 or field.max() > 1:

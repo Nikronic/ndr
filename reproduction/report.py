@@ -19,6 +19,7 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from ndr.density_io import read_legacy_density
 from ndr.solver import prepare_bindings
 
 prepare_bindings()
@@ -112,7 +113,7 @@ def collect(run_ids=None, saved_fields=None):
             if not candidates and saved_fields is not None and log.stem in saved_fields:
                 field = saved_fields[log.stem]
             elif len(candidates) == 1:
-                field = -np.load(candidates[0])
+                field = read_legacy_density(candidates[0])
             else:
                 raise ValueError(
                     f"{log.stem} has {len(candidates)} final density files"

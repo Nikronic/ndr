@@ -6,9 +6,13 @@ import math
 import re
 import shlex
 import shutil
+import sys
 from pathlib import Path
 
 REPRO = Path(__file__).resolve().parent
+if not __package__:
+    sys.path.insert(0, str(REPRO.parent))
+
 MAX_RELATIVE_ERROR = 0.01
 MAX_RELATIVE_IMPROVEMENT = 0.02
 PAPER_OPTIONS = {
@@ -78,13 +82,15 @@ def read_run_logs(runs):
 def load_logged_fields(runs, logged, saved):
     import numpy as np
 
+    from ndr.density_io import read_legacy_density
+
     fields = {}
     metrics = {}
     for (width, sigma), run in runs.items():
         directory = REPRO / "artifacts/densities/ff" / run
         candidates = list(directory.glob("*_test)*_pred.npy"))
         if len(candidates) == 1:
-            field = -np.load(candidates[0], allow_pickle=False)
+            field = read_legacy_density(candidates[0])
         elif not candidates and saved.is_file():
             with np.load(saved, allow_pickle=False) as archive:
                 field = archive[run]

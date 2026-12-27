@@ -5,6 +5,7 @@ import numpy as np
 
 from ndr.checkpoints import restore_checkpoint, write_checkpoint
 from ndr.compliance import compute_binary_compliance_loss
+from ndr.density_io import write_legacy_density
 from ndr.solver import prepare_bindings
 from ndr.geometry import MeshGrid, cell_center_domain, get_mgrid
 from pyevtk.hl import gridToVTK
@@ -229,29 +230,20 @@ def load_weights(model, optim, path, map_location=None):
 
 
 def save_densities(density, gridDimensions, title, save=False, prediciton=True, path=None):
-    if path is None:
-        path = 'tmp/'
-
-    if save:
-        if prediciton:
-            if os.path.isfile(path + title + '_pred.npy'):
-                title += str(int(datetime.timestamp(datetime.now())))
-            if len(gridDimensions) == 2:
-                with open(path + title + '_pred.npy', 'wb') as f:
-                    np.save(f, -density.view(gridDimensions).detach().cpu().numpy()[:, :].T)
-            else:
-                tps = density
-                mfw = _mesh_bindings().MSHFieldWriter(path + title + '_pred.mesh', *tps.getMesh())
-                mfw.addField('density', tps.getDensities())
-
-        else:
-            if len(gridDimensions) == 2:
-                with open(path + title + '_gt.npy', 'wb') as f:
-                    np.save(f, -density.reshape(gridDimensions[0], gridDimensions[1]).T)
-            else:
-                tps = density
-                mfw = _mesh_bindings().MSHFieldWriter(path + title + '_gt.mesh', *tps.getMesh())
-                mfw.addField('density', tps.getDensities())
+    if not save:
+        return
+    path = "tmp/" if path is None else path
+    if prediciton and os.path.isfile(path + title + "_pred.npy"):
+        title += str(int(datetime.timestamp(datetime.now())))
+    suffix = "_pred" if prediciton else "_gt"
+    output = path + title + suffix
+    if len(gridDimensions) == 2:
+        if isinstance(density, torch.Tensor):
+            density = density.detach().cpu().numpy()
+        write_legacy_density(output + ".npy", density, gridDimensions)
+    else:
+        writer = _mesh_bindings().MSHFieldWriter(output + ".mesh", *density.getMesh())
+        writer.addField("density", density.getDensities())
 
 
 def save_for_interactive_vis(density, grid_dimensions, title,  visualize, path):

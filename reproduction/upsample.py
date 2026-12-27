@@ -14,6 +14,7 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from ndr.density_io import read_legacy_density
 from ndr.solver import prepare_bindings
 
 prepare_bindings()
@@ -32,8 +33,7 @@ def source_density(run_id):
         raise ValueError(
             f"{run_id} has {len(candidates)} final density exports in {directory}"
         )
-    # Training exports negative densities in image order (y, x).
-    return -np.load(candidates[0], allow_pickle=False).astype(np.float64)
+    return read_legacy_density(candidates[0]).astype(np.float64)
 
 
 def sample_neural_field(run_id, grid, checkpoint=None):

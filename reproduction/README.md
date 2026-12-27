@@ -82,14 +82,11 @@ export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
   mbb-300x100-s4 reproduction/artifacts/refactor-gates/modular-training-s4-100 --steps 100
 ```
 
-The fast tests exercise the CLI, sweep, and replay harness with stubs and compare CPU inference with the frozen Figure 2 and Figure 4 fields. They require neither training nor FEM. Use the pinned CPU environment for the tensor and checkpoint checks.
+The fast tests exercise the CLI, sweep, and replay harness with stubs and compare CPU inference with the frozen Figure 2 and Figure 4 fields. Discover them under `reproduction/tests/` to run the suite without training or FEM. The tests that run the native solver live under `reproduction/manual_tests/`.
 
 ```bash
-/tmp/ndr-paper-cpu/bin/python -m unittest reproduction.tests.test_training_entry \
-  reproduction.tests.test_paper_replay reproduction.tests.test_paper_figures \
-  reproduction.tests.test_saved_results reproduction.tests.test_experiments \
-  reproduction.tests.test_frozen_sampling reproduction.tests.test_compliance_ops \
-  reproduction.tests.test_experiment_cli reproduction.tests.test_checkpoint_io
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  /tmp/ndr-paper-cpu/bin/python -m unittest discover -s reproduction/tests
 ```
 
 ## Figure 2 acceptance before cleanup
@@ -107,7 +104,7 @@ export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_TH
 /tmp/ndr-paper-cpu/bin/python reproduction/verify_figure2.py
 
 # Frozen regression checks for the cleanup stage.
-/tmp/ndr-paper-cpu/bin/python -m unittest discover -s reproduction/tests
+/tmp/ndr-paper-cpu/bin/python -m unittest discover -s reproduction/manual_tests
 ```
 
 The Figure 2 checker verifies the logged settings and solves each saved density field again. It writes `results/figure2-paper-grid.csv` and `results/figure2-paper-grid.png`. Each case may have up to 1% higher or 2% lower compliance than the rounded published value and must be within 0.0005 of the target volume. A larger improvement calls for review of the problem setup and objective measurement. Review the six topologies against the paper before accepting a new reference. A failed gate leaves the comparison files for diagnosis.
@@ -129,7 +126,7 @@ Figure 4 compares independently trained MBB designs at fixed σ across three gri
 
 Both 450 × 150 runs passed the compliance and volume checks using the final FEM measurements in the training logs. The design panels visually reproduce the simple truss at σ 2 and the finer interior members at σ 6. The 600 × 200 batch was stopped and the larger grids are pending. The frozen 450 × 150 baseline records both logs, fields, and checkpoints. [Panel comparison](results/figure4-450x150-logged-paper-grid.png) · [Frozen metrics](reference/figure4-450x150-logged-metrics.csv)
 
-To recheck the archived settings, objectives, and density volumes without a new solve, run `/tmp/ndr-paper-cpu/bin/python reproduction/verify_figure4.py --width 450 --logged-only`. The paper acceptance tests validate the saved metrics and their log provenance. The numerical reference tests additionally load the frozen models, compare their sampled fields, and rerun FEM on each archived field.
+To recheck the archived settings, objectives, and density volumes without a new solve, run `/tmp/ndr-paper-cpu/bin/python reproduction/verify_figure4.py --width 450 --logged-only`. The fast tests validate the saved metrics, log provenance, and sampled fields from the frozen models. The manual numerical tests independently solve the archived fields.
 
 The following manual commands replay the remaining grids sequentially from the repository root with the pinned environments prepared above. Each completed run log records peak host RSS and PyTorch GPU allocation. If a run fails for lack of memory, preserve its log elsewhere before retrying that width.
 
@@ -145,7 +142,7 @@ export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_TH
 
 The default verifier checks all six run settings and independently solves each exported density on its training grid. Use `--width 450` for an independent check of just the archived pair. Both verification modes apply the Figure 2 limits of up to 2% lower or 1% higher compliance and volume within 0.0005 of 0.30. For the full figure, review `results/figure4-paper-grid.png` against the published panel, including whether the main members and connections persist within each fixed-σ row. The CSV and plot are written even when the numerical check fails.
 
-On a full numerical pass the verifier saves `reference/figure4-fields.npz`, `reference/figure4-metrics.csv`, and the six final checkpoints under `reference/checkpoints/`. The current regression suite exercises the two 450 × 150 cases. Run `/tmp/ndr-paper-cpu/bin/python -m unittest discover -s reproduction/tests` with the environment above to include the manual numerical checks.
+On a full numerical pass the verifier saves `reference/figure4-fields.npz`, `reference/figure4-metrics.csv`, and the six final checkpoints under `reference/checkpoints/`. The current regression suite exercises the two 450 × 150 cases. Run `/tmp/ndr-paper-cpu/bin/python -m unittest discover -s reproduction/manual_tests` with the environment above to include the manual numerical checks.
 
 ## Replay the experiments
 
