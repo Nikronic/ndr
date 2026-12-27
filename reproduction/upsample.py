@@ -14,8 +14,9 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from ndr.density_io import read_legacy_density
-from ndr.solver import prepare_bindings
+from ndr.io.density import read_legacy_density
+from ndr.fem.solver import prepare_bindings
+from ndr.problems import problem_path, resolve_asset
 
 prepare_bindings()
 import pyVoxelFEM
@@ -66,7 +67,7 @@ def ready_jobs(jobs):
 
 def evaluate(job):
     source_prefix, sigma, height, max_steps, method, resume = job
-    config = json.loads((ROOT / "problems/2d/mbb_beam.json").read_text())
+    config = json.loads(problem_path("2d/mbb_beam.json").read_text())
     volume = config["maxVolume"][0]
     grid = (3 * height, height)
     run_id = f"{source_prefix}{sigma}"
@@ -98,8 +99,8 @@ def evaluate(job):
         config["E0"],
         config["Emin"],
         config["SIMPExponent"],
-        str(ROOT / config["MATERIAL_PATH"]),
-        str(ROOT / config["BC_PATH"]),
+        str(resolve_asset(config["MATERIAL_PATH"])),
+        str(resolve_asset(config["BC_PATH"])),
     )
     objective = pyVoxelFEM.ComplianceObjective(simulator)
     constraint = pyVoxelFEM.TotalVolumeConstraint(volume)

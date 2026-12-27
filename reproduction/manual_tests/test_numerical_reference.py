@@ -11,7 +11,8 @@ from reproduction import check_gradient, report, upsample
 from reproduction.verify_figure2 import PAPER_COMPLIANCE
 from reproduction.verify_figure4 import ARCHIVED_WIDTH, PAPER_PANELS
 import pyVoxelFEM
-import utils
+from ndr.geometry import cell_center_domain, get_mgrid
+from ndr.problems import problem_path, resolve_asset
 
 
 REPRO = Path(__file__).resolve().parents[1]
@@ -21,13 +22,13 @@ ROOT = REPRO.parent
 
 class NumericalReference(unittest.TestCase):
     def config(self, grid):
-        config = json.loads((ROOT / "problems/2d/mbb_beam.json").read_text())
+        config = json.loads(problem_path("2d/mbb_beam.json").read_text())
         config["gridDimensions"] = list(grid)
         return config
 
     def test_rectangular_cell_center_coordinates(self):
         grid = (3, 2)
-        xy = utils.get_mgrid(grid, utils.cell_center_domain(grid), flatten=False).numpy()
+        xy = get_mgrid(grid, cell_center_domain(grid), flatten=False).numpy()
         np.testing.assert_allclose(xy[:, 0, 0], [1 / 6, .5, 5 / 6], atol=1e-7)
         np.testing.assert_allclose(xy[0, :, 1], [.25, .75], atol=1e-7)
 
@@ -40,7 +41,7 @@ class NumericalReference(unittest.TestCase):
         simulator = report.initializeTensorProductSimulator(
             config["orderFEM"], config["domainCorners"], config["gridDimensions"],
             volume, config["E0"], config["Emin"], config["SIMPExponent"],
-            str(ROOT / config["MATERIAL_PATH"]), str(ROOT / config["BC_PATH"]),
+            str(resolve_asset(config["MATERIAL_PATH"])), str(resolve_asset(config["BC_PATH"])),
         )
         objective = pyVoxelFEM.ComplianceObjective(simulator)
         filters = [pyVoxelFEM.SmoothingFilter(), pyVoxelFEM.ProjectionFilter()]

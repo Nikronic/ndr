@@ -12,13 +12,12 @@ artifacts="$root/reproduction/artifacts"
 python=${NDR_PYTHON:-/tmp/ndr-paper-cpu/bin/python}
 
 case "$method" in
-    oc) entry=training/train_voxelfem.py ;;
-    endr) entry=training/train_xdg.py ;;
+    oc) entry=voxel ;;
+    endr) entry=train ;;
     *) echo "Expected oc or endr, got $method" >&2; exit 2 ;;
 esac
 
 export NDR_LOG_DIR="$artifacts"
-export PYTHONPATH="$root/VoxelFEM/python${PYTHONPATH:+:$PYTHONPATH}"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-2}
 export OPENBLAS_NUM_THREADS=${OPENBLAS_NUM_THREADS:-1}
 export MKL_NUM_THREADS=${MKL_NUM_THREADS:-2}
@@ -34,9 +33,9 @@ fi
 
 {
     printf 'Command'
-    printf ' %q' "$python" "$entry" --jid "$run_id" "$@"
+    printf ' %q' "$python" -m ndr "$entry" --jid "$run_id" "$@"
     printf '\n'
     printf 'OMP_NUM_THREADS=%s OPENBLAS_NUM_THREADS=%s MKL_NUM_THREADS=%s MESHFEM_NUM_THREADS=%s\n' \
         "$OMP_NUM_THREADS" "$OPENBLAS_NUM_THREADS" "$MKL_NUM_THREADS" "$MESHFEM_NUM_THREADS"
-    /usr/bin/time -v "$python" -u "$entry" --jid "$run_id" "$@"
+    /usr/bin/time -v "$python" -u -m ndr "$entry" --jid "$run_id" "$@"
 } > "$run_log" 2>&1

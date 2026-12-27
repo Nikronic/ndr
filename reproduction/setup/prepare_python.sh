@@ -27,4 +27,5 @@ fi
 uv python install 3.7.9
 uv venv --python 3.7.9 "$environment"
 uv pip install --python "$environment/bin/python" -r reproduction/setup/requirements.txt "torch @ $torch_source"
+uv pip install --python "$environment/bin/python" --no-deps --editable .
 uv pip check --python "$environment/bin/python"

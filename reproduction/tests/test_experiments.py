@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from ndr import mbb_quick, sweep
-from ndr.config import load_problem
+from ndr.problems import load_problem
 
 
 class ExperimentTests(unittest.TestCase):
@@ -28,7 +28,7 @@ class ExperimentTests(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory) / "run"
-            with patch("ndr.experiments.train", side_effect=fake_train) as train:
+            with patch("ndr.optimization.experiments.train", side_effect=fake_train) as train:
                 results = sweep(mbb_quick(), range(2, 14), root)
             self.assertEqual(len(results), 12)
             self.assertEqual([call[0][0].sigma for call in train.call_args_list], list(range(2, 14)))
@@ -43,7 +43,7 @@ class ExperimentTests(unittest.TestCase):
                 grid=(90, 30), steps=10, compliance=300., volume=.3,
                 manifest=root / "sigma-2" / "result.json",
             )
-            with patch("ndr.experiments.train", side_effect=[completed, RuntimeError("failed")]):
+            with patch("ndr.optimization.experiments.train", side_effect=[completed, RuntimeError("failed")]):
                 with self.assertRaisesRegex(RuntimeError, "failed"):
                     sweep(mbb_quick(), (2, 3), root)
             with (root / "summary.csv").open() as stream:

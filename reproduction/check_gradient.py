@@ -8,8 +8,9 @@ import numpy as np
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import fem
-from ndr.solver import prepare_bindings
+from ndr.fem import VoxelFEMFunction
+from ndr.fem.solver import prepare_bindings
+from ndr.problems import problem_path, resolve_asset
 
 prepare_bindings()
 import pyVoxelFEM
@@ -17,12 +18,12 @@ from ipopt_helpers import initializeTensorProductSimulator
 
 
 def main():
-    config = json.loads(Path("problems/2d/mbb_beam.json").read_text())
+    config = json.loads(problem_path("2d/mbb_beam.json").read_text())
     volume = config["maxVolume"][0]
     simulator = initializeTensorProductSimulator(
         config["orderFEM"], config["domainCorners"], [24, 8], volume,
         config["E0"], config["Emin"], config["SIMPExponent"],
-        config["MATERIAL_PATH"], config["BC_PATH"],
+        str(resolve_asset(config["MATERIAL_PATH"])), str(resolve_asset(config["BC_PATH"])),
     )
     objective = pyVoxelFEM.ComplianceObjective(simulator)
     problem = pyVoxelFEM.TopologyOptimizationProblem(simulator, objective, [], [])
@@ -40,7 +41,7 @@ def main():
     problem.setVars(densities)
     native = problem.evaluateObjectiveGradient() @ direction
     inputs = torch.tensor(densities, dtype=torch.float64, requires_grad=True)
-    reported_compliance = fem.VoxelFEMFunction.apply(inputs, problem)
+    reported_compliance = VoxelFEMFunction.apply(inputs, problem)
     reported_compliance.backward()
     wrapper = inputs.grad.numpy() @ direction
     print(json.dumps({

@@ -7,8 +7,8 @@ import unittest
 import numpy as np
 import torch
 
-from ndr.density_io import read_legacy_density
-from utils import save_densities
+from ndr.io.density import read_legacy_density
+from ndr.io.fields import save_densities
 
 
 class DensityIO(unittest.TestCase):

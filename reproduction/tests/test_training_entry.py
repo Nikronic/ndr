@@ -8,9 +8,9 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
-from ndr.training import ENDRConfig, train
-from ndr.solver import configure_threads
-from training import train_xdg
+from ndr.optimization.endr import ENDRConfig, train
+from ndr.fem.solver import configure_threads
+from ndr.cli import train as train_command
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -20,14 +20,16 @@ class TrainingEntrypoint(unittest.TestCase):
     def test_import_needs_neither_torch_nor_fem(self):
         subprocess.run(
             [sys.executable, "-S", "-c",
-             "import sys; import ndr; from training import train_xdg; "
+             "import sys; import ndr; from ndr.cli import main; "
              "assert 'torch' not in sys.modules and 'pyVoxelFEM' not in sys.modules"],
-            cwd=ROOT, check=True,
+            cwd=ROOT, check=True, env=dict(os.environ, PYTHONPATH=str(ROOT / "src")),
         )
 
     def test_legacy_flags_become_an_explicit_config(self):
-        with patch.object(train_xdg, "train") as train, patch.dict(os.environ, {"NDR_LOG_DIR": "saved"}):
-            train_xdg.main([
+        with patch.object(train_command, "train") as train, patch.dict(os.environ, {"NDR_LOG_DIR": "saved"}):
+            from ndr.cli import main
+
+            main(["train",
                 "--jid", "regression", "--prob", "problems/2d/mbb_beam.json", "--grid", "[300,100]",
                 "--sigma", "2", "--v0", ".3", "--device", "cuda", "--mgl", "0", "--iter", "5000",
                 "--nn", "256", "--es", "1024", "--nl", "4", "--lr", "1e-5", "--cs", "1",
@@ -42,14 +44,14 @@ class TrainingEntrypoint(unittest.TestCase):
     def test_train_loads_the_internal_runner_on_demand(self):
         run_training = Mock()
         config = ENDRConfig(Path("problem.json"), sigma=2)
-        with patch.dict(sys.modules, {"ndr._trainer": SimpleNamespace(run_training=run_training)}):
+        with patch.dict(sys.modules, {"ndr.optimization._trainer": SimpleNamespace(run_training=run_training)}):
             self.assertIs(train(config, "output"), run_training.return_value)
         run_training.assert_called_once_with(config, "output")
 
     def test_cpu_selection_leaves_cuda_probe_in_place(self):
         import torch
 
-        from ndr import _trainer
+        from ndr.optimization import _trainer
 
         config = ENDRConfig(Path("problem.json"), sigma=2)
         with patch.object(torch.cuda, "is_available", return_value=True) as cuda_probe, patch.object(
@@ -71,6 +73,6 @@ class TrainingEntrypoint(unittest.TestCase):
             "psutil": SimpleNamespace(cpu_count=lambda logical: 4),
         }
         with patch.dict(sys.modules, modules), patch.dict(os.environ, {"MESHFEM_NUM_THREADS": "12"}):
-            with patch("ndr.solver.prepare_bindings"):
+            with patch("ndr.fem.solver.prepare_bindings"):
                 configure_threads()
         self.assertEqual(threads, [("tbb", 12), ("gradient", 8)])

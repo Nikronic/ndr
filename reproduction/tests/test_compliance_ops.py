@@ -6,7 +6,7 @@ from unittest.mock import Mock, patch
 import numpy as np
 import torch
 
-from ndr.compliance import VoxelFEMFunction, compute_binary_compliance_loss
+from ndr.fem.compliance import VoxelFEMFunction, compute_binary_compliance_loss
 from ndr.constraints import VolumeConstraint
 from ndr.models.initialization import init_homogeneous_
 

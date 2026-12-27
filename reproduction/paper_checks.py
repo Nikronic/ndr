@@ -4,10 +4,14 @@ import argparse
 import csv
 import math
 import re
-import shlex
 import shutil
 import sys
 from pathlib import Path
+
+if __package__:
+    from .run_logs import parse_command
+else:
+    from run_logs import parse_command
 
 REPRO = Path(__file__).resolve().parent
 if not __package__:
@@ -56,10 +60,9 @@ def read_run_logs(runs):
         if final is None:
             missing.append(run)
             continue
-        command = shlex.split(text.splitlines()[0])
-        options = dict(zip(command[3::2], command[4::2]))
+        entry, options = parse_command(text.splitlines()[0])
         if (
-            command[2] != "training/train_xdg.py"
+            entry != "train"
             or options.get("--jid") != run
             or any(options.get(key) != value for key, value in PAPER_OPTIONS.items())
             or options.get("--grid") != f"[{width},{width // 3}]"
@@ -82,7 +85,7 @@ def read_run_logs(runs):
 def load_logged_fields(runs, logged, saved):
     import numpy as np
 
-    from ndr.density_io import read_legacy_density
+    from ndr.io.density import read_legacy_density
 
     fields = {}
     metrics = {}

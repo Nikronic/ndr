@@ -14,13 +14,16 @@ import numpy as np
 
 if __package__:
     from .density_plots import density_panel
+    from .run_logs import parse_command
 else:
     from density_plots import density_panel
+    from run_logs import parse_command
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from ndr.density_io import read_legacy_density
-from ndr.solver import prepare_bindings
+from ndr.io.density import read_legacy_density
+from ndr.fem.solver import prepare_bindings
+from ndr.problems import resolve_asset
 
 prepare_bindings()
 import pyVoxelFEM
@@ -53,8 +56,8 @@ def independent_compliances(field, config):
         config["E0"],
         config["Emin"],
         config["SIMPExponent"],
-        str(ROOT / config["MATERIAL_PATH"]),
-        str(ROOT / config["BC_PATH"]),
+        str(resolve_asset(config["MATERIAL_PATH"])),
+        str(resolve_asset(config["BC_PATH"])),
     )
     objective = pyVoxelFEM.ComplianceObjective(simulator)
     problem = pyVoxelFEM.TopologyOptimizationProblem(simulator, objective, [], [])
@@ -75,7 +78,8 @@ def collect(run_ids=None, saved_fields=None):
         final = FINAL.search(contents)
         if final is None or "Exit status: 0" not in contents:
             continue
-        method = "ENDR" if "training/train_xdg.py" in contents else "OC"
+        entry, _ = parse_command(contents.splitlines()[0])
+        method = "ENDR" if entry == "train" else "OC"
         line = re.search(r"^VoxelFEM problem configs: (.*)$", contents, re.MULTILINE)
         config = ast.literal_eval(line.group(1))
         grid = tuple(config["gridDimensions"])

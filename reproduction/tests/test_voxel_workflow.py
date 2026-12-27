@@ -12,20 +12,20 @@ from unittest.mock import Mock, patch
 import numpy as np
 
 from ndr import VoxelConfig, load_result, mbb_voxel_smoke
-from ndr._voxel import VoxelSolution, _run_oc
-from ndr.artifacts import VoxelArtifacts
-from ndr.config import resolve_problem
-from ndr.density_io import read_legacy_density
-from ndr.solver import compliance_problem
-from training import train_voxelfem
+from ndr.optimization.voxel_solver import VoxelSolution, _run_oc
+from ndr.io._artifacts import VoxelArtifacts
+from ndr.problems import resolve_problem
+from ndr.io.density import read_legacy_density
+from ndr.fem.solver import compliance_problem
+from ndr.cli import main, voxel as voxel_command
 
 
 class VoxelWorkflow(unittest.TestCase):
     def test_legacy_cli_keeps_radius_and_compliance_target(self):
-        with patch.object(train_voxelfem, "run_voxel") as run, patch.dict(
+        with patch.object(voxel_command, "run_voxel") as run, patch.dict(
             os.environ, {"NDR_LOG_DIR": "saved"}
         ):
-            train_voxelfem.main([
+            main(["voxel",
                 "--jid", "cold-oc", "--prob", "problems/2d/mbb_beam.json", "--grid", "[900,300]",
                 "--v0", ".3", "--mgl", "0", "--iter", "3000", "--optim", "OC",
                 "--radius", "1", "--target-compliance", "290.884",
@@ -74,7 +74,7 @@ class VoxelWorkflow(unittest.TestCase):
             ),
         }
         config = mbb_voxel_smoke()
-        with patch.dict(sys.modules, modules), patch("ndr.solver.prepare_bindings"):
+        with patch.dict(sys.modules, modules), patch("ndr.fem.solver.prepare_bindings"):
             self.assertEqual(
                 compliance_problem(resolve_problem(config), config.grid, config.volume, 2),
                 (simulator, top),

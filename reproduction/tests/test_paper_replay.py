@@ -2,13 +2,13 @@
 
 import json
 from pathlib import Path
-import shlex
 import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
 
 from reproduction import replay_paper_case as replay
+from reproduction.run_logs import parse_command
 
 
 class PaperReplay(unittest.TestCase):
@@ -17,11 +17,11 @@ class PaperReplay(unittest.TestCase):
             with self.subTest(case=case):
                 archived_log = replay.REPRO / "runs" / f"{case}.log"
                 with archived_log.open() as stream:
-                    archived = shlex.split(next(stream))
-                original_flags = dict(zip(archived[3::2], archived[4::2]))
+                    original = parse_command(next(stream))
                 checkpoint_count, _ = replay.archived_settings(case)
                 command = replay.training_command(case, checkpoint_count)
-                self.assertEqual(dict(zip(command[3::2], command[4::2])), original_flags)
+                self.assertEqual(command[1:5], ["-u", "-m", "ndr", "train"])
+                self.assertEqual(parse_command("Command " + " ".join(command)), original)
 
     def test_replay_preserves_output_and_verdict(self):
         case = "mbb-300x100-s2"

@@ -11,6 +11,7 @@ import subprocess
 import sys
 
 from .paper_checks import PAPER_OPTIONS, REPRO, accepted, completed_metrics
+from .run_logs import parse_command
 from .verify_figure2 import PAPER_COMPLIANCE
 from .verify_figure4 import ARCHIVED_WIDTH, PAPER_PANELS
 
@@ -31,9 +32,8 @@ STEP_VALUES = re.compile(
 def archived_settings(case):
     archive = REPRO / "runs" / f"{case}.log"
     with archive.open() as stream:
-        command = shlex.split(next(stream))
+        _, flags = parse_command(next(stream))
         settings = dict(item.split("=", 1) for item in next(stream).split())
-    flags = dict(zip(command[3::2], command[4::2]))
     return int(flags["--cs"]), {name: settings[name] for name in THREAD_VARIABLES}
 
 
@@ -43,7 +43,7 @@ def training_command(case, checkpoint_count, steps=None):
     if steps is not None:
         options["--iter"] = str(steps)
     return [
-        sys.executable, "-u", "training/train_xdg.py", "--jid", case, "--device", "cuda",
+        sys.executable, "-u", "-m", "ndr", "train", "--jid", case, "--device", "cuda",
         "--grid", f"[{width},{width // 3}]", "--sigma", str(sigma),
         "--v0", ".3", "--lr", "1e-5", "--cs", str(checkpoint_count), "--volume-cap", "1500",
         *(item for pair in options.items() for item in pair),
@@ -76,7 +76,8 @@ def compare_prefix(reference_log, replay_log, steps):
 
 def check_run(case, output_dir):
     import numpy as np
-    from ndr.density_io import read_legacy_density
+    from ndr.io.density import read_legacy_density
+    from ndr.problems import problem_path
 
     from .report import independent_compliances
 
@@ -98,7 +99,7 @@ def check_run(case, output_dir):
     if not checkpoint.is_file():
         raise ValueError(f"Missing final checkpoint {checkpoint}")
 
-    config = json.loads((ROOT / PAPER_OPTIONS["--prob"]).read_text())
+    config = json.loads(problem_path(PAPER_OPTIONS["--prob"]).read_text())
     config["gridDimensions"] = list(grid)
     config["maxVolume"] = [0.3]
     logged_config = re.search(r"^VoxelFEM problem configs: (.*)$", log, re.MULTILINE)
@@ -145,8 +146,6 @@ def main(argv=None):
     checkpoint_count, threads = archived_settings(args.case)
     command = training_command(args.case, checkpoint_count, steps)
     env = dict(os.environ, **threads, NDR_LOG_DIR=str(output_dir))
-    native = str(ROOT / "VoxelFEM" / "python")
-    env["PYTHONPATH"] = os.pathsep.join(part for part in (native, env.get("PYTHONPATH")) if part)
     log_path = output_dir / "training.log"
     print(f"Training {args.case}. Watch progress in {log_path}", flush=True)
     with log_path.open("w") as log:

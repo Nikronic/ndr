@@ -40,6 +40,14 @@ reproduction/setup/prepare_python.sh cuda
 
 For an offline setup with an existing UV cache, set `UV_OFFLINE=1` and `NDR_TORCH_WHEEL` to the absolute path of a local wheel. The setup checks it against the pinned checksum for the selected CPU or CUDA variant. [Pinned wheel checksums](setup/torch-wheels.sha256)
 
+Setup installs NDR into the selected UV environment in editable mode. To update an existing environment, run the following from the repository root and use its `bin/ndr` command from any directory. Substitute `/tmp/ndr-paper-cuda/bin/python` for the CUDA environment.
+
+```bash
+UV_CACHE_DIR=/tmp/ndr-uv-cache uv pip install --python /tmp/ndr-paper-cpu/bin/python --no-deps --editable .
+```
+
+For a Python wheel, run `uv build --wheel --python /tmp/ndr-paper-cpu/bin/python` and install the wheel with `uv pip install --no-deps --python /path/to/pinned-env/bin/python dist/ndr_topopt-0.1.0-py3-none-any.whl`. Build from a checkout. For native solves from the installed wheel, set `NDR_VOXELFEM_ROOT=/absolute/path/to/checkout/VoxelFEM`. The wheel includes problem JSON and boundary conditions, and uses the separately built native tree for bindings and materials.
+
 The C++ build needs CMake 3.18.2, Boost 1.73.0, SuiteSparse 4.5.6, and the normal build-time dependencies declared by the vendored MeshFEM CMake files. The temporary Conda prefix below supplied the native tooling and libraries. uv manages the interpreters and Python environments used by all experiment commands.
 
 The native CMake, Boost, and SuiteSparse releases match the environment export. Their package build strings differ, and the SuiteSparse binary used OpenBLAS 0.3.25. [Resolved native packages](setup/native-versions.txt)
@@ -63,41 +71,9 @@ Use `/tmp/ndr-paper-cpu/bin/python -m ndr check` to check the native imports bef
 Run this from the checkout after setting up the pinned CPU environment and bundled bindings. Each case takes ten OC steps with direct FEM and a radius-one filter. MBB at 90 × 30 checks the native optimizer and output writing through the preset. Bridge at 24 × 12 uses the same API with the bundled Bridge problem and a 0.40 volume target. The command reloads both manifests and checks the preview and density array. It creates a fresh directory under the ignored `reproduction/artifacts/` tree and prints the paths.
 
 ```bash
-mkdir -p reproduction/artifacts
 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2 \
   MPLBACKEND=Agg MPLCONFIGDIR=/tmp/ndr-matplotlib \
-/tmp/ndr-paper-cpu/bin/python - <<'PY'
-from math import isclose, isfinite
-from pathlib import Path
-from tempfile import mkdtemp
-
-from ndr import VoxelConfig, load_result, mbb_voxel_smoke, run_voxel
-
-output = Path(mkdtemp(prefix="voxel-api-smoke-", dir="reproduction/artifacts"))
-bridge = VoxelConfig(
-    problem=Path("problems/2d/bridge.json"),
-    grid=(24, 12),
-    volume=0.40,
-    multigrid_levels=0,
-    iterations=10,
-)
-
-for name, config in (("mbb", mbb_voxel_smoke()), ("bridge", bridge)):
-    saved = load_result(run_voxel(config, output / name).manifest)
-    result = saved.result
-    print(f"{name}  J={result.compliance:.6f}  volume={result.volume:.7f}")
-    print(result.manifest)
-    assert result.steps == config.iterations
-    assert result.grid == config.grid
-    assert result.preview is not None and result.preview.is_file()
-    density = saved.read_density()
-    assert density.shape == (config.grid[1], config.grid[0])
-    assert isfinite(result.compliance) and result.compliance > 0
-    assert isclose(float(density.mean()), result.volume, rel_tol=0, abs_tol=1e-6)
-    if name == "bridge":
-        assert isclose(result.compliance, 15.174424, rel_tol=0, abs_tol=1e-5)
-        assert isclose(result.volume, 0.4000002, rel_tol=0, abs_tol=1e-6)
-PY
+  /tmp/ndr-paper-cpu/bin/python -m reproduction.voxel_smoke
 ```
 
 The Bridge values come from the [archived ten-step OC run](runs/smoke-bridge2d-oc.log). Both cases are workflow checks. Use the paper-grid replay below for numerical verification of structural ENDR changes.
@@ -136,6 +112,14 @@ export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
   mbb-300x100-s6 reproduction/artifacts/refactor-gates/shared-solver-s6-100 --steps 100
 ```
 
+For the package reorganization, run **Figure 2 at 300 × 100 and σ = 5** after reinstalling the CUDA editable package. The replay now launches `python -m ndr train` with the archived arguments and compares the first 100 rows. Also rerun the [manual MBB and Bridge smoke checks](#manual-voxel-api-smoke-checks) to verify native asset lookup and output paths. [Archived σ = 5 run](runs/mbb-300x100-s5.log)
+
+```bash
+export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+/tmp/ndr-paper-cuda/bin/python -m reproduction.replay_paper_case \
+  mbb-300x100-s5 reproduction/artifacts/refactor-gates/package-layout-s5-100 --steps 100
+```
+
 The fast tests exercise the CLI, sweep, and replay harness with stubs and compare CPU inference with the frozen Figure 2 and Figure 4 fields. Discover them under `reproduction/tests/` to run the suite without training or FEM. The tests that run the native solver live under `reproduction/manual_tests/`.
 
 ```bash
@@ -153,7 +137,7 @@ export NDR_DEVICE=cuda NDR_PYTHON=/tmp/ndr-paper-cuda/bin/python
 reproduction/suite.sh figure2-paper
 
 # Six independent direct FEM checks and the paper-grid comparison plot.
-export PYTHONPATH="$PWD/VoxelFEM/python" MPLCONFIGDIR=/tmp/ndr-matplotlib
+export MPLCONFIGDIR=/tmp/ndr-matplotlib
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_THREADS=1
 /tmp/ndr-paper-cpu/bin/python reproduction/verify_figure2.py
 
@@ -189,7 +173,7 @@ export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
 export NDR_DEVICE=cuda NDR_PYTHON=/tmp/ndr-paper-cuda/bin/python
 reproduction/suite.sh figure4-paper 600 750
 
-export PYTHONPATH="$PWD/VoxelFEM/python" MPLCONFIGDIR=/tmp/ndr-matplotlib
+export MPLCONFIGDIR=/tmp/ndr-matplotlib
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_THREADS=1
 /tmp/ndr-paper-cpu/bin/python reproduction/verify_figure4.py
 ```
@@ -222,7 +206,6 @@ The main neural runs use 5,000 Adam steps, four linear layers with the checkout�
 The earlier neural upsampling pilot used the 90 × 30 models and nine target meshes up to 270 × 90. The driver queries the network at fine-grid cell centers in that mode. Both upsampling modes run voxel OC with radius-1 smoothing and the existing tanh projection. The specified stopping tolerance on the mean squared change in design variables is `1e-7`. The pilot used a 3,000-step cap and retried its single capped case at 12,000 steps.
 
 ```bash
-export PYTHONPATH="$PWD/VoxelFEM/python"
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_THREADS=1
 /tmp/ndr-paper-cpu/bin/python reproduction/upsample.py --method neural --max-steps 12000
 
@@ -248,7 +231,7 @@ export NDR_DEVICE=cuda NDR_PYTHON=/tmp/ndr-paper-cuda/bin/python
 reproduction/suite.sh figure5-source
 reproduction/suite.sh figure5-source 13
 
-export PYTHONPATH="$PWD/VoxelFEM/python" MPLCONFIGDIR=/tmp/ndr-matplotlib
+export MPLCONFIGDIR=/tmp/ndr-matplotlib
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_THREADS=1
 /tmp/ndr-paper-cpu/bin/python reproduction/upsample.py --paper-grids \
   --workers 10 --max-steps 3000 --output reproduction/results/figure5-neural-paper-grids.csv
@@ -262,7 +245,7 @@ export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_TH
 The σ = 13 source training finished successfully, and its 300 × 100 density field is saved. From the repository root, run the following to evaluate the trained ENDR on the nine Figure 5 grids and measure the compliance change during voxel OC. The 300 × 100 case is the control. The sweep tests whether σ = 13 favors a larger target than the earlier scales.
 
 ```bash
-export PYTHONPATH="$PWD/VoxelFEM/python" MPLCONFIGDIR=/tmp/ndr-matplotlib
+export MPLCONFIGDIR=/tmp/ndr-matplotlib
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MESHFEM_NUM_THREADS=1
 /tmp/ndr-paper-cpu/bin/python -u reproduction/upsample.py --method neural --paper-grids --scales 13 \
   --workers 9 --max-steps 3000 --resume-output \
@@ -307,7 +290,7 @@ Voxel OC was stopped manually after 2,824 steps. Its best logged compliance was 
 Generate the [comparison figure](results/voxel-vs-endr-900x300.png) and [source table](results/voxel-vs-endr-900x300.csv) from the archived data with `/tmp/ndr-paper-cpu/bin/python reproduction/plot_voxel_endr_comparison.py`. The timing ends when the design is sampled. The separate Figure 5 validation refined that same field to compliance 290.021 at volume 0.30000, a 0.30% reduction. [Fine-grid validation](results/figure5-neural-paper-grids.csv)
 
 ```bash
-export PYTHONPATH="$PWD/VoxelFEM/python" MPLCONFIGDIR=/tmp/ndr-matplotlib
+export MPLCONFIGDIR=/tmp/ndr-matplotlib
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 /usr/bin/time -v /tmp/ndr-paper-cpu/bin/python - <<'PY'
 from time import perf_counter

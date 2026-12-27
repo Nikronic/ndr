@@ -7,6 +7,14 @@
 .pytest_cache
 
 __pycache__
+.venv
+/build/
+/dist/
+/src/*.egg-info/
+/logs/images/
+/logs/loss/
+/logs/densities/
+/logs/weights/
 
 .mypy_cache
 .tmp

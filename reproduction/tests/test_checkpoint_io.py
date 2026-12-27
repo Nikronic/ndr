@@ -11,9 +11,9 @@ import numpy as np
 import torch
 
 from ndr import load_result, mbb_quick
-from ndr.artifacts import TrainingArtifacts
-from ndr.checkpoints import read_checkpoint, restore_checkpoint, write_checkpoint
-from ndr.config import load_problem
+from ndr.io._artifacts import TrainingArtifacts
+from ndr.io.checkpoints import read_checkpoint, restore_checkpoint, write_checkpoint
+from ndr.problems import load_problem
 from ndr.models import MLP
 
 
@@ -61,7 +61,7 @@ class CheckpointIO(unittest.TestCase):
                 Path(destination).write_bytes(b"partial write")
                 raise OSError("disk full")
 
-            with patch("ndr.checkpoints.torch.save", side_effect=partial_save):
+            with patch("ndr.io.checkpoints.torch.save", side_effect=partial_save):
                 with self.assertRaisesRegex(OSError, "disk full"):
                     write_checkpoint(path, model)
             self.assertEqual(path.read_bytes(), original)

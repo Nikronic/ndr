@@ -11,14 +11,15 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-import fem
-import utils
-from ndr.solver import prepare_bindings
+from ndr.models.initialization import init_homogeneous_
+from ndr.geometry import cell_center_domain, get_mgrid
+from ndr.fem.solver import prepare_bindings
+from ndr.problems import problem_path, resolve_asset
 
 prepare_bindings()
 import pyVoxelFEM
 from ipopt_helpers import initializeTensorProductSimulator
-from networks import MLP
+from ndr.models import MLP
 
 
 def main():
@@ -30,20 +31,20 @@ def main():
     parser.add_argument("--height", type=int, default=30)
     args = parser.parse_args()
     grid = (3 * args.height, args.height)
-    config = json.loads((ROOT / "problems/2d/mbb_beam.json").read_text())
+    config = json.loads(problem_path("2d/mbb_beam.json").read_text())
     volume = config["maxVolume"][0]
     torch.manual_seed(config["seed"])
     model = MLP(in_features=2, n_neurons=128, n_layers=4, embedding_size=256,
                 scale=args.sigma, output_act=torch.nn.Sigmoid()).to(args.device)
     model.B = model.B.to(args.device)
-    fem.homogeneous_init(model, float(np.log(volume / (1 - volume))))
+    init_homogeneous_(model, float(np.log(volume / (1 - volume))))
     optimizer = torch.optim.Adam(model.parameters(), lr=3e-4)
-    coords = utils.get_mgrid(grid, utils.cell_center_domain(grid)).to(args.device)
+    coords = get_mgrid(grid, cell_center_domain(grid)).to(args.device)
 
     simulator = initializeTensorProductSimulator(
         config["orderFEM"], config["domainCorners"], grid, volume,
         config["E0"], config["Emin"], config["SIMPExponent"],
-        str(ROOT / config["MATERIAL_PATH"]), str(ROOT / config["BC_PATH"]),
+        str(resolve_asset(config["MATERIAL_PATH"])), str(resolve_asset(config["BC_PATH"])),
     )
     objective = pyVoxelFEM.ComplianceObjective(simulator)
     constraint = pyVoxelFEM.TotalVolumeConstraint(volume)

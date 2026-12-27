@@ -1,6 +1,7 @@
 """Verify that run metadata can be used without the scientific environment."""
 
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -8,8 +9,8 @@ import tempfile
 import unittest
 
 from ndr import load_result, mbb_quick
-from ndr.config import load_problem
-from ndr.results import TrainingResult, checkpoint_volume_settings, write_result
+from ndr.problems import load_problem
+from ndr.io.results import TrainingResult, checkpoint_volume_settings, write_result
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -43,7 +44,7 @@ class SavedManifests(unittest.TestCase):
                     "assert 'torch' not in sys.modules and 'pyVoxelFEM' not in sys.modules",
                     str(path),
                 ],
-                cwd=ROOT, check=True,
+                cwd=output, check=True, env=dict(os.environ, PYTHONPATH=str(ROOT / "src")),
             )
 
     def test_sampler_metadata_only_applies_to_the_named_checkpoint(self):
