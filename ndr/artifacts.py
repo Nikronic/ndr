@@ -1,32 +1,23 @@
 """Artifact output for ENDR, retaining the legacy file layout."""
 
-from dataclasses import asdict, dataclass
+from dataclasses import asdict
 import json
 import os
 from pathlib import Path
-from typing import Optional
 
+import numpy as np
 
-@dataclass(frozen=True)
-class TrainingResult:
-    compliance: float
-    binary_compliance: float
-    volume: float
-    steps: int
-    seed: int
-    grid: tuple
-    checkpoint: Path
-    density: Path
-    manifest: Path
-    preview: Optional[Path]
+import multires_utils
+import utils
+import visualizations
+
+from .results import TrainingResult
 
 
 class TrainingArtifacts:
     """Keep filename conventions and exporters outside the optimizer loop."""
 
     def __init__(self, output_dir, run_id):
-        import multires_utils
-
         self.root = Path(output_dir)
         folders = [self.root / name / "ff" for name in ("images", "loss", "densities", "weights")]
         for folder in folders:
@@ -40,8 +31,6 @@ class TrainingArtifacts:
         ]
 
     def save_density(self, density, simulator, grid, title, *, mesh_first=False):
-        import utils
-
         value = density if len(grid) == 2 else simulator
         if mesh_first:
             utils.save_for_interactive_vis(density, grid, title, True, path=self.images)
@@ -50,14 +39,9 @@ class TrainingArtifacts:
             utils.save_for_interactive_vis(density, grid, title, True, path=self.images)
 
     def save_checkpoint(self, model, title, **kwargs):
-        import utils
-
         utils.save_weights(model, title, True, path=self.weights, **kwargs)
 
     def save_plot(self, history, title):
-        import numpy as np
-        import visualizations
-
         maximum = np.max(history)
         visualizations.loss_vis(
             history, title, True, path=self.loss, ylim=maximum if maximum < 1000 else 1000
@@ -74,8 +58,6 @@ class TrainingArtifacts:
         manifest = Path(self.weights) / "result.json"
         preview = None
         if len(grid) == 2:
-            import visualizations
-
             visualizations.density_vis(
                 density, compliance, grid, title, binary_loss=binary_compliance, path=self.images
             )

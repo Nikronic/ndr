@@ -1,13 +1,12 @@
 """Verify the refactored training entry point without executing the trainer."""
 
 import os
-from contextlib import nullcontext
 from pathlib import Path
 import subprocess
 import sys
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from ndr.training import ENDRConfig, train
 from ndr.solver import configure_threads
@@ -40,22 +39,25 @@ class TrainingEntrypoint(unittest.TestCase):
             checkpoint_count=1, run_id="regression",
         ), "saved")
 
-    def test_cpu_selection_does_not_change_cuda_availability(self):
-        def available():
-            return True
-
-        torch = SimpleNamespace(
-            cuda=SimpleNamespace(is_available=available),
-            autograd=SimpleNamespace(set_detect_anomaly=lambda enabled: nullcontext()),
-            device=str,
-        )
+    def test_train_loads_the_internal_runner_on_demand(self):
+        run_training = Mock()
         config = ENDRConfig(Path("problem.json"), sigma=2)
-        with patch.dict(sys.modules, {"torch": torch}), patch(
-            "ndr.training.configure_threads"
-        ), patch("ndr.training._train") as trainer:
-            train(config, "output")
-        trainer.assert_called_once_with(config, "output", "cpu")
-        self.assertIs(torch.cuda.is_available, available)
+        with patch.dict(sys.modules, {"ndr._trainer": SimpleNamespace(run_training=run_training)}):
+            self.assertIs(train(config, "output"), run_training.return_value)
+        run_training.assert_called_once_with(config, "output")
+
+    def test_cpu_selection_leaves_cuda_probe_in_place(self):
+        import torch
+
+        from ndr import _trainer
+
+        config = ENDRConfig(Path("problem.json"), sigma=2)
+        with patch.object(torch.cuda, "is_available", return_value=True) as cuda_probe, patch.object(
+            _trainer, "configure_threads"
+        ), patch.object(_trainer, "_TrainingRun") as run:
+            self.assertIs(train(config, "output"), run.return_value.run.return_value)
+            self.assertIs(torch.cuda.is_available, cuda_probe)
+        run.assert_called_once_with(config, "output", torch.device("cpu"))
 
     def test_thread_setup_uses_the_meshfem_export(self):
         threads = []
