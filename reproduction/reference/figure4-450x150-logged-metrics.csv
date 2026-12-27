@@ -1,0 +1,3 @@
+sigma,run,published_J,logged_J,volume,relative_change,max_relative_error,max_relative_improvement,within_tolerance,grid
+6,mbb-450x150-s6,286.9,286.111969,0.2999793,-0.0027467096549319957,0.01,0.02,True,450x150
+2,mbb-450x150-s2,304.2,304.45871,0.299808,0.0008504602235371722,0.01,0.02,True,450x150

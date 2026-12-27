@@ -5,33 +5,7 @@ import math
 from pathlib import Path
 import unittest
 
-from reproduction.verify_figure2 import PAPER_COMPLIANCE, accepted
-
-
 REPRO = Path(__file__).resolve().parents[1]
-
-
-class Figure2Acceptance(unittest.TestCase):
-    def test_compliance_and_volume_limits(self):
-        self.assertTrue(accepted(-0.02, 0.3))
-        self.assertTrue(accepted(0.01, 0.3))
-        self.assertFalse(accepted(-0.0201, 0.3))
-        self.assertFalse(accepted(0.0101, 0.3))
-        self.assertFalse(accepted(-0.01, 0.2994))
-        self.assertFalse(accepted(math.nan, 0.3))
-
-    def test_reference_records_all_accepted_results(self):
-        with (REPRO / "reference/figure2-metrics.csv").open() as stream:
-            rows = {int(row["sigma"]): row for row in csv.DictReader(stream)}
-        self.assertEqual(set(rows), set(PAPER_COMPLIANCE))
-        for sigma, published in PAPER_COMPLIANCE.items():
-            with self.subTest(sigma=sigma):
-                row = rows[sigma]
-                change = (float(row["verified_J"]) - published) / published
-                self.assertEqual(float(row["published_J"]), published)
-                self.assertAlmostEqual(float(row["relative_change"]), change)
-                self.assertTrue(accepted(change, float(row["volume"])))
-                self.assertEqual(row["within_tolerance"], "True")
 
 
 class NeuralUpsamplingResults(unittest.TestCase):

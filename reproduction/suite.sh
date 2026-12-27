@@ -84,6 +84,28 @@ case "$1" in
             done
         done
         ;;
+    figure4-paper)
+        shift
+        if [[ $# -eq 0 ]]; then
+            set -- 450 600 750
+        fi
+        for nx in "$@"; do
+            case "$nx" in
+                450|600|750) ;;
+                *) echo "Figure 4 expects widths 450, 600, or 750" >&2; exit 2 ;;
+            esac
+        done
+        for nx in "$@"; do
+            ny=$((nx / 3))
+            for sigma in 6 2; do
+                run_id="mbb-${nx}x${ny}-s$sigma"
+                if grep -q 'Exit status: 0' "reproduction/runs/$run_id.log" 2>/dev/null; then
+                    continue
+                fi
+                NDR_VOLUME_CAP=1500 paper_neural "$run_id" 2d/mbb_beam "[$nx,$ny]" .3 "$sigma"
+            done
+        done
+        ;;
     figure6-oc)
         voxel roof-36x36-r1 2d/roof '[36,36]' .4 --mgl 0 --iter 1500 --radius 1
         voxel bridge-60x30-r1 2d/bridge '[60,30]' .4 --mgl 0 --iter 1500 --radius 1
@@ -97,7 +119,7 @@ case "$1" in
         paper_neural "bridge-60x30-s4$suffix" 2d/bridge '[60,30]' .4 4
         ;;
     *)
-        echo "Expected smoke-oc, smoke-endr, figure2, figure2-paper, figure3, figure4, figure5-source, figure6-oc or figure6-endr" >&2
+        echo "Expected smoke-oc, smoke-endr, figure2, figure2-paper, figure3, figure4, figure4-paper, figure5-source, figure6-oc or figure6-endr" >&2
         exit 2
         ;;
 esac
