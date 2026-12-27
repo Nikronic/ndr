@@ -10,7 +10,7 @@ from unittest.mock import patch
 import numpy as np
 import torch
 
-from ndr import mbb_quick
+from ndr import load_result, mbb_quick
 from ndr.artifacts import TrainingArtifacts
 from ndr.checkpoints import read_checkpoint, restore_checkpoint, write_checkpoint
 from ndr.config import load_problem
@@ -84,4 +84,7 @@ class CheckpointIO(unittest.TestCase):
                 artifact = (result.manifest.parent / metadata[name]).resolve()
                 self.assertEqual(artifact, getattr(result, name))
                 self.assertTrue(artifact.is_file())
-            np.testing.assert_array_equal(-np.load(result.density), density.reshape(3, 2).numpy().T)
+            saved = load_result(result.manifest)
+            self.assertEqual(saved.result, result)
+            self.assertEqual(saved.settings["run_id"], "result")
+            np.testing.assert_array_equal(saved.read_density(), density.reshape(3, 2).numpy().T)

@@ -1,7 +1,5 @@
 """Artifact output for 2D and 3D experiments in the legacy layout."""
 
-from dataclasses import asdict
-import json
 import os
 from pathlib import Path
 import sys
@@ -12,7 +10,7 @@ import multires_utils
 import utils
 import visualizations
 
-from .results import TrainingResult, VoxelResult
+from .results import TrainingResult, VoxelResult, write_result
 from .checkpoints import write_checkpoint
 
 
@@ -61,17 +59,6 @@ class RunArtifacts:
         )
         return self.images / (title + (".png" if prediction else "_gt.png"))
 
-    def save_manifest(self, result):
-        settings = {key: str(value) if isinstance(value, Path) else value
-                    for key, value in asdict(self.config).items()}
-        payload = {
-            key: os.path.relpath(value, result.manifest.parent) if isinstance(value, Path) else value
-            for key, value in asdict(result).items()
-        }
-        payload["settings"] = settings
-        payload["problem"] = self.problem
-        result.manifest.write_text(json.dumps(payload, indent=2) + "\n")
-
 
 class TrainingArtifacts(RunArtifacts):
     """Write neural checkpoints and predictions."""
@@ -109,7 +96,7 @@ class TrainingArtifacts(RunArtifacts):
             compliance, binary_compliance, density.mean().item(),
             len(history), self.problem["seed"], self.grid, checkpoint, field, manifest, preview,
         )
-        self.save_manifest(result)
+        write_result(result, self.config, self.problem)
         return result
 
 
@@ -140,5 +127,5 @@ class VoxelArtifacts(RunArtifacts):
             solution.steps, self.problem["seed"], self.grid,
             field, self.densities / "result.json", preview,
         )
-        self.save_manifest(result)
+        write_result(result, self.config, self.problem)
         return result

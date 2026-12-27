@@ -1,7 +1,6 @@
 """Evaluate saved ENDR checkpoints without a topology optimization solver."""
 
-import json
-from pathlib import Path
+from .results import checkpoint_volume_settings
 
 
 def sample(checkpoint, grid, *, volume_method=None, target_volume=None):
@@ -21,15 +20,12 @@ def sample(checkpoint, grid, *, volume_method=None, target_volume=None):
     grid = tuple(grid)
     if len(grid) not in (2, 3) or any(type(axis) is not int or axis < 1 for axis in grid):
         raise ValueError("grid must have two or three positive integer dimensions")
-    checkpoint = Path(checkpoint)
-    manifest = checkpoint.with_name("result.json")
-    if manifest.is_file():
-        payload = json.loads(manifest.read_text())
-        if Path(payload["checkpoint"]).name == checkpoint.name:
-            if volume_method is None:
-                volume_method = payload["settings"]["volume_method"]
-            if target_volume is None:
-                target_volume = payload["problem"]["maxVolume"][0]
+    if volume_method is None or target_volume is None:
+        saved_method, saved_target = checkpoint_volume_settings(checkpoint)
+        if volume_method is None:
+            volume_method = saved_method
+        if target_volume is None:
+            target_volume = saved_target
     method = volume_method or "maxed_barrier"
     hard_volume = is_hard_volume_constraint(method)
     if hard_volume and target_volume is None:

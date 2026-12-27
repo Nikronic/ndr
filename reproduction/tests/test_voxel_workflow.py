@@ -11,7 +11,7 @@ from unittest.mock import Mock, patch
 
 import numpy as np
 
-from ndr import VoxelConfig, mbb_voxel_smoke
+from ndr import VoxelConfig, load_result, mbb_voxel_smoke
 from ndr._voxel import VoxelSolution, _run_oc
 from ndr.artifacts import VoxelArtifacts
 from ndr.config import resolve_problem
@@ -97,4 +97,5 @@ class VoxelWorkflow(unittest.TestCase):
             self.assertEqual(result.density.name, "voxel_gt.npy")
             self.assertTrue(result.preview.is_file())
             self.assertEqual(result.manifest.parent / manifest["density"], result.density)
+            self.assertEqual(load_result(result.manifest).result, result)
             np.testing.assert_array_equal(read_legacy_density(result.density), density.reshape(3, 2).T)

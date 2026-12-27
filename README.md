@@ -37,5 +37,15 @@ print(result.manifest)
 
 The legacy `training/train_voxelfem.py` command still accepts OC, L-BFGS, smoothing radius, and the optional OC compliance target. The Python API exposes the same settings through `VoxelConfig`.
 
+To revisit a completed run, open the printed manifest with `load_result`. Reading its settings and paths only needs Python. Reading the 2D array uses NumPy.
+
+```python
+from ndr import load_result
+
+saved = load_result("reproduction/artifacts/voxel-smoke/densities/gt/exp1/result.json")
+print(saved.result.compliance, saved.result.preview)
+density = saved.read_density()
+```
+
 Abstract:
 >Structural topology optimization seeks to distribute material throughout a design domain in a way that maximizes a certain performance goal. In this work, we solve the topology optimization problem by parameterizing the designs via recently introduced coordinate-based neural networks. Specifically, we show that networks with Fourier feature mapping can achieve state-of-the-art performance. Our method enables the realization of a range of designs using a single mesh via tuning the frequency content of the solutions independently of the finite element discretization grid. This frequency control offers attractive properties, such as mesh-independent results and sub-pixel filtering that leads to appropriate designs for upsampling. We demonstrate our method on the compliance minimization problem, optimizing for the stiffest possible structure within a weight budget for a prescribed set of loads.
