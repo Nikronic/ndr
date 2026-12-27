@@ -76,7 +76,7 @@ To reproduce the final paper result, use a fresh output directory and pass `--fu
 
 The first structural checkpoint groups the split of model, grid, volume policy, solver setup, and artifact output with explicit device handling. The verification case is **Figure 2, 300 × 100, σ = 4**. Its published compliance is 290.9 and its archived verified compliance is 290.945873. [Archived run](runs/mbb-300x100-s4.log)
 
-The interrupted replay matched all 1,384 logged steps exactly against the archive. This passes the 100-step check for that refactor. The trace ends before final compliance. [Trace comparison](results/refactor-modular-training-s4-prefix.json)
+The first replay matched all 1,384 logged steps before it was interrupted. The subsequent full replay matched all 5,000 steps, the final density, and the checkpoint tensors exactly. Independent FEM returned the same archived compliance of 290.945873 and volume of 0.2996939. [Initial trace](results/refactor-modular-training-s4-prefix.json) · [Full replay evidence](results/refactor-modular-training-s4-full.json)
 
 ```bash
 export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
