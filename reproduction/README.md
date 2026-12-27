@@ -70,13 +70,11 @@ export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
   mbb-300x100-s2 reproduction/artifacts/refactor-gates/training-entry-s2-100 --steps 100
 ```
 
-The short command compares compliance loss, training loss, and volume at each step exactly as logged. It records progress in `training.log` and writes the initial values, number of matching steps, and first difference if any to `result.json`. Keep both files as evidence for the refactor commit.
+The short command compares compliance loss, training loss, and volume at each step exactly as logged. It records progress in `training.log` and writes the initial values, number of matching steps, and first difference if any to `result.json`. Keep the replay log and report in the ignored `reproduction/artifacts/refactor-gates/` directory.
 
 To reproduce the final paper result, use a fresh output directory and pass `--full`. That mode independently solves the exported density and compares it with the published compliance. The paper limits allow up to 2% lower or 1% higher compliance and volume within 0.0005 of 0.30. Use `--help` to see the archived case IDs.
 
-The first structural checkpoint groups the split of model, grid, volume policy, solver setup, and artifact output with explicit device handling. The verification case is **Figure 2, 300 × 100, σ = 4**. Its published compliance is 290.9 and its archived verified compliance is 290.945873. [Archived run](runs/mbb-300x100-s4.log)
-
-The first replay matched all 1,384 logged steps before it was interrupted. The subsequent full replay matched all 5,000 steps, the final density, and the checkpoint tensors exactly. Independent FEM returned the same archived compliance of 290.945873 and volume of 0.2996939. [Initial trace](results/refactor-modular-training-s4-prefix.json) · [Full replay evidence](results/refactor-modular-training-s4-full.json)
+For example, the **Figure 2, 300 × 100, σ = 4** case uses the paper configuration and its archived run as the regression reference. [Archived run](runs/mbb-300x100-s4.log)
 
 ```bash
 export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
