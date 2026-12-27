@@ -2,17 +2,15 @@ import torch
 from torch.utils.data import Dataset
 
 import numpy as np
+
+from ndr.compliance import compute_binary_compliance_loss
+from ndr.solver import prepare_bindings
+from ndr.geometry import MeshGrid, cell_center_domain, get_mgrid
 from pyevtk.hl import gridToVTK
 
 from datetime import datetime
 
 import os, sys
-sys.path.append(os.getcwd()+'/VoxelFEM/python')
-sys.path.append(os.getcwd()+'/VoxelFEM/python/helpers')
-import pyVoxelFEM  # type: ignore
-import MeshFEM, mesh  # type: ignore
-
-
 def laplace(y, x):
     grad = gradient(y, x)
     return divergence(grad, x)
@@ -30,57 +28,6 @@ def gradient(y, x, grad_outputs=None):
         grad_outputs = torch.ones_like(y)
     grad = torch.autograd.grad(y, [x], grad_outputs=grad_outputs, create_graph=True)[0]
     return grad
-
-
-def get_mgrid(sidelen, domain, flatten=True):
-    '''
-    Generates a grid of nodes of elements in given ``domain`` range with ``sidelen`` nodes of that dim
-
-    :param sidelen:  a 2D/3D tuple of number of nodes
-    :param domain: a tuple of list of ranges of each dim corresponding to sidelen
-    :param flatten: whether or not flatten the final grid (-1, 2/3)
-    :return:
-    '''
-
-    sidelen = np.array(sidelen)
-    tensors = []
-    for d in range(len(sidelen)):
-        tensors.append(torch.linspace(domain[d, 0], domain[d, 1], steps=sidelen[d]))
-    tensors = tuple(tensors)
-    mgrid = torch.stack(torch.meshgrid(*tensors), dim=-1)
-    if flatten:
-        mgrid = mgrid.reshape(-1, len(sidelen))
-    return mgrid
-
-
-def cell_center_domain(grid_dimensions):
-    half_cell = 0.5 / np.asarray(grid_dimensions)
-    return np.column_stack((half_cell, 1.0 - half_cell))
-
-
-class MeshGrid(Dataset):
-    def __init__(self, sidelen, domain, flatten=True):
-        """
-        Generates a mesh grid matrix of equally distant coordinates
-
-        :param sidelen: Grid dimensions (number of nodes along each dimension)
-        :param domain: Domain boundry
-        :param flatten: whether or not flatten the final grid (-1, 2 or 3)
-        :return: Meshgrid of coordinates (elements, 2 or 3)
-        """
-        super().__init__()
-        self.sidelen = sidelen
-        self.domain = domain
-        self.flatten = flatten
-
-    def __len__(self):
-        return 1
-
-    def __getitem__(self, idx):
-        if idx > 0:
-            raise IndexError
-
-        return get_mgrid(self.sidelen, self.domain, self.flatten)
 
 
 class SupervisedMeshGrid(Dataset):
@@ -285,12 +232,11 @@ def save_weights(model, title, save=False, path=None, **kwargs):
             sys.stderr.write('Checkpoint saved at step {}.\n'.format(kwargs['step']))
 
 
-def load_weights(model, optim, path):
+def load_weights(model, optim, path, map_location=None):
     log = 'Loading pretrained (checkpoint) weight in: {}\n'.format(path)
-    if torch.cuda.is_available():
-        d = torch.load(path)
-    else:
-        d = torch.load(path, map_location=torch.device('cpu'))
+    if map_location is None and not torch.cuda.is_available():
+        map_location = torch.device('cpu')
+    d = torch.load(path, map_location=map_location)
     model.load_state_dict(d['model_state_dict'])
     model.B = d['B']
     model.scale = d['scale']
@@ -317,7 +263,7 @@ def save_densities(density, gridDimensions, title, save=False, prediciton=True, 
                     np.save(f, -density.view(gridDimensions).detach().cpu().numpy()[:, :].T)
             else:
                 tps = density
-                mfw = mesh.MSHFieldWriter(path + title + '_pred.mesh', *tps.getMesh())
+                mfw = _mesh_bindings().MSHFieldWriter(path + title + '_pred.mesh', *tps.getMesh())
                 mfw.addField('density', tps.getDensities())
 
         else:
@@ -326,33 +272,8 @@ def save_densities(density, gridDimensions, title, save=False, prediciton=True, 
                     np.save(f, -density.reshape(gridDimensions[0], gridDimensions[1]).T)
             else:
                 tps = density
-                mfw = mesh.MSHFieldWriter(path + title + '_gt.mesh', *tps.getMesh())
+                mfw = _mesh_bindings().MSHFieldWriter(path + title + '_gt.mesh', *tps.getMesh())
                 mfw.addField('density', tps.getDensities())
-
-
-def compute_binary_compliance_loss(density, loss_engine, top):
-    voxelfem_engine = loss_engine
-    if voxelfem_engine is None:
-        original_vars = top.getVars()
-        density_binary = (density > 0.5) * 1.
-        try:
-            top.setVars(density_binary.astype(np.float64))
-            binary_compliance_loss = 2.0 * top.evaluateObjective()
-        finally:
-            top.setVars(original_vars)
-        sys.stderr.write('Compliance loss of binary densities for "{}": {}, b-vol={:.7f}\n'.format(density_binary.shape,
-                                                                                                   binary_compliance_loss,
-                                                                                                   density_binary.mean()))        
-    else:
-        density_binary = (density > 0.5).float() * 1.
-        if torch.cuda.is_available():
-            density_binary = density_binary.cpu()
-        binary_compliance_loss = voxelfem_engine(density_binary.flatten(), top)
-        sys.stderr.write('Compliance loss of binary densities for "{}": {}, b-vol={:.7f}\n'.format(density_binary.shape,
-                                                                                                   binary_compliance_loss.detach().numpy(),
-                                                                                                   density_binary.mean().numpy()))
-    
-    return binary_compliance_loss
 
 
 def save_for_interactive_vis(density, grid_dimensions, title,  visualize, path):
@@ -419,8 +340,15 @@ def load_ct(path, shape, interpolate_size=None):
     
     # save_for_interactive_vis(z, (128, 128, 361), 'test', True, 'tmp/')
 
+def _mesh_bindings():
+    prepare_bindings()
+    from MeshFEM import mesh
+
+    return mesh
+
+
 def load_mesh(path, shape):
-    gt_mesh = mesh.MSHFieldParser3(mshPath=path)
+    gt_mesh = _mesh_bindings().MSHFieldParser3(mshPath=path)
     density = gt_mesh.scalarField('density')  # flattened densities
     density = density.reshape(shape).astype(np.float32)
     density = torch.as_tensor(density)

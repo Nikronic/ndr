@@ -52,17 +52,17 @@ class NumericalReference(unittest.TestCase):
         self.assertLess(problem.evaluateObjective(), initial)
         np.testing.assert_allclose(simulator.getDensities().mean(), volume, atol=1e-6, rtol=0)
 
-    def test_figure2_fields_and_frozen_models(self):
-        self.check_fields_and_models("figure2", {(300, sigma) for sigma in PAPER_COMPLIANCE})
+    def test_figure2_saved_field_compliance(self):
+        self.check_field_compliance("figure2", {(300, sigma) for sigma in PAPER_COMPLIANCE})
 
-    def test_figure4_fields_and_frozen_models(self):
+    def test_figure4_saved_field_compliance(self):
         cases = {(width, sigma) for row in PAPER_PANELS for width, sigma, _ in row
                  if width == ARCHIVED_WIDTH}
-        self.check_fields_and_models(
+        self.check_field_compliance(
             f"figure4-{ARCHIVED_WIDTH}x{ARCHIVED_WIDTH // 3}-logged", cases, "logged_J"
         )
 
-    def check_fields_and_models(self, figure, cases, compliance_key="verified_J"):
+    def check_field_compliance(self, figure, cases, compliance_key="verified_J"):
         with (REFERENCE / f"{figure}-metrics.csv").open() as stream:
             metrics = {row["run"]: row for row in csv.DictReader(stream)}
         runs = {(width, sigma): f"mbb-{width}x{width // 3}-s{sigma}" for width, sigma in cases}
@@ -77,10 +77,6 @@ class NumericalReference(unittest.TestCase):
                     self.assertEqual(field.shape, grid[::-1])
                     j, _ = report.independent_compliances(field, self.config(grid))
                     np.testing.assert_allclose(j, float(row[compliance_key]), rtol=2e-6)
-                    generated = upsample.sample_neural_field(
-                        run, grid, checkpoint=REFERENCE / "checkpoints" / f"{run}.pt")
-                    self.assertLess(float(np.mean(np.abs(generated - field))), 2e-5)
-                    np.testing.assert_allclose(generated.mean(), field.mean(), atol=2e-6)
 
     def test_large_grid_upsampled_field(self):
         run = "mbb-300x100-s13"

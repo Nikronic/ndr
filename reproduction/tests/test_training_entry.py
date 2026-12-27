@@ -1,6 +1,7 @@
 """Verify the refactored training entry point without executing the trainer."""
 
 import os
+from contextlib import nullcontext
 from pathlib import Path
 import subprocess
 import sys
@@ -8,7 +9,8 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-from ndr.training import ENDRConfig, _legacy_device
+from ndr.training import ENDRConfig, train
+from ndr.solver import configure_threads
 from training import train_xdg
 
 
@@ -19,7 +21,7 @@ class TrainingEntrypoint(unittest.TestCase):
     def test_import_needs_neither_torch_nor_fem(self):
         subprocess.run(
             [sys.executable, "-S", "-c",
-             "import sys; from training import train_xdg; "
+             "import sys; import ndr; from training import train_xdg; "
              "assert 'torch' not in sys.modules and 'pyVoxelFEM' not in sys.modules"],
             cwd=ROOT, check=True,
         )
@@ -38,13 +40,35 @@ class TrainingEntrypoint(unittest.TestCase):
             checkpoint_count=1, run_id="regression",
         ), "saved")
 
-    def test_cpu_compatibility_flag_is_restored_on_failure(self):
+    def test_cpu_selection_does_not_change_cuda_availability(self):
         def available():
             return True
 
-        torch = SimpleNamespace(cuda=SimpleNamespace(is_available=available))
-        with self.assertRaisesRegex(RuntimeError, "training failed"):
-            with _legacy_device(torch, "cpu"):
-                self.assertFalse(torch.cuda.is_available())
-                raise RuntimeError("training failed")
+        torch = SimpleNamespace(
+            cuda=SimpleNamespace(is_available=available),
+            autograd=SimpleNamespace(set_detect_anomaly=lambda enabled: nullcontext()),
+            device=str,
+        )
+        config = ENDRConfig(Path("problem.json"), sigma=2)
+        with patch.dict(sys.modules, {"torch": torch}), patch(
+            "ndr.training.configure_threads"
+        ), patch("ndr.training._train") as trainer:
+            train(config, "output")
+        trainer.assert_called_once_with(config, "output", "cpu")
         self.assertIs(torch.cuda.is_available, available)
+
+    def test_thread_setup_uses_the_meshfem_export(self):
+        threads = []
+        parallelism = SimpleNamespace(
+            set_max_num_tbb_threads=lambda count: threads.append(("tbb", count)),
+            set_gradient_assembly_num_threads=lambda count: threads.append(("gradient", count)),
+        )
+        modules = {
+            "MeshFEM": SimpleNamespace(parallelism=parallelism),
+            "parallelism": None,
+            "psutil": SimpleNamespace(cpu_count=lambda logical: 4),
+        }
+        with patch.dict(sys.modules, modules), patch.dict(os.environ, {"MESHFEM_NUM_THREADS": "12"}):
+            with patch("ndr.solver.prepare_bindings"):
+                configure_threads()
+        self.assertEqual(threads, [("tbb", 12), ("gradient", 8)])

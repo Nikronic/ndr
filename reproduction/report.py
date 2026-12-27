@@ -19,7 +19,9 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-import utils
+from ndr.solver import prepare_bindings
+
+prepare_bindings()
 import pyVoxelFEM
 from ipopt_helpers import initializeTensorProductSimulator
 

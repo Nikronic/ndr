@@ -14,10 +14,12 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-import utils
+from ndr.solver import prepare_bindings
+
+prepare_bindings()
 import pyVoxelFEM
 from ipopt_helpers import initializeTensorProductSimulator
-from networks import MLP
+from ndr import sample
 
 ARTIFACTS = ROOT / "reproduction" / "artifacts"
 RESULTS = ROOT / "reproduction" / "results"
@@ -37,21 +39,7 @@ def source_density(run_id):
 def sample_neural_field(run_id, grid, checkpoint=None):
     if checkpoint is None:
         checkpoint = ARTIFACTS / "weights" / "ff" / run_id / f"{run_id}.pt"
-    weights = torch.load(str(checkpoint), map_location="cpu")
-    model = MLP(
-        in_features=2,
-        n_neurons=256,
-        n_layers=4,
-        embedding_size=1024,
-        scale=weights["scale"],
-        output_act=torch.nn.Sigmoid(),
-    )
-    model.load_state_dict(weights["model_state_dict"])
-    model.B = weights["B"]
-    model.eval()
-    with torch.no_grad():
-        coords = utils.get_mgrid(grid, utils.cell_center_domain(grid))
-        return model(coords).reshape(grid).T.numpy().astype(np.float64)
+    return sample(checkpoint, grid)
 
 
 def ready_jobs(jobs):

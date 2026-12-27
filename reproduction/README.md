@@ -54,9 +54,11 @@ reproduction/setup/build.sh
 
 `NDR_NATIVE_PREFIX` and `NDR_PYTHON` can override the native and interpreter paths. The build downloads the pinned third-party libraries declared by MeshFEM, including Eigen 3.3.7, nlohmann JSON 3.1.2, and pybind11 2.6.1. The dependency list lives in [MeshFEMDownloadExternal.cmake](../VoxelFEM/3rdparty/MeshFEM/cmake/MeshFEMDownloadExternal.cmake).
 
+Use `/tmp/ndr-paper-cpu/bin/python -m ndr check` to check the native imports before a run. For CUDA, use the pinned CUDA interpreter and pass `--device cuda` with the driver path configured as shown below.
+
 ## Python refactor regression gates
 
-Use fast tests for small refactors and a short training trace when moving existing code without changing the optimization procedure. Reserve a full paper replay for a batch of changes that could alter the pipeline's structure or numerical behavior. For those replays, rotate between the six completed 300 × 100 Figure 2 cases and the two completed 450 × 150 Figure 4 cases. Run training and independent FEM checks manually.
+Use fast tests for small refactors. For a structural checkpoint, compare the first 100 steps of one archived paper case. Rotate between the six completed 300 × 100 Figure 2 cases and the two completed 450 × 150 Figure 4 cases. The 90 × 30, σ = 2, ten-step preset checks setup and artifact writing. Run training and independent FEM checks manually.
 
 Check the callable trainer through the existing CLI with the **first 100 steps of Figure 2, 300 × 100, σ = 2**. The baseline uses seed 88, Adam at `1e-5`, 1,024 Fourier samples, four linear layers with hidden width 256, a volume budget of 0.30, and direct FEM. The first step recorded compliance loss **693.579590**, training loss **1174.751465**, and volume **0.5744181**. [Archived run](runs/mbb-300x100-s2.log)
 
@@ -70,14 +72,26 @@ export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
 
 The short command compares compliance loss, training loss, and volume at each step exactly as logged. It records progress in `training.log` and writes the initial values, number of matching steps, and first difference if any to `result.json`. Keep both files as evidence for the refactor commit.
 
-For a structural checkpoint, use the same command with a fresh output directory and omit `--steps`. The full run independently solves the exported density and compares it with the published compliance. The paper limits allow up to 2% lower or 1% higher compliance and volume within 0.0005 of 0.30. Use `--help` to see the archived case IDs.
+To reproduce the final paper result, use a fresh output directory and pass `--full`. That mode independently solves the exported density and compares it with the published compliance. The paper limits allow up to 2% lower or 1% higher compliance and volume within 0.0005 of 0.30. Use `--help` to see the archived case IDs.
 
-The fast tests exercise the CLI and replay harness with stubs and check the saved paper and upsampling data. They require neither training nor FEM.
+The first structural checkpoint groups the split of model, grid, volume policy, solver setup, and artifact output with explicit device handling. The verification case is **Figure 2, 300 × 100, σ = 4**. Its published compliance is 290.9 and its archived verified compliance is 290.945873. [Archived run](runs/mbb-300x100-s4.log)
+
+The interrupted replay matched all 1,384 logged steps exactly against the archive. This passes the 100-step check for that refactor. The trace ends before final compliance. [Trace comparison](results/refactor-modular-training-s4-prefix.json)
 
 ```bash
-python3 -m unittest reproduction.tests.test_training_entry \
+export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+/tmp/ndr-paper-cuda/bin/python -m reproduction.replay_paper_case \
+  mbb-300x100-s4 reproduction/artifacts/refactor-gates/modular-training-s4-100 --steps 100
+```
+
+The fast tests exercise the CLI, sweep, and replay harness with stubs and compare CPU inference with the frozen Figure 2 and Figure 4 fields. They require neither training nor FEM. Use the pinned CPU environment for the tensor and checkpoint checks.
+
+```bash
+/tmp/ndr-paper-cpu/bin/python -m unittest reproduction.tests.test_training_entry \
   reproduction.tests.test_paper_replay reproduction.tests.test_paper_figures \
-  reproduction.tests.test_saved_results
+  reproduction.tests.test_saved_results reproduction.tests.test_experiments \
+  reproduction.tests.test_frozen_sampling reproduction.tests.test_compliance_ops \
+  reproduction.tests.test_experiment_cli
 ```
 
 ## Figure 2 acceptance before cleanup

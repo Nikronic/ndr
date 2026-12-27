@@ -125,9 +125,12 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case", choices=sorted(PAPER_CASES))
     parser.add_argument("output_dir", type=Path, help="new directory for this replay")
-    parser.add_argument("--steps", type=int, help="compare only this many initial training steps")
+    budget = parser.add_mutually_exclusive_group()
+    budget.add_argument("--steps", type=int, default=100, help="initial steps to compare (default: 100)")
+    budget.add_argument("--full", action="store_true", help="train to completion and verify final compliance")
     args = parser.parse_args(argv)
-    if args.steps is not None and not 1 <= args.steps < int(PAPER_OPTIONS["--iter"]):
+    steps = None if args.full else args.steps
+    if steps is not None and not 1 <= steps < int(PAPER_OPTIONS["--iter"]):
         parser.error("--steps must be positive and shorter than the full paper run")
     output_dir = args.output_dir.resolve()
     try:
@@ -138,7 +141,7 @@ def main(argv=None):
         (output_dir / subdir).mkdir(parents=True)
 
     checkpoint_count, threads = archived_settings(args.case)
-    command = training_command(args.case, checkpoint_count, args.steps)
+    command = training_command(args.case, checkpoint_count, steps)
     env = dict(os.environ, **threads, NDR_LOG_DIR=str(output_dir))
     native = str(ROOT / "VoxelFEM" / "python")
     env["PYTHONPATH"] = os.pathsep.join(part for part in (native, env.get("PYTHONPATH")) if part)
@@ -153,7 +156,7 @@ def main(argv=None):
     if result.returncode:
         raise SystemExit(f"Training failed with status {result.returncode}. See {log_path}")
 
-    if args.steps is None:
+    if steps is None:
         # Apply the archived thread configuration before importing the verification stack.
         os.environ.update(threads)
         report = check_run(args.case, output_dir)
@@ -163,7 +166,7 @@ def main(argv=None):
             "case": args.case,
             "training_log": log_path.name,
             "baseline_log": str(archive.relative_to(ROOT)),
-            **compare_prefix(archive.read_text(), log_path.read_text(), args.steps),
+            **compare_prefix(archive.read_text(), log_path.read_text(), steps),
         }
     report_path = output_dir / "result.json"
     report_path.write_text(json.dumps(report, indent=2) + "\n")

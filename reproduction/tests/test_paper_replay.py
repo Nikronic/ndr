@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 import shlex
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -30,7 +31,7 @@ class PaperReplay(unittest.TestCase):
                 replay, "check_run", return_value={"case": case, "passed": True}
             ), patch.dict(replay.os.environ), patch("builtins.print"):
                 process.return_value.returncode = 0
-                self.assertEqual(replay.main([case, str(output)]), 0)
+                self.assertEqual(replay.main([case, str(output), "--full"]), 0)
                 self.assertEqual(
                     process.call_args[1]["env"]["NDR_LOG_DIR"], str(output)
                 )
@@ -63,3 +64,22 @@ class PaperReplay(unittest.TestCase):
         expected = replay.training_command(case, count)
         expected[expected.index("--iter") + 1] = "100"
         self.assertEqual(replay.training_command(case, count, 100), expected)
+
+    def test_default_replay_compares_100_steps_without_a_final_solve(self):
+        case = "mbb-300x100-s2"
+        archived = (replay.REPRO / "runs" / f"{case}.log").read_text()
+
+        def fake_process(command, stdout, **kwargs):
+            self.assertEqual(command[command.index("--iter") + 1], "100")
+            for match in list(replay.STEP_VALUES.finditer(archived))[:100]:
+                stdout.write(match.group(0) + "\n")
+            return subprocess.CompletedProcess(command, 0)
+
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "short"
+            with patch.object(replay.subprocess, "run", side_effect=fake_process), patch.object(
+                replay, "check_run"
+            ) as full_check, patch("builtins.print"):
+                self.assertEqual(replay.main([case, str(output)]), 0)
+            full_check.assert_not_called()
+            self.assertEqual(json.loads((output / "result.json").read_text())["matched_steps"], 100)

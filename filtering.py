@@ -13,9 +13,9 @@ mpl.use('Agg')
 
 
 def projection_filter(x, beta, normalized=False):
-    beta = torch.tensor([float(beta)])
-    if torch.cuda.is_available():
-        beta = beta.cuda()
+    if not isinstance(beta, torch.Tensor):
+        beta = float(beta)
+    beta = torch.as_tensor(beta, device=x.device).reshape(1)
     if normalized:
         return 0.5 * (torch.tanh(0.5 * beta) + torch.tanh(beta * (x))) / torch.tanh(0.5 * beta)
     else:
@@ -42,27 +42,21 @@ class ProjectionFilter(nn.Module):
     A projection filter as a binarizer filter where higher ``beta`` pushed the filter more binary (step function)
       that computes ``0.5 * tanh(beta * x) + 0.5`` or its ``normalized`` variant.
     """
-    def __init__(self, beta=1, normalized=False):
+    def __init__(self, beta=1, normalized=False, device=None):
         super().__init__()
         self.normalized = normalized
-        self.beta = torch.tensor([float(beta)])
-        if torch.cuda.is_available():
-            self.beta = self.beta.cuda()
+        if device is None and torch.cuda.is_available():
+            device = "cuda"
+        self.register_buffer("beta", torch.tensor([float(beta)], device=device), persistent=False)
 
     def forward(self, x):
-        beta = self.beta
-        if self.normalized:
-            return 0.5 * (torch.tanh(0.5 * beta) + torch.tanh(beta * (x))) / torch.tanh(0.5 * beta)
-        else:
-            return 0.5 * torch.tanh(beta * (x)) + 0.5
+        return projection_filter(x, self.beta, self.normalized)
         
     def update_params(self, scaler):
         self.beta = self.beta * scaler
     
     def reset_params(self, beta=1):
-        self.beta = torch.tensor([float(beta)])
-        if torch.cuda.is_available():
-            self.beta = self.beta.cuda()
+        self.beta = torch.tensor([float(beta)], device=self.beta.device)
 
 
 class SmoothingFilter(nn.Module):

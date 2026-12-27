@@ -4,13 +4,6 @@ import numpy as np
 import os, sys
 
 
-sys.path.append(os.getcwd()+'/VoxelFEM/python')
-sys.path.append(os.getcwd()+'/VoxelFEM/python/helpers')
-import pyVoxelFEM  # type: ignore
-import MeshFEM, mesh  # type: ignore
-from ipopt_helpers import initializeTensorProductSimulator, problemObjectWrapper, initializeIpoptProblem  # type: ignore
-
-
 def prepare_resolutions(interval=5, start=0, end=10, order='ctf', repeat_res=1):
     """
     Prepare an array of changes in resolutions given interval and range. 
