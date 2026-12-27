@@ -54,6 +54,32 @@ reproduction/setup/build.sh
 
 `NDR_NATIVE_PREFIX` and `NDR_PYTHON` can override the native and interpreter paths. The build downloads the pinned third-party libraries declared by MeshFEM, including Eigen 3.3.7, nlohmann JSON 3.1.2, and pybind11 2.6.1. The dependency list lives in [MeshFEMDownloadExternal.cmake](../VoxelFEM/3rdparty/MeshFEM/cmake/MeshFEMDownloadExternal.cmake).
 
+## Python refactor regression gates
+
+Use fast tests for small refactors and a short training trace when moving existing code without changing the optimization procedure. Reserve a full paper replay for a batch of changes that could alter the pipeline's structure or numerical behavior. For those replays, rotate between the six completed 300 × 100 Figure 2 cases and the two completed 450 × 150 Figure 4 cases. Run training and independent FEM checks manually.
+
+Check the callable trainer through the existing CLI with the **first 100 steps of Figure 2, 300 × 100, σ = 2**. The baseline uses seed 88, Adam at `1e-5`, 1,024 Fourier samples, four linear layers with hidden width 256, a volume budget of 0.30, and direct FEM. The first step recorded compliance loss **693.579590**, training loss **1174.751465**, and volume **0.5744181**. [Archived run](runs/mbb-300x100-s2.log)
+
+From the repository root, use the existing UV CUDA environment and pinned native build. Choose a fresh output directory for each replay.
+
+```bash
+export LD_LIBRARY_PATH=/usr/lib/wsl/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+/tmp/ndr-paper-cuda/bin/python -m reproduction.replay_paper_case \
+  mbb-300x100-s2 reproduction/artifacts/refactor-gates/training-entry-s2-100 --steps 100
+```
+
+The short command compares compliance loss, training loss, and volume at each step exactly as logged. It records progress in `training.log` and writes the initial values, number of matching steps, and first difference if any to `result.json`. Keep both files as evidence for the refactor commit.
+
+For a structural checkpoint, use the same command with a fresh output directory and omit `--steps`. The full run independently solves the exported density and compares it with the published compliance. The paper limits allow up to 2% lower or 1% higher compliance and volume within 0.0005 of 0.30. Use `--help` to see the archived case IDs.
+
+The fast tests exercise the CLI and replay harness with stubs and check the saved paper and upsampling data. They require neither training nor FEM.
+
+```bash
+python3 -m unittest reproduction.tests.test_training_entry \
+  reproduction.tests.test_paper_replay reproduction.tests.test_paper_figures \
+  reproduction.tests.test_saved_results
+```
+
 ## Figure 2 acceptance before cleanup
 
 The paper's Figure 2 uses 300 × 100 and σ 2, 4, 5, 6, 7, and 13. All six cases are archived. The MBB plots labeled 90 × 30 are reduced-resolution experiments. Run the following manually from the repository root to verify Figure 2. The checker can use the frozen fields from a checkout without `artifacts/`. To retrain from scratch, use a separate working copy and move its six Figure 2 logs and its `reference/` directory aside before running the training command. [Paper, Figure 2](https://nikronic.com/assets/pdf/toftndr.pdf#page=5)
