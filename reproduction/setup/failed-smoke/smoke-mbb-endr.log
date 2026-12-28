@@ -1,0 +1,62 @@
+Command /tmp/ndr-paper-cuda/bin/python training/train_xdg.py --jid smoke-mbb-endr --prob problems/2d/mbb_beam.json --grid \[24\,8\] --v0 .3 --device cuda --sigma 6 --cs 1 --mgl 0 --iter 10 --nn 32 --es 64 --lr 1e-5
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Traceback (most recent call last):
+  File "training/train_xdg.py", line 8, in <module>
+    from fem import VoxelFEMFunction
+  File "training/../fem.py", line 8, in <module>
+    import utils
+  File "training/../utils.py", line 12, in <module>
+    import pyVoxelFEM  # type: ignore
+ImportError: ImportError: ModuleNotFoundError: No module named 'tensors'
+
+At:
+  /home/doostim1/ndr/VoxelFEM/python/MeshFEM/__init__.py(9): <module>
+  <frozen importlib._bootstrap>(219): _call_with_frames_removed
+  <frozen importlib._bootstrap_external>(728): exec_module
+  <frozen importlib._bootstrap>(677): _load_unlocked
+  <frozen importlib._bootstrap>(967): _find_and_load_unlocked
+  <frozen importlib._bootstrap>(983): _find_and_load
+  <frozen importlib._bootstrap>(219): _call_with_frames_removed
+  <frozen importlib._bootstrap_external>(1043): create_module
+  <frozen importlib._bootstrap>(583): module_from_spec
+  <frozen importlib._bootstrap>(670): _load_unlocked
+  <frozen importlib._bootstrap>(967): _find_and_load_unlocked
+  <frozen importlib._bootstrap>(983): _find_and_load
+  training/../utils.py(12): <module>
+  <frozen importlib._bootstrap>(219): _call_with_frames_removed
+  <frozen importlib._bootstrap_external>(728): exec_module
+  <frozen importlib._bootstrap>(677): _load_unlocked
+  <frozen importlib._bootstrap>(967): _find_and_load_unlocked
+  <frozen importlib._bootstrap>(983): _find_and_load
+  training/../fem.py(8): <module>
+  <frozen importlib._bootstrap>(219): _call_with_frames_removed
+  <frozen importlib._bootstrap_external>(728): exec_module
+  <frozen importlib._bootstrap>(677): _load_unlocked
+  <frozen importlib._bootstrap>(967): _find_and_load_unlocked
+  <frozen importlib._bootstrap>(983): _find_and_load
+  training/train_xdg.py(8): <module>
+
+Command exited with non-zero status 1
+	Command being timed: "/tmp/ndr-paper-cuda/bin/python -u training/train_xdg.py --jid smoke-mbb-endr --prob problems/2d/mbb_beam.json --grid [24,8] --v0 .3 --device cuda --sigma 6 --cs 1 --mgl 0 --iter 10 --nn 32 --es 64 --lr 1e-5"
+	User time (seconds): 0.67
+	System time (seconds): 0.19
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 961120
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 73249
+	Voluntary context switches: 65
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

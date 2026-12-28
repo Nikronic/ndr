@@ -1,0 +1,230 @@
+Command /tmp/ndr-paper-cuda/bin/python training/train_xdg.py --jid mbb-600x200-s6 --prob problems/2d/mbb_beam.json --grid \[600\,200\] --v0 .3 --device cuda --sigma 6 --cs 1 --mgl 0 --iter 5000 --nn 256 --es 1024 --nl 4 --lr 1e-5 --volume-cap 1500
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 MESHFEM_NUM_THREADS=1
+Experiment ID: mbb-600x200-s6
+epoch mode: constant, adaptive filtering configs: {'projection_filter': False, 'beta_init': 1, 'beta_interval': 0.1, 'beta_scaler': -1, 'smoothing_filter': False, 'radius_init': 1, 'radius_interval': 0.1, 'radius_scaler': -1, 'gaussian_filter': False, 'sigma_init': 1, 'sigma_interval': 0.1, 'sigma_scaler': -1} 
+Volume constraint satisfier: maxed_barrier (hard: False)
+scale: [6.0], fourier embedding size: 1024
+Multigrid solver coarse levels: 0
+image path: /home/doostim1/ndr/reproduction/artifacts/images/ff/mbb-600x200-s6/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/ff/mbb-600x200-s6/
+VoxelFEM problem configs: {'problem_name': 'MbbBeamS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/2d/mbb_beam.bc', 'orderFEM': [1, 1], 'domainCorners': [[0, 0], [3, 1]], 'gridDimensions': [600, 200], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.3], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Domain: [[0. 1.]
+ [0. 1.]]
+Homogenization has been applied on model with constant value: 0.30000001192092896
+Deep learning model config: MLP(
+  (net): Sequential(
+    (0): Linear(in_features=2048, out_features=256, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=256, out_features=256, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=256, out_features=256, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=256, out_features=1, bias=True)
+    (7): Sigmoid()
+  )
+)
+DL optim: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    eps: 1e-08
+    lr: 1e-05
+    weight_decay: 0.0
+), LR scheduler: None
+L2 Regularization: 0.0
+New resolution within multires loop: (600, 200)
+Adaptive filtering has been reset to their defaults. 
+Training:   0%|          | 0/5000 [00:00<?, ?it/s]Total Steps: 1, Resolution Steps: 0, Compliance loss 706.091614, Training loss 1187.276123, Volume 0.5744242
+Training:   0%|          | 1/5000 [00:00<56:16,  1.48it/s]Total Steps: 2, Resolution Steps: 1, Compliance loss 706.389526, Training loss 1187.398926, Volume 0.5743395
+Training:   0%|          | 2/5000 [00:01<49:41,  1.68it/s]Total Steps: 3, Resolution Steps: 2, Compliance loss 706.689819, Training loss 1187.523071, Volume 0.5742543
+Training:   0%|          | 3/5000 [00:01<45:01,  1.85it/s]Total Steps: 4, Resolution Steps: 3, Compliance loss 706.992371, Training loss 1187.648315, Volume 0.5741685
+Training:   0%|          | 4/5000 [00:01<42:57,  1.94it/s]Total Steps: 5, Resolution Steps: 4, Compliance loss 707.295593, Training loss 1187.773560, Volume 0.5740824
+Training:   0%|          | 5/5000 [00:02<39:46,  2.09it/s]Total Steps: 6, Resolution Steps: 5, Compliance loss 707.599243, Training loss 1187.898926, Volume 0.5739961
+Training:   0%|          | 6/5000 [00:02<37:51,  2.20it/s]Total Steps: 7, Resolution Steps: 6, Compliance loss 707.903381, Training loss 1188.024170, Volume 0.5739095
+Training:   0%|          | 7/5000 [00:03<36:42,  2.27it/s]Total Steps: 8, Resolution Steps: 7, Compliance loss 708.207581, Training loss 1188.149292, Volume 0.5738228
+Training:   0%|          | 8/5000 [00:03<35:49,  2.32it/s]Total Steps: 9, Resolution Steps: 8, Compliance loss 708.511902, Training loss 1188.273926, Volume 0.5737358
+Training:   0%|          | 9/5000 [00:03<35:07,  2.37it/s]Total Steps: 10, Resolution Steps: 9, Compliance loss 708.816467, Training loss 1188.398315, Volume 0.5736486
+Training:   0%|          | 10/5000 [00:04<35:12,  2.36it/s]Total Steps: 11, Resolution Steps: 10, Compliance loss 709.120972, Training loss 1188.521973, Volume 0.5735610
+Training:   0%|          | 11/5000 [00:04<34:10,  2.43it/s]Total Steps: 12, Resolution Steps: 11, Compliance loss 709.425842, Training loss 1188.645264, Volume 0.5734730
+Training:   0%|          | 12/5000 [00:05<34:56,  2.38it/s]Total Steps: 13, Resolution Steps: 12, Compliance loss 709.731018, Training loss 1188.768066, Volume 0.5733848
+Training:   0%|          | 13/5000 [00:05<33:50,  2.46it/s]Total Steps: 14, Resolution Steps: 13, Compliance loss 710.036377, Training loss 1188.890259, Volume 0.5732960
+Training:   0%|          | 14/5000 [00:05<32:58,  2.52it/s]Total Steps: 15, Resolution Steps: 14, Compliance loss 710.342041, Training loss 1189.012085, Volume 0.5732069
+Training:   0%|          | 15/5000 [00:06<32:20,  2.57it/s]Total Steps: 16, Resolution Steps: 15, Compliance loss 710.648376, Training loss 1189.133179, Volume 0.5731171
+Training:   0%|          | 16/5000 [00:06<31:57,  2.60it/s]Total Steps: 17, Resolution Steps: 16, Compliance loss 710.955444, Training loss 1189.253906, Volume 0.5730268
+Training:   0%|          | 17/5000 [00:07<31:40,  2.62it/s]Total Steps: 18, Resolution Steps: 17, Compliance loss 711.263123, Training loss 1189.373779, Volume 0.5729358
+Training:   0%|          | 18/5000 [00:07<31:28,  2.64it/s]Total Steps: 19, Resolution Steps: 18, Compliance loss 711.571594, Training loss 1189.493408, Volume 0.5728443
+Training:   0%|          | 19/5000 [00:07<31:28,  2.64it/s]Total Steps: 20, Resolution Steps: 19, Compliance loss 711.881165, Training loss 1189.612549, Volume 0.5727519
+Training:   0%|          | 20/5000 [00:08<31:02,  2.67it/s]Total Steps: 21, Resolution Steps: 20, Compliance loss 712.192383, Training loss 1189.731689, Volume 0.5726588
+Training:   0%|          | 21/5000 [00:08<31:04,  2.67it/s]Total Steps: 22, Resolution Steps: 21, Compliance loss 712.504700, Training loss 1189.850098, Volume 0.5725648
+Training:   0%|          | 22/5000 [00:08<31:02,  2.67it/s]Total Steps: 23, Resolution Steps: 22, Compliance loss 712.818604, Training loss 1189.968506, Volume 0.5724699
+Training:   0%|          | 23/5000 [00:09<30:40,  2.70it/s]Total Steps: 24, Resolution Steps: 23, Compliance loss 713.134338, Training loss 1190.086548, Volume 0.5723741
+Training:   0%|          | 24/5000 [00:09<30:37,  2.71it/s]Total Steps: 25, Resolution Steps: 24, Compliance loss 713.451721, Training loss 1190.204590, Volume 0.5722774
+Training:   0%|          | 25/5000 [00:12<1:37:53,  1.18s/it]Total Steps: 26, Resolution Steps: 25, Compliance loss 713.770874, Training loss 1190.321899, Volume 0.5721795
+Training:   1%|          | 26/5000 [00:13<1:17:29,  1.07it/s]Total Steps: 27, Resolution Steps: 26, Compliance loss 714.092407, Training loss 1190.439453, Volume 0.5720805
+Training:   1%|          | 27/5000 [00:13<1:03:44,  1.30it/s]Total Steps: 28, Resolution Steps: 27, Compliance loss 714.415649, Training loss 1190.556519, Volume 0.5719804
+Training:   1%|          | 28/5000 [00:13<53:38,  1.54it/s]  Total Steps: 29, Resolution Steps: 28, Compliance loss 714.740906, Training loss 1190.673096, Volume 0.5718791
+Training:   1%|          | 29/5000 [00:14<46:32,  1.78it/s]Total Steps: 30, Resolution Steps: 29, Compliance loss 715.068726, Training loss 1190.790039, Volume 0.5717767
+Training:   1%|          | 30/5000 [00:14<41:39,  1.99it/s]Total Steps: 31, Resolution Steps: 30, Compliance loss 715.398804, Training loss 1190.906738, Volume 0.5716732
+Training:   1%|          | 31/5000 [00:14<38:20,  2.16it/s]Total Steps: 32, Resolution Steps: 31, Compliance loss 715.731323, Training loss 1191.023193, Volume 0.5715683
+Training:   1%|          | 32/5000 [00:15<36:31,  2.27it/s]Total Steps: 33, Resolution Steps: 32, Compliance loss 716.066772, Training loss 1191.139771, Volume 0.5714620
+Training:   1%|          | 33/5000 [00:15<35:06,  2.36it/s]Total Steps: 34, Resolution Steps: 33, Compliance loss 716.404663, Training loss 1191.256470, Volume 0.5713545
+Training:   1%|          | 34/5000 [00:16<34:00,  2.43it/s]Total Steps: 35, Resolution Steps: 34, Compliance loss 716.745483, Training loss 1191.373047, Volume 0.5712456
+Training:   1%|          | 35/5000 [00:16<33:16,  2.49it/s]Total Steps: 36, Resolution Steps: 35, Compliance loss 717.089478, Training loss 1191.489990, Volume 0.5711353
+Training:   1%|          | 36/5000 [00:16<32:57,  2.51it/s]Total Steps: 37, Resolution Steps: 36, Compliance loss 717.436401, Training loss 1191.606934, Volume 0.5710235
+Training:   1%|          | 37/5000 [00:17<32:46,  2.52it/s]Total Steps: 38, Resolution Steps: 37, Compliance loss 717.786011, Training loss 1191.723389, Volume 0.5709102
+Training:   1%|          | 38/5000 [00:17<33:26,  2.47it/s]Total Steps: 39, Resolution Steps: 38, Compliance loss 718.138367, Training loss 1191.840332, Volume 0.5707957
+Training:   1%|          | 39/5000 [00:18<34:02,  2.43it/s]Total Steps: 40, Resolution Steps: 39, Compliance loss 718.494385, Training loss 1191.957031, Volume 0.5706794
+Training:   1%|          | 40/5000 [00:18<33:00,  2.50it/s]Total Steps: 41, Resolution Steps: 40, Compliance loss 718.853210, Training loss 1192.073975, Volume 0.5705618
+Training:   1%|          | 41/5000 [00:18<32:43,  2.53it/s]Total Steps: 42, Resolution Steps: 41, Compliance loss 719.215515, Training loss 1192.191162, Volume 0.5704426
+Training:   1%|          | 42/5000 [00:19<32:12,  2.57it/s]Total Steps: 43, Resolution Steps: 42, Compliance loss 719.580933, Training loss 1192.308105, Volume 0.5703217
+Training:   1%|          | 43/5000 [00:19<32:02,  2.58it/s]Total Steps: 44, Resolution Steps: 43, Compliance loss 719.950073, Training loss 1192.425659, Volume 0.5701993
+Training:   1%|          | 44/5000 [00:20<32:58,  2.51it/s]Total Steps: 45, Resolution Steps: 44, Compliance loss 720.323181, Training loss 1192.543335, Volume 0.5700750
+Training:   1%|          | 45/5000 [00:20<33:07,  2.49it/s]Total Steps: 46, Resolution Steps: 45, Compliance loss 720.698792, Training loss 1192.660645, Volume 0.5699493
+Training:   1%|          | 46/5000 [00:20<32:44,  2.52it/s]Total Steps: 47, Resolution Steps: 46, Compliance loss 721.078430, Training loss 1192.778442, Volume 0.5698219
+Training:   1%|          | 47/5000 [00:21<32:13,  2.56it/s]Total Steps: 48, Resolution Steps: 47, Compliance loss 721.461426, Training loss 1192.896240, Volume 0.5696928
+Training:   1%|          | 48/5000 [00:21<31:53,  2.59it/s]Total Steps: 49, Resolution Steps: 48, Compliance loss 721.848328, Training loss 1193.014038, Volume 0.5695617
+Training:   1%|          | 49/5000 [00:21<31:22,  2.63it/s]Total Steps: 50, Resolution Steps: 49, Compliance loss 722.238037, Training loss 1193.131714, Volume 0.5694293
+Training:   1%|          | 50/5000 [00:22<31:13,  2.64it/s]Total Steps: 51, Resolution Steps: 50, Compliance loss 722.632141, Training loss 1193.250000, Volume 0.5692949
+Training:   1%|          | 51/5000 [00:22<31:30,  2.62it/s]Total Steps: 52, Resolution Steps: 51, Compliance loss 723.030090, Training loss 1193.368286, Volume 0.5691587
+Training:   1%|          | 52/5000 [00:23<31:29,  2.62it/s]Total Steps: 53, Resolution Steps: 52, Compliance loss 723.432251, Training loss 1193.486816, Volume 0.5690205
+Training:   1%|          | 53/5000 [00:23<31:36,  2.61it/s]Total Steps: 54, Resolution Steps: 53, Compliance loss 723.837219, Training loss 1193.604980, Volume 0.5688807
+Training:   1%|          | 54/5000 [00:23<31:23,  2.63it/s]Total Steps: 55, Resolution Steps: 54, Compliance loss 724.246338, Training loss 1193.723267, Volume 0.5687389
+Training:   1%|          | 55/5000 [00:24<31:01,  2.66it/s]Total Steps: 56, Resolution Steps: 55, Compliance loss 724.659119, Training loss 1193.841553, Volume 0.5685953
+Training:   1%|          | 56/5000 [00:24<31:06,  2.65it/s]Total Steps: 57, Resolution Steps: 56, Compliance loss 725.076416, Training loss 1193.960327, Volume 0.5684497
+Training:   1%|          | 57/5000 [00:25<31:34,  2.61it/s]Total Steps: 58, Resolution Steps: 57, Compliance loss 725.496521, Training loss 1194.078857, Volume 0.5683026
+Training:   1%|          | 58/5000 [00:25<31:33,  2.61it/s]Total Steps: 59, Resolution Steps: 58, Compliance loss 725.922424, Training loss 1194.197998, Volume 0.5681530
+Training:   1%|          | 59/5000 [00:25<31:18,  2.63it/s]Total Steps: 60, Resolution Steps: 59, Compliance loss 726.351868, Training loss 1194.317383, Volume 0.5680017
+Training:   1%|          | 60/5000 [00:26<31:00,  2.65it/s]Total Steps: 61, Resolution Steps: 60, Compliance loss 726.786133, Training loss 1194.437256, Volume 0.5678483
+Training:   1%|          | 61/5000 [00:26<30:59,  2.66it/s]Total Steps: 62, Resolution Steps: 61, Compliance loss 727.223999, Training loss 1194.557129, Volume 0.5676931
+Training:   1%|          | 62/5000 [00:26<31:03,  2.65it/s]Total Steps: 63, Resolution Steps: 62, Compliance loss 727.667725, Training loss 1194.677734, Volume 0.5675353
+Training:   1%|▏         | 63/5000 [00:27<31:57,  2.57it/s]Total Steps: 64, Resolution Steps: 63, Compliance loss 728.114197, Training loss 1194.798340, Volume 0.5673761
+Training:   1%|▏         | 64/5000 [00:27<31:35,  2.60it/s]Total Steps: 65, Resolution Steps: 64, Compliance loss 728.565491, Training loss 1194.919189, Volume 0.5672147
+Training:   1%|▏         | 65/5000 [00:28<31:10,  2.64it/s]Total Steps: 66, Resolution Steps: 65, Compliance loss 729.020325, Training loss 1195.040039, Volume 0.5670515
+Training:   1%|▏         | 66/5000 [00:28<30:57,  2.66it/s]Total Steps: 67, Resolution Steps: 66, Compliance loss 729.481079, Training loss 1195.161377, Volume 0.5668857
+Training:   1%|▏         | 67/5000 [00:28<30:37,  2.68it/s]Total Steps: 68, Resolution Steps: 67, Compliance loss 729.945740, Training loss 1195.282959, Volume 0.5667180
+Training:   1%|▏         | 68/5000 [00:29<31:05,  2.64it/s]Total Steps: 69, Resolution Steps: 68, Compliance loss 730.414795, Training loss 1195.404419, Volume 0.5665480
+Training:   1%|▏         | 69/5000 [00:29<30:59,  2.65it/s]Total Steps: 70, Resolution Steps: 69, Compliance loss 730.887451, Training loss 1195.526123, Volume 0.5663764
+Training:   1%|▏         | 70/5000 [00:29<30:48,  2.67it/s]Total Steps: 71, Resolution Steps: 70, Compliance loss 731.365906, Training loss 1195.648193, Volume 0.5662021
+Training:   1%|▏         | 71/5000 [00:30<30:45,  2.67it/s]Total Steps: 72, Resolution Steps: 71, Compliance loss 731.848877, Training loss 1195.770630, Volume 0.5660257
+Training:   1%|▏         | 72/5000 [00:30<30:51,  2.66it/s]Total Steps: 73, Resolution Steps: 72, Compliance loss 732.336060, Training loss 1195.892944, Volume 0.5658472
+Training:   1%|▏         | 73/5000 [00:31<31:13,  2.63it/s]Total Steps: 74, Resolution Steps: 73, Compliance loss 732.826782, Training loss 1196.015381, Volume 0.5656669
+Training:   1%|▏         | 74/5000 [00:31<31:27,  2.61it/s]Total Steps: 75, Resolution Steps: 74, Compliance loss 733.323730, Training loss 1196.138550, Volume 0.5654839
+Training:   2%|▏         | 75/5000 [00:31<31:16,  2.63it/s]Total Steps: 76, Resolution Steps: 75, Compliance loss 733.824951, Training loss 1196.261353, Volume 0.5652986
+Training:   2%|▏         | 76/5000 [00:32<31:03,  2.64it/s]Total Steps: 77, Resolution Steps: 76, Compliance loss 734.330872, Training loss 1196.384644, Volume 0.5651111
+Training:   2%|▏         | 77/5000 [00:32<30:45,  2.67it/s]Total Steps: 78, Resolution Steps: 77, Compliance loss 734.840393, Training loss 1196.507568, Volume 0.5649217
+Training:   2%|▏         | 78/5000 [00:32<30:44,  2.67it/s]Total Steps: 79, Resolution Steps: 78, Compliance loss 735.356995, Training loss 1196.631348, Volume 0.5647292
+Training:   2%|▏         | 79/5000 [00:33<30:34,  2.68it/s]Total Steps: 80, Resolution Steps: 79, Compliance loss 735.875671, Training loss 1196.754395, Volume 0.5645351
+Training:   2%|▏         | 80/5000 [00:33<30:27,  2.69it/s]Total Steps: 81, Resolution Steps: 80, Compliance loss 736.398376, Training loss 1196.877075, Volume 0.5643390
+Training:   2%|▏         | 81/5000 [00:34<31:11,  2.63it/s]Total Steps: 82, Resolution Steps: 81, Compliance loss 736.928162, Training loss 1197.000732, Volume 0.5641398
+Training:   2%|▏         | 82/5000 [00:34<31:01,  2.64it/s]Total Steps: 83, Resolution Steps: 82, Compliance loss 737.462830, Training loss 1197.124268, Volume 0.5639381
+Training:   2%|▏         | 83/5000 [00:34<31:32,  2.60it/s]Total Steps: 84, Resolution Steps: 83, Compliance loss 737.999146, Training loss 1197.246826, Volume 0.5637351
+Training:   2%|▏         | 84/5000 [00:35<31:16,  2.62it/s]Total Steps: 85, Resolution Steps: 84, Compliance loss 738.541260, Training loss 1197.369629, Volume 0.5635292
+Training:   2%|▏         | 85/5000 [00:35<31:06,  2.63it/s]Total Steps: 86, Resolution Steps: 85, Compliance loss 739.090393, Training loss 1197.493530, Volume 0.5633204
+Training:   2%|▏         | 86/5000 [00:36<31:33,  2.59it/s]Total Steps: 87, Resolution Steps: 86, Compliance loss 739.643555, Training loss 1197.616943, Volume 0.5631093
+Training:   2%|▏         | 87/5000 [00:36<31:11,  2.63it/s]Total Steps: 88, Resolution Steps: 87, Compliance loss 740.197205, Training loss 1197.738770, Volume 0.5628971
+Training:   2%|▏         | 88/5000 [00:36<30:48,  2.66it/s]Total Steps: 89, Resolution Steps: 88, Compliance loss 740.759888, Training loss 1197.862183, Volume 0.5626813
+Training:   2%|▏         | 89/5000 [00:37<30:38,  2.67it/s]Total Steps: 90, Resolution Steps: 89, Compliance loss 741.328674, Training loss 1197.986084, Volume 0.5624625
+Training:   2%|▏         | 90/5000 [00:37<30:42,  2.66it/s]Total Steps: 91, Resolution Steps: 90, Compliance loss 741.898804, Training loss 1198.108398, Volume 0.5622423
+Training:   2%|▏         | 91/5000 [00:37<31:12,  2.62it/s]Total Steps: 92, Resolution Steps: 91, Compliance loss 742.474304, Training loss 1198.230835, Volume 0.5620194
+Training:   2%|▏         | 92/5000 [00:38<31:26,  2.60it/s]Total Steps: 93, Resolution Steps: 92, Compliance loss 743.056763, Training loss 1198.353394, Volume 0.5617931
+Training:   2%|▏         | 93/5000 [00:38<31:18,  2.61it/s]Total Steps: 94, Resolution Steps: 93, Compliance loss 743.642151, Training loss 1198.475464, Volume 0.5615651
+Training:   2%|▏         | 94/5000 [00:39<31:09,  2.62it/s]Total Steps: 95, Resolution Steps: 94, Compliance loss 744.231079, Training loss 1198.597290, Volume 0.5613351
+Training:   2%|▏         | 95/5000 [00:39<31:04,  2.63it/s]Total Steps: 96, Resolution Steps: 95, Compliance loss 744.826721, Training loss 1198.718872, Volume 0.5611016
+Training:   2%|▏         | 96/5000 [00:39<30:48,  2.65it/s]Total Steps: 97, Resolution Steps: 96, Compliance loss 745.427917, Training loss 1198.840820, Volume 0.5608655
+Training:   2%|▏         | 97/5000 [00:40<31:00,  2.63it/s]Total Steps: 98, Resolution Steps: 97, Compliance loss 746.031982, Training loss 1198.961792, Volume 0.5606274
+Training:   2%|▏         | 98/5000 [00:40<31:27,  2.60it/s]Total Steps: 99, Resolution Steps: 98, Compliance loss 746.642517, Training loss 1199.083374, Volume 0.5603864
+Training:   2%|▏         | 99/5000 [00:40<31:51,  2.56it/s]Total Steps: 100, Resolution Steps: 99, Compliance loss 747.258240, Training loss 1199.204468, Volume 0.5601424
+Training:   2%|▏         | 100/5000 [00:41<32:24,  2.52it/s]Total Steps: 101, Resolution Steps: 100, Compliance loss 747.877319, Training loss 1199.324951, Volume 0.5598965
+Training:   2%|▏         | 101/5000 [00:41<32:52,  2.48it/s]Total Steps: 102, Resolution Steps: 101, Compliance loss 748.501831, Training loss 1199.445312, Volume 0.5596477
+Training:   2%|▏         | 102/5000 [00:42<32:44,  2.49it/s]Total Steps: 103, Resolution Steps: 102, Compliance loss 749.131470, Training loss 1199.564941, Volume 0.5593959
+Training:   2%|▏         | 103/5000 [00:42<32:54,  2.48it/s]Total Steps: 104, Resolution Steps: 103, Compliance loss 749.765747, Training loss 1199.684448, Volume 0.5591417
+Training:   2%|▏         | 104/5000 [00:43<34:56,  2.33it/s]Total Steps: 105, Resolution Steps: 104, Compliance loss 750.406250, Training loss 1199.803711, Volume 0.5588842
+Training:   2%|▏         | 105/5000 [00:43<34:02,  2.40it/s]Total Steps: 106, Resolution Steps: 105, Compliance loss 751.049072, Training loss 1199.921509, Volume 0.5586247
+Training:   2%|▏         | 106/5000 [00:43<33:30,  2.43it/s]Total Steps: 107, Resolution Steps: 106, Compliance loss 751.696655, Training loss 1200.038330, Volume 0.5583624
+Training:   2%|▏         | 107/5000 [00:44<33:15,  2.45it/s]Total Steps: 108, Resolution Steps: 107, Compliance loss 752.349426, Training loss 1200.155151, Volume 0.5580974
+Training:   2%|▏         | 108/5000 [00:44<33:06,  2.46it/s]Total Steps: 109, Resolution Steps: 108, Compliance loss 753.005371, Training loss 1200.270630, Volume 0.5578300
+Training:   2%|▏         | 109/5000 [00:47<1:42:58,  1.26s/it]Total Steps: 110, Resolution Steps: 109, Compliance loss 753.668213, Training loss 1200.385986, Volume 0.5575591
+Training:   2%|▏         | 110/5000 [00:48<1:21:59,  1.01s/it]Total Steps: 111, Resolution Steps: 110, Compliance loss 754.336609, Training loss 1200.501221, Volume 0.5572852
+Training:   2%|▏         | 111/5000 [00:48<1:07:05,  1.21it/s]Total Steps: 112, Resolution Steps: 111, Compliance loss 755.008911, Training loss 1200.615234, Volume 0.5570087
+Training:   2%|▏         | 112/5000 [00:49<56:34,  1.44it/s]  Total Steps: 113, Resolution Steps: 112, Compliance loss 755.685730, Training loss 1200.728516, Volume 0.5567296
+Training:   2%|▏         | 113/5000 [00:49<49:11,  1.66it/s]Total Steps: 114, Resolution Steps: 113, Compliance loss 756.369629, Training loss 1200.842651, Volume 0.5564471
+Training:   2%|▏         | 114/5000 [00:49<44:09,  1.84it/s]Total Steps: 115, Resolution Steps: 114, Compliance loss 757.056396, Training loss 1200.954834, Volume 0.5561623
+Training:   2%|▏         | 115/5000 [00:50<40:46,  2.00it/s]Total Steps: 116, Resolution Steps: 115, Compliance loss 757.746704, Training loss 1201.065918, Volume 0.5558750
+Training:   2%|▏         | 116/5000 [00:50<38:10,  2.13it/s]Total Steps: 117, Resolution Steps: 116, Compliance loss 758.442261, Training loss 1201.176147, Volume 0.5555845
+Training:   2%|▏         | 117/5000 [00:51<36:11,  2.25it/s]Total Steps: 118, Resolution Steps: 117, Compliance loss 759.145874, Training loss 1201.286865, Volume 0.5552902
+Training:   2%|▏         | 118/5000 [00:51<35:06,  2.32it/s]Total Steps: 119, Resolution Steps: 118, Compliance loss 759.849548, Training loss 1201.394775, Volume 0.5549944
+Training:   2%|▏         | 119/5000 [00:51<34:14,  2.38it/s]Total Steps: 120, Resolution Steps: 119, Compliance loss 760.561707, Training loss 1201.503052, Volume 0.5546944
+Training:   2%|▏         | 120/5000 [00:52<33:40,  2.42it/s]Total Steps: 121, Resolution Steps: 120, Compliance loss 761.279114, Training loss 1201.611084, Volume 0.5543916
+Training:   2%|▏         | 121/5000 [00:52<33:20,  2.44it/s]Total Steps: 122, Resolution Steps: 121, Compliance loss 761.998779, Training loss 1201.716309, Volume 0.5540861
+Training:   2%|▏         | 122/5000 [00:53<34:09,  2.38it/s]Total Steps: 123, Resolution Steps: 122, Compliance loss 762.722717, Training loss 1201.821045, Volume 0.5537781
+Training:   2%|▏         | 123/5000 [00:53<34:46,  2.34it/s]Total Steps: 124, Resolution Steps: 123, Compliance loss 763.454529, Training loss 1201.926514, Volume 0.5534664
+Training:   2%|▏         | 124/5000 [00:54<34:29,  2.36it/s]Total Steps: 125, Resolution Steps: 124, Compliance loss 764.192078, Training loss 1202.031006, Volume 0.5531513
+Training:   2%|▎         | 125/5000 [00:54<34:37,  2.35it/s]Total Steps: 126, Resolution Steps: 125, Compliance loss 764.931274, Training loss 1202.132935, Volume 0.5528340
+Training:   3%|▎         | 126/5000 [00:54<34:30,  2.35it/s]Total Steps: 127, Resolution Steps: 126, Compliance loss 765.678589, Training loss 1202.235352, Volume 0.5525127
+Training:   3%|▎         | 127/5000 [00:55<34:09,  2.38it/s]Total Steps: 128, Resolution Steps: 127, Compliance loss 766.432312, Training loss 1202.337646, Volume 0.5521880
+Training:   3%|▎         | 128/5000 [00:55<33:26,  2.43it/s]Total Steps: 129, Resolution Steps: 128, Compliance loss 767.185730, Training loss 1202.437012, Volume 0.5518619
+Training:   3%|▎         | 129/5000 [00:56<32:46,  2.48it/s]Total Steps: 130, Resolution Steps: 129, Compliance loss 767.947449, Training loss 1202.536499, Volume 0.5515315
+Training:   3%|▎         | 130/5000 [00:56<32:53,  2.47it/s]Total Steps: 131, Resolution Steps: 130, Compliance loss 768.714966, Training loss 1202.635376, Volume 0.5511978
+Training:   3%|▎         | 131/5000 [00:56<33:47,  2.40it/s]Total Steps: 132, Resolution Steps: 131, Compliance loss 769.486633, Training loss 1202.732666, Volume 0.5508611
+Training:   3%|▎         | 132/5000 [00:57<33:43,  2.41it/s]Total Steps: 133, Resolution Steps: 132, Compliance loss 770.262878, Training loss 1202.828979, Volume 0.5505214
+Training:   3%|▎         | 133/5000 [00:57<33:20,  2.43it/s]Total Steps: 134, Resolution Steps: 133, Compliance loss 771.046143, Training loss 1202.924683, Volume 0.5501778
+Training:   3%|▎         | 134/5000 [00:58<32:48,  2.47it/s]Total Steps: 135, Resolution Steps: 134, Compliance loss 771.834595, Training loss 1203.019287, Volume 0.5498309
+Training:   3%|▎         | 135/5000 [00:58<32:38,  2.48it/s]Total Steps: 136, Resolution Steps: 135, Compliance loss 772.624695, Training loss 1203.111572, Volume 0.5494817
+Training:   3%|▎         | 136/5000 [00:58<32:30,  2.49it/s]Total Steps: 137, Resolution Steps: 136, Compliance loss 773.421753, Training loss 1203.203369, Volume 0.5491288
+Training:   3%|▎         | 137/5000 [00:59<32:19,  2.51it/s]Total Steps: 138, Resolution Steps: 137, Compliance loss 774.225037, Training loss 1203.294800, Volume 0.5487724
+Training:   3%|▎         | 138/5000 [00:59<32:11,  2.52it/s]Total Steps: 139, Resolution Steps: 138, Compliance loss 775.032715, Training loss 1203.384155, Volume 0.5484126
+Training:   3%|▎         | 139/5000 [01:00<31:57,  2.54it/s]Total Steps: 140, Resolution Steps: 139, Compliance loss 775.845703, Training loss 1203.472900, Volume 0.5480496
+Training:   3%|▎         | 140/5000 [01:00<32:16,  2.51it/s]Total Steps: 141, Resolution Steps: 140, Compliance loss 776.663696, Training loss 1203.559814, Volume 0.5476830
+Training:   3%|▎         | 141/5000 [01:00<31:44,  2.55it/s]Total Steps: 142, Resolution Steps: 141, Compliance loss 777.487427, Training loss 1203.645996, Volume 0.5473130
+Training:   3%|▎         | 142/5000 [01:01<31:33,  2.56it/s]Total Steps: 143, Resolution Steps: 142, Compliance loss 778.313416, Training loss 1203.730347, Volume 0.5469407
+Training:   3%|▎         | 143/5000 [01:01<31:27,  2.57it/s]Total Steps: 144, Resolution Steps: 143, Compliance loss 779.147827, Training loss 1203.814453, Volume 0.5465640
+Training:   3%|▎         | 144/5000 [01:02<31:32,  2.57it/s]Total Steps: 145, Resolution Steps: 144, Compliance loss 779.985718, Training loss 1203.896118, Volume 0.5461841
+Training:   3%|▎         | 145/5000 [01:02<31:29,  2.57it/s]Total Steps: 146, Resolution Steps: 145, Compliance loss 780.825256, Training loss 1203.974976, Volume 0.5458017
+Training:   3%|▎         | 146/5000 [01:02<31:33,  2.56it/s]Total Steps: 147, Resolution Steps: 146, Compliance loss 781.677429, Training loss 1204.055664, Volume 0.5454137
+Training:   3%|▎         | 147/5000 [01:03<32:03,  2.52it/s]Total Steps: 148, Resolution Steps: 147, Compliance loss 782.528870, Training loss 1204.132568, Volume 0.5450239
+Training:   3%|▎         | 148/5000 [01:03<32:01,  2.53it/s]Total Steps: 149, Resolution Steps: 148, Compliance loss 783.385925, Training loss 1204.207764, Volume 0.5446303
+Training:   3%|▎         | 149/5000 [01:04<31:43,  2.55it/s]Total Steps: 150, Resolution Steps: 149, Compliance loss 784.248962, Training loss 1204.282471, Volume 0.5442332
+Training:   3%|▎         | 150/5000 [01:04<31:46,  2.54it/s]Total Steps: 151, Resolution Steps: 150, Compliance loss 785.119019, Training loss 1204.356201, Volume 0.5438319
+Training:   3%|▎         | 151/5000 [01:04<31:40,  2.55it/s]Total Steps: 152, Resolution Steps: 151, Compliance loss 785.989258, Training loss 1204.426270, Volume 0.5434284
+Training:   3%|▎         | 152/5000 [01:05<31:38,  2.55it/s]Total Steps: 153, Resolution Steps: 152, Compliance loss 786.869202, Training loss 1204.496704, Volume 0.5430200
+Training:   3%|▎         | 153/5000 [01:05<32:15,  2.50it/s]Total Steps: 154, Resolution Steps: 153, Compliance loss 787.756775, Training loss 1204.566895, Volume 0.5426074
+Training:   3%|▎         | 154/5000 [01:05<31:56,  2.53it/s]Total Steps: 155, Resolution Steps: 154, Compliance loss 788.642212, Training loss 1204.632568, Volume 0.5421934
+Training:   3%|▎         | 155/5000 [01:06<31:48,  2.54it/s]Total Steps: 156, Resolution Steps: 155, Compliance loss 789.533264, Training loss 1204.696899, Volume 0.5417756
+Training:   3%|▎         | 156/5000 [01:06<31:39,  2.55it/s]Total Steps: 157, Resolution Steps: 156, Compliance loss 790.432190, Training loss 1204.760010, Volume 0.5413529
+Training:   3%|▎         | 157/5000 [01:07<31:32,  2.56it/s]Total Steps: 158, Resolution Steps: 157, Compliance loss 791.337158, Training loss 1204.823242, Volume 0.5409271
+Training:   3%|▎         | 158/5000 [01:07<31:21,  2.57it/s]Total Steps: 159, Resolution Steps: 158, Compliance loss 792.246521, Training loss 1204.883301, Volume 0.5404972
+Training:   3%|▎         | 159/5000 [01:07<31:08,  2.59it/s]Total Steps: 160, Resolution Steps: 159, Compliance loss 793.160706, Training loss 1204.941895, Volume 0.5400639
+Training:   3%|▎         | 160/5000 [01:08<31:03,  2.60it/s]Total Steps: 161, Resolution Steps: 160, Compliance loss 794.078857, Training loss 1204.998291, Volume 0.5396271
+Training:   3%|▎         | 161/5000 [01:08<31:47,  2.54it/s]Total Steps: 162, Resolution Steps: 161, Compliance loss 795.002136, Training loss 1205.052979, Volume 0.5391867
+Training:   3%|▎         | 162/5000 [01:09<31:29,  2.56it/s]Total Steps: 163, Resolution Steps: 162, Compliance loss 795.929382, Training loss 1205.105591, Volume 0.5387430
+Training:   3%|▎         | 163/5000 [01:09<31:12,  2.58it/s]Total Steps: 164, Resolution Steps: 163, Compliance loss 796.864136, Training loss 1205.157715, Volume 0.5382949
+Training:   3%|▎         | 164/5000 [01:09<31:08,  2.59it/s]Total Steps: 165, Resolution Steps: 164, Compliance loss 797.804016, Training loss 1205.208008, Volume 0.5378430
+Training:   3%|▎         | 165/5000 [01:10<31:25,  2.56it/s]Total Steps: 166, Resolution Steps: 165, Compliance loss 798.750793, Training loss 1205.256348, Volume 0.5373864
+Training:   3%|▎         | 166/5000 [01:10<31:56,  2.52it/s]Total Steps: 167, Resolution Steps: 166, Compliance loss 799.696777, Training loss 1205.301147, Volume 0.5369281
+Training:   3%|▎         | 167/5000 [01:11<31:53,  2.53it/s]Total Steps: 168, Resolution Steps: 167, Compliance loss 800.652222, Training loss 1205.346191, Volume 0.5364648
+Training:   3%|▎         | 168/5000 [01:11<31:36,  2.55it/s]Total Steps: 169, Resolution Steps: 168, Compliance loss 801.610107, Training loss 1205.387329, Volume 0.5359980
+Training:   3%|▎         | 169/5000 [01:11<31:30,  2.56it/s]Total Steps: 170, Resolution Steps: 169, Compliance loss 802.571106, Training loss 1205.427490, Volume 0.5355288
+Training:   3%|▎         | 170/5000 [01:12<31:26,  2.56it/s]Total Steps: 171, Resolution Steps: 170, Compliance loss 803.542480, Training loss 1205.466797, Volume 0.5350537
+Training:   3%|▎         | 171/5000 [01:12<31:32,  2.55it/s]Command terminated by signal 15
+	Command being timed: "/tmp/ndr-paper-cuda/bin/python -u training/train_xdg.py --jid mbb-600x200-s6 --prob problems/2d/mbb_beam.json --grid [600,200] --v0 .3 --device cuda --sigma 6 --cs 1 --mgl 0 --iter 5000 --nn 256 --es 1024 --nl 4 --lr 1e-5 --volume-cap 1500"
+	User time (seconds): 77.70
+	System time (seconds): 3.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:20.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4648420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23
+	Minor (reclaiming a frame) page faults: 1016665
+	Voluntary context switches: 5009
+	Involuntary context switches: 463
+	Swaps: 0
+	File system inputs: 11808
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

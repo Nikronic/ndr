@@ -1,0 +1,64 @@
+Command /tmp/ndr-paper-cpu/bin/python training/train_voxelfem.py --jid smoke-mbb-oc --prob problems/2d/mbb_beam.json --grid \[24\,8\] --v0 .3 --optim OC --mgl 0 --iter 10
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-mbb-oc
+adaptive filtering configs: [1, 1, 1, 1]
+image path: /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/gt/smoke-mbb-oc/
+VoxelFEM problem configs: {'problem_name': 'MbbBeamS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/2d/mbb_beam.bc', 'orderFEM': [1, 1], 'domainCorners': [[0, 0], [3, 1]], 'gridDimensions': [24, 8], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.3], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Multigrid levels: 0
+Total Steps: 0, Runtime: 3957.9, Compliance loss 5168.482853
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter0.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 1446.67	-7.1339e-07	4796.5
+Total Steps: 1, Runtime: 0.0, Compliance loss 2893.332753
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter1.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 1138.47	1.07256e-08	3678.07
+Total Steps: 2, Runtime: 0.0, Compliance loss 2276.930490
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter2.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 1085.57	7.39145e-07	3110.26
+Total Steps: 3, Runtime: 0.0, Compliance loss 2171.146242
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter3.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 1033.46	2.78435e-07	2919.64
+Total Steps: 4, Runtime: 0.0, Compliance loss 2066.926184
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter4.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 1020.75	7.25513e-07	2771.77
+Total Steps: 5, Runtime: 0.0, Compliance loss 2041.493421
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter5.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 974.555	7.20927e-07	2707.78
+Total Steps: 6, Runtime: 0.0, Compliance loss 1949.110067
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter6.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 959.015	7.17831e-07	2565.72
+Total Steps: 7, Runtime: 0.0, Compliance loss 1918.030775
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter7.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 917.351	4.74653e-07	2561.73
+Total Steps: 8, Runtime: 0.0, Compliance loss 1834.701554
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter8.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 905.302	2.20544e-07	2440.56
+Total Steps: 9, Runtime: 0.0, Compliance loss 1810.603968
+smoke-mbb-oc_voxelfem_optim-OC_24x8_10_MbbBeamS88_Vol0.3_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/.
+objective, constraint, lambda estimate: 873.078	3.04801e-08	2448.41
+Compliance loss of binary densities for "(192,)": 356467.4843400921, b-vol=0.0937500
+Final step, Compliance loss 1746.155942, Binary Compliance loss 356467.484340, Volume 0.3000000
+
+Overall runtime: 0.01722909099999015
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u training/train_voxelfem.py --jid smoke-mbb-oc --prob problems/2d/mbb_beam.json --grid [24,8] --v0 .3 --optim OC --mgl 0 --iter 10"
+	User time (seconds): 0.78
+	System time (seconds): 0.09
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 226556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 38985
+	Voluntary context switches: 66
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

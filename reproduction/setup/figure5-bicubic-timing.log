@@ -1,0 +1,60 @@
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-r5ohugk4 because the default path (/home/doostim1/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+mbb-90x30-s2 -> 900x300 (bicubic) starting OC
+objective, constraint, lambda estimate: 156.994	-1.42838e-07	118.859
+objective, constraint, lambda estimate: 153.951	3.77583e-07	112.801
+objective, constraint, lambda estimate: 152.76	1.51285e-07	103.273
+objective, constraint, lambda estimate: 152.145	-6.53344e-07	105.524
+objective, constraint, lambda estimate: 151.865	7.826e-07	105.113
+objective, constraint, lambda estimate: 151.688	-7.77752e-07	104.882
+objective, constraint, lambda estimate: 151.517	8.15677e-07	106.947
+objective, constraint, lambda estimate: 151.333	3.45592e-07	109.245
+objective, constraint, lambda estimate: 151.192	4.16144e-07	108.138
+objective, constraint, lambda estimate: 151.112	8.32351e-08	104.271
+mbb-90x30-s2 -> 900x300 voxel J reduction 24.93759 after 10 OC steps
+mbb-90x30-s2 -> 300x100 (bicubic) starting OC
+objective, constraint, lambda estimate: 160.841	6.45446e-07	148.539
+objective, constraint, lambda estimate: 158.988	-9.96866e-08	145.689
+objective, constraint, lambda estimate: 158.066	4.1846e-07	136.535
+objective, constraint, lambda estimate: 157.45	-7.12107e-07	135.676
+objective, constraint, lambda estimate: 157.104	-7.63655e-07	133.705
+objective, constraint, lambda estimate: 156.786	3.11838e-07	134.947
+objective, constraint, lambda estimate: 156.503	-5.38052e-08	135.803
+objective, constraint, lambda estimate: 156.275	3.2425e-07	135.24
+objective, constraint, lambda estimate: 156.105	-2.80173e-07	135.066
+objective, constraint, lambda estimate: 155.985	-4.82829e-07	135.42
+mbb-90x30-s2 -> 300x100 voxel J reduction 18.89618 after 10 OC steps
+mbb-90x30-s2 -> 90x30 (bicubic) starting OC
+objective, constraint, lambda estimate: 190.999	-5.14186e-07	205.297
+objective, constraint, lambda estimate: 190.759	-4.1528e-07	191.286
+objective, constraint, lambda estimate: 190.588	-4.48722e-08	189.499
+objective, constraint, lambda estimate: 190.445	6.3491e-07	190.182
+objective, constraint, lambda estimate: 190.314	-2.08372e-07	192.04
+objective, constraint, lambda estimate: 190.197	8.1179e-07	194.478
+objective, constraint, lambda estimate: 190.092	6.88702e-07	197.006
+objective, constraint, lambda estimate: 190	4.42455e-07	198.894
+objective, constraint, lambda estimate: 189.921	-9.28829e-07	200.897
+objective, constraint, lambda estimate: 189.855	-7.0828e-08	202.528
+mbb-90x30-s2 -> 90x30 voxel J reduction 4.71528 after 10 OC steps
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u reproduction/upsample.py --method bicubic --scales 2 --heights 300 100 30 --max-steps 10 --workers 1 --output /tmp/ndr-bicubic-timing-paper-grids.csv"
+	User time (seconds): 21.15
+	System time (seconds): 2.67
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1173900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 59
+	Minor (reclaiming a frame) page faults: 1124537
+	Voluntary context switches: 1834
+	Involuntary context switches: 98
+	Swaps: 0
+	File system inputs: 402680
+	File system outputs: 5672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

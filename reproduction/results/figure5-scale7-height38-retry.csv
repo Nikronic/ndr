@@ -1,0 +1,2 @@
+source_run,sigma,nx,ny,sampled_compliance,filtered_start_compliance,final_oc_compliance,compliance_reduction,filtered_compliance_reduction,sampled_volume,final_volume,oc_steps,mean_squared_change,converged
+mbb-90x30-s7,7,114,38,403.0988460559014,643.5537338001856,397.19949897761654,5.899347078284848,246.35423482256903,0.28603337179138005,0.30000022327202924,12000,7.472999524728419e-05,False

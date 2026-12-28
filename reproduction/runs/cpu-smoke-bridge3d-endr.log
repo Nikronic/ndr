@@ -1,0 +1,77 @@
+Command /tmp/ndr-paper-cpu/bin/python training/train_xdg.py --jid cpu-smoke-bridge3d-endr --device cpu --grid \[32\,16\,8\] --prob problems/3d/bridge.json --v0 .4 --mgl 3 --iter 10 --nn 32 --es 64 --cs 1 --sigma 1
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: cpu-smoke-bridge3d-endr
+epoch mode: constant, adaptive filtering configs: {'projection_filter': False, 'beta_init': 1, 'beta_interval': 0.1, 'beta_scaler': -1, 'smoothing_filter': False, 'radius_init': 1, 'radius_interval': 0.1, 'radius_scaler': -1, 'gaussian_filter': False, 'sigma_init': 1, 'sigma_interval': 0.1, 'sigma_scaler': -1} 
+Volume constraint satisfier: maxed_barrier (hard: False)
+scale: [1.0], fourier embedding size: 64
+Multigrid solver coarse levels: 3
+image path: /home/doostim1/ndr/reproduction/artifacts/images/ff/cpu-smoke-bridge3d-endr/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/ff/cpu-smoke-bridge3d-endr/
+VoxelFEM problem configs: {'problem_name': 'bridgeS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/3d/bridge.bc', 'orderFEM': [1, 1, 1], 'domainCorners': [[0, 0, 0], [4, 2, 1]], 'gridDimensions': [32, 16, 8], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.4], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Domain: [[0. 1.]
+ [0. 1.]
+ [0. 1.]]
+Homogenization has been applied on model with constant value: 0.4000000059604645
+Deep learning model config: MLP(
+  (net): Sequential(
+    (0): Linear(in_features=128, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=32, out_features=32, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=32, out_features=32, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=32, out_features=1, bias=True)
+    (7): Sigmoid()
+  )
+)
+DL optim: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    eps: 1e-08
+    lr: 0.0003
+    weight_decay: 0.0
+), LR scheduler: None
+L2 Regularization: 0.0
+New resolution within multires loop: (32, 16, 8)
+Adaptive filtering has been reset to their defaults. 
+Training:   0%|          | 0/10 [00:00<?, ?it/s]Total Steps: 1, Resolution Steps: 0, Compliance loss 19.291843, Training loss 38.583687, Volume 0.5986373
+Total Steps: 2, Resolution Steps: 1, Compliance loss 19.328743, Training loss 38.657486, Volume 0.5982633
+Total Steps: 3, Resolution Steps: 2, Compliance loss 19.366493, Training loss 38.732986, Volume 0.5978801
+Total Steps: 4, Resolution Steps: 3, Compliance loss 19.405396, Training loss 38.810791, Volume 0.5974850
+Training:  40%|████      | 4/10 [00:00<00:00, 33.84it/s]Total Steps: 5, Resolution Steps: 4, Compliance loss 19.445551, Training loss 38.891102, Volume 0.5970769
+Total Steps: 6, Resolution Steps: 5, Compliance loss 19.487043, Training loss 38.974087, Volume 0.5966549
+Total Steps: 7, Resolution Steps: 6, Compliance loss 19.529963, Training loss 39.059925, Volume 0.5962180
+Total Steps: 8, Resolution Steps: 7, Compliance loss 19.574398, Training loss 39.148796, Volume 0.5957657
+Total Steps: 9, Resolution Steps: 8, Compliance loss 19.620440, Training loss 39.240879, Volume 0.5952967
+Training:  90%|█████████ | 9/10 [00:00<00:00, 35.85it/s]Total Steps: 10, Resolution Steps: 9, Compliance loss 19.668184, Training loss 39.336369, Volume 0.5948104
+Checkpoint saved at step 9.
+cpu-smoke-bridge3d-endr_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/cpu-smoke-bridge3d-endr/.
+Training: 100%|██████████| 10/10 [00:00<00:00, 37.01it/s]
+Compliance loss of binary densities for "torch.Size([1, 32, 16, 8, 1])": 4.140240669250488, b-vol=1.0000000
+Overall runtime: 0.5752541709998695
+Compliance loss of binary densities for "torch.Size([1, 32, 16, 8, 1])": 4.1402435302734375, b-vol=1.0000000
+Final step, Compliance loss 19.717758, Binary Compliance loss 4.140244, Volume 0.5943056
+cpu-smoke-bridge3d-endr_FF(HCFalse_test)_s[1.0]_32x16x8_10bridgeS88_Vol[0.4].vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/ff/cpu-smoke-bridge3d-endr/.
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u training/train_xdg.py --jid cpu-smoke-bridge3d-endr --device cpu --grid [32,16,8] --prob problems/3d/bridge.json --v0 .4 --mgl 3 --iter 10 --nn 32 --es 64 --cs 1 --sigma 1"
+	User time (seconds): 2.66
+	System time (seconds): 0.20
+	Percent of CPU this job got: 134%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 273008
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 42322
+	Voluntary context switches: 145
+	Involuntary context switches: 11
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1848
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,37 @@
+Command /tmp/ndr-paper-cpu/bin/python training/train_voxelfem.py --jid smoke-mbb-oc --prob problems/2d/mbb_beam.json --grid \[24\,8\] --v0 .3 --optim OC --mgl 0 --iter 10
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-mbb-oc
+adaptive filtering configs: [1, 1, 1, 1]
+image path: /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-mbb-oc/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/gt/smoke-mbb-oc/
+VoxelFEM problem configs: {'problem_name': 'MbbBeamS88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/2d/mbb_beam.bc', 'orderFEM': [1, 1], 'domainCorners': [[0, 0], [3, 1]], 'gridDimensions': [24, 8], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.3], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Multigrid levels: 0
+Traceback (most recent call last):
+  File "training/train_voxelfem.py", line 113, in <module>
+    log_image_path=log_image_path, log_densities_path=log_densities_path)
+  File "training/../fem.py", line 39, in ground_truth_topopt
+    filters[0].radius = filter_radius
+RuntimeError: Filter grid dimensions not set. Initialize a TopologyOpimizationProblem object with this filter before using it.
+Command exited with non-zero status 1
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u training/train_voxelfem.py --jid smoke-mbb-oc --prob problems/2d/mbb_beam.json --grid [24,8] --v0 .3 --optim OC --mgl 0 --iter 10"
+	User time (seconds): 0.60
+	System time (seconds): 0.12
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 225208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 40012
+	Voluntary context switches: 53
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

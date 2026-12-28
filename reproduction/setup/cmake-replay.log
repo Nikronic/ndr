@@ -1,0 +1,10 @@
+-- GCC >= 4.9 detected, enabling colored diagnostics
+-- Hiding warnings for target tbb_tbb
+-- Google's ceres-solver not found; MaterialOptimization_cli won't be built
+-- pybind11 v2.6.1 
+-- Found PythonInterp: /tmp/ndr-uv-python/cpython-3.7.9-linux-x86_64-gnu/bin/python3.7m (found version "3.7.9") 
+-- Found PythonLibs: /tmp/ndr-py37/lib/libpython3.7m.so
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/doostim1/ndr/VoxelFEM/build-reproduction
+ninja: no work to do.

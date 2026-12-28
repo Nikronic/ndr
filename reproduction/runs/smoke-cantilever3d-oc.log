@@ -1,0 +1,64 @@
+Command /tmp/ndr-paper-cpu/bin/python training/train_voxelfem.py --jid smoke-cantilever3d-oc --prob problems/3d/cantilever_flexion.json --grid \[16\,8\,8\] --v0 .5 --optim OC --mgl 3 --iter 10
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 MESHFEM_NUM_THREADS=2
+Experiment ID: smoke-cantilever3d-oc
+adaptive filtering configs: [1, 1, 1, 1]
+image path: /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/, loss path: /home/doostim1/ndr/reproduction/artifacts/loss/gt/smoke-cantilever3d-oc/
+VoxelFEM problem configs: {'problem_name': 'cantilever_flexion_ES88', 'MATERIAL_PATH': 'VoxelFEM/examples/materials/B9Creator.material', 'BC_PATH': 'bcs/3d/cantilever_flexion.bc', 'orderFEM': [1, 1, 1], 'domainCorners': [[0, 0, 0], [2, 1, 1]], 'gridDimensions': [16, 8, 8], 'E0': 1, 'Emin': 0.0001, 'SIMPExponent': 3, 'maxVolume': [0.5], 'adaptive_filtering': [1, 1, 1, 1, 1, 1], 'seed': 88}
+Multigrid levels: 3
+Total Steps: 0, Runtime: 3961.6, Compliance loss 379.184975
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter0.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 115.439	2.91964e-07	323.641
+Total Steps: 1, Runtime: 0.0, Compliance loss 230.877962
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter1.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 88.1569	-7.33745e-08	294.007
+Total Steps: 2, Runtime: 0.0, Compliance loss 176.313843
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter2.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 75.7342	-3.65085e-07	235.469
+Total Steps: 3, Runtime: 0.0, Compliance loss 151.468307
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter3.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 68.3793	-5.99527e-07	199.104
+Total Steps: 4, Runtime: 0.0, Compliance loss 136.758557
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter4.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 62.1938	5.06782e-07	166.416
+Total Steps: 5, Runtime: 0.0, Compliance loss 124.387608
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter5.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 57.563	2.45303e-08	140.825
+Total Steps: 6, Runtime: 0.0, Compliance loss 115.126029
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter6.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 54.5278	8.14532e-07	114.389
+Total Steps: 7, Runtime: 0.0, Compliance loss 109.055622
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter7.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 52.4044	-1.86474e-07	98.3716
+Total Steps: 8, Runtime: 0.0, Compliance loss 104.808793
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter8.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 50.8111	2.89114e-07	87.8689
+Total Steps: 9, Runtime: 0.0, Compliance loss 101.622279
+smoke-cantilever3d-oc_voxelfem_optim-OC_16x8x8_10_cantilever_flexion_ES88_Vol0.5_iter9.vtr has been saved to /home/doostim1/ndr/reproduction/artifacts/images/gt/smoke-cantilever3d-oc/.
+objective, constraint, lambda estimate: 49.644	6.69071e-07	80.2325
+Compliance loss of binary densities for "(1024,)": 91.89786731001375, b-vol=0.5117188
+Final step, Compliance loss 99.287896, Binary Compliance loss 91.897867, Volume 0.4999997
+
+Overall runtime: 0.13077281899995796
+	Command being timed: "/tmp/ndr-paper-cpu/bin/python -u training/train_voxelfem.py --jid smoke-cantilever3d-oc --prob problems/3d/cantilever_flexion.json --grid [16,8,8] --v0 .5 --optim OC --mgl 3 --iter 10"
+	User time (seconds): 0.96
+	System time (seconds): 0.08
+	Percent of CPU this job got: 124%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 229020
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39647
+	Voluntary context switches: 82
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

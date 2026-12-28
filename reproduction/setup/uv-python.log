@@ -1,0 +1,10 @@
+WARN Retry attempt #0. Sleeping 761.024845ms before the next attempt
+WARN Retry attempt #1. Sleeping 1.45603453s before the next attempt
+WARN Retry attempt #2. Sleeping 3.684003829s before the next attempt
+error: Failed to install cpython-3.7.9-linux-x86_64-gnu
+  Caused by: Failed to download https://github.com/astral-sh/python-build-standalone/releases/download/20200822/cpython-3.7.9-x86_64-unknown-linux-gnu-pgo-20200823T0036.tar.zst
+  Caused by: Request failed after 3 retries
+  Caused by: error sending request for url (https://github.com/astral-sh/python-build-standalone/releases/download/20200822/cpython-3.7.9-x86_64-unknown-linux-gnu-pgo-20200823T0036.tar.zst)
+  Caused by: client error (Connect)
+  Caused by: dns error: failed to lookup address information: Temporary failure in name resolution
+  Caused by: failed to lookup address information: Temporary failure in name resolution

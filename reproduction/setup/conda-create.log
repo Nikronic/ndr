@@ -1,0 +1,292 @@
+warning  libmamba 'repo.anaconda.com', a commercial channel hosted by Anaconda.com, is used.
+    
+warning  libmamba Please make sure you understand Anaconda Terms of Services.
+    
+warning  libmamba See: https://legal.anaconda.com/policies/en/
+
+
+Transaction
+
+  Prefix: /tmp/ndr-py37
+
+  Updating specs:
+
+   - python=3.7.9
+   - cmake=3.18.2
+   - numpy=1.19.2
+   - scipy=1.2.1
+   - matplotlib=3.3.2
+   - pandas=1.1.3
+   - psutil=5.7.2
+   - boost=1.73.0
+   - suitesparse=4.5.6
+   - cyipopt=0.1.9
+   - tbb=2020.3
+   - pillow=8.0.1
+   - pip=20.3
+
+
+  Package                   Version  Build                 Channel          Size
+──────────────────────────────────────────────────────────────────────────────────
+  Install:
+──────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex               4.5  52_llvm               pkgs/main         7kB
+  + blas                      2.120  openblas              conda-forge      14kB
+  + blas-devel                3.9.0  20_linux64_openblas   conda-forge      14kB
+  + boost                    1.73.0  py37h06a4308_12       pkgs/main        17kB
+  + bzip2                     1.0.8  hda65f42_10           conda-forge     258kB
+  + c-ares                   1.34.9  h3bbf270_0            pkgs/main       215kB
+  + ca-certificates       2026.12.3  h59cdc77_0            pkgs/main       113kB
+  + certifi               2024.8.30  pyhd8ed1ab_0          conda-forge     164kB
+  + cmake                    3.18.2  h3f3948e_0            conda-forge      14MB
+  + cycler                   0.11.0  pyhd3eb1b0_0          pkgs/main        13kB
+  + cyipopt                   0.1.9  py37h03ebfcd_1003     conda-forge     120kB
+  + cyrus-sasl               2.1.28  h9c0eb46_1            pkgs/main       242kB
+  + dbus                     1.16.4  h5098361_0            pkgs/main       416kB
+  + expat                    2.11.0  hd2095e1_0            conda-forge     163kB
+  + fontconfig               2.14.2  h14ed4e7_0            conda-forge     272kB
+  + freetype                 2.14.1  hf5b9546_0            pkgs/main       649kB
+  + future                   0.18.3  py37h06a4308_0        pkgs/main       685kB
+  + glib                     2.69.1  h4ff587b_1            pkgs/main         2MB
+  + gst-plugins-base         1.14.1  h6a678d5_1            pkgs/main         2MB
+  + gstreamer                1.14.1  h5eee18b_1            pkgs/main         2MB
+  + icu                        58.2  hf484d3e_1000         conda-forge      24MB
+  + ipopt                    3.13.1  hc6cf775_0            conda-forge       2MB
+  + jpeg                         9f  he7e78df_1            pkgs/main       271kB
+  + kiwisolver                1.4.4  py37h6a678d5_0        pkgs/main        75kB
+  + krb5                     1.20.1  h568e23c_1            pkgs/main         1MB
+  + lcms2                      2.16  hb9589c4_0            pkgs/main       276kB
+  + ld_impl_linux-64         2.46.1  bootstrap_ha15bf96_3  conda-forge     745kB
+  + lerc                      4.3.0  he78707d_0            conda-forge     270kB
+  + libblas                   3.9.0  20_linux64_openblas   conda-forge      14kB
+  + libboost                 1.73.0  h28710b8_12           pkgs/main        14MB
+  + libcblas                  3.9.0  20_linux64_openblas   conda-forge      14kB
+  + libclang                 14.0.6  default_hc6dbbc7_2    pkgs/main       141kB
+  + libclang13               14.0.6  default_he11475f_2    pkgs/main        10MB
+  + libcups                   2.4.2  ha637b67_0            pkgs/main         5MB
+  + libcurl                   8.2.1  h91b91d3_0            pkgs/main       407kB
+  + libdeflate                 1.22  h5eee18b_0            pkgs/main        70kB
+  + libedit            3.1.20260512  pl5321h373387f_0      conda-forge     136kB
+  + libev                      4.33  h280c20c_3            conda-forge      43kB
+  + libexpat                 2.11.0  hd2095e1_0            conda-forge      84kB
+  + libffi                      3.3  h58526e2_2            conda-forge      53kB
+  + libgcc                   16.2.0  ha9f2e26_10           conda-forge       1MB
+  + libgcc-ng                16.2.0  h69a702a_10           conda-forge      32kB
+  + libgfortran-ng            7.5.0  h14aa051_20           conda-forge      23kB
+  + libgfortran4              7.5.0  h14aa051_20           conda-forge       1MB
+  + libgfortran5             16.2.0  h6b99dfc_10           conda-forge       3MB
+  + liblapack                 3.9.0  20_linux64_openblas   conda-forge      14kB
+  + liblapacke                3.9.0  20_linux64_openblas   conda-forge      14kB
+  + libllvm14                14.0.6  hcd5def8_4            conda-forge      31MB
+  + liblzma                   5.8.5  h7cc23a3_0            conda-forge     116kB
+  + liblzma-devel             5.8.5  h7cc23a3_0            conda-forge     571kB
+  + libnghttp2               1.52.0  ha637b67_1            pkgs/main       687kB
+  + libopenblas              0.3.25  pthreads_h413a1c8_0   conda-forge       6MB
+  + libpng                   1.6.54  hee55ce4_0            pkgs/main       247kB
+  + libpq                     12.15  h37d81fd_1            pkgs/main         3MB
+  + libssh2                  1.10.0  haa6b8db_3            conda-forge     239kB
+  + libstdcxx                16.2.0  h934c35e_10           conda-forge       7MB
+  + libstdcxx-ng             16.2.0  hdf11a46_10           conda-forge      32kB
+  + libtiff                   4.5.1  hffd6297_1            pkgs/main       547kB
+  + libuuid                  2.42.4  hcfc3c73_1            conda-forge      36kB
+  + libuv                    1.52.1  h280c20c_1            conda-forge     420kB
+  + libwebp-base              1.6.0  hd42ef1d_1            conda-forge     428kB
+  + libxcb                   1.17.0  hb83e432_3            conda-forge     399kB
+  + libxkbcommon              1.0.3  he3ba5ed_0            conda-forge     595kB
+  + libxml2                  2.10.4  hcbfbd50_0            pkgs/main       774kB
+  + libzlib                  1.2.13  h4ab18f5_6            conda-forge      62kB
+  + llvm-openmp              23.1.7  h7148c6a_0            conda-forge       6MB
+  + lz4-c                     1.9.4  h7354ed3_5            pkgs/main       148kB
+  + matplotlib                3.3.2  py37h89c1867_1        conda-forge       6kB
+  + matplotlib-base           3.3.2  py37h4f6019d_1        conda-forge       7MB
+  + metis                     5.1.0  h86e3903_1008         conda-forge       4MB
+  + mysql                    5.7.24  he378463_2            pkgs/main        63MB
+  + ncurses                     6.6  hdb14827_1            conda-forge     911kB
+  + numpy                    1.19.2  py37hc896f84_1        pkgs/main        10kB
+  + numpy-base               1.19.2  py37h21a3de8_1        pkgs/main        10MB
+  + olefile                    0.47  pyhd8ed1ab_0          conda-forge      39kB
+  + openblas                 0.3.25  pthreads_h7a3da1a_0   conda-forge       6MB
+  + openssl                  1.1.1w  h7f8727e_0            pkgs/main         4MB
+  + packaging                  23.2  pyhd8ed1ab_0          conda-forge      49kB
+  + pandas                    1.1.3  py37hb33c840_2        conda-forge      11MB
+  + pcre                       8.45  h88a3db7_1            pkgs/main       219kB
+  + pillow                    8.0.1  py37he98fc37_0        pkgs/main       633kB
+  + pip                      20.3.4  pyhd8ed1ab_0          conda-forge       1MB
+  + psutil                    5.7.2  py37hb5d75c8_1        conda-forge     345kB
+  + pthread-stubs               0.4  h7cc23a3_1004         conda-forge      10kB
+  + py-boost                 1.73.0  py37h51133e4_12       pkgs/main       199kB
+  + pyparsing                 3.1.4  pyhd8ed1ab_0          conda-forge      90kB
+  + pyqt                     5.15.4  py37hd23a5d3_0        conda-forge       6MB
+  + pyqt5-sip                12.9.0  py37hd23a5d3_0        conda-forge      86kB
+  + python                    3.7.9  hffdb5ce_100_cpython  conda-forge      60MB
+  + python-dateutil           2.9.0  pyhd8ed1ab_0          conda-forge     223kB
+  + python_abi                  3.7  4_cp37m               conda-forge       6kB
+  + pytz                     2024.2  pyhd8ed1ab_0          conda-forge     187kB
+  + qt-main                  5.15.2  h5b8104b_9            pkgs/main        56MB
+  + readline                    8.3  h45f7bd0_2            conda-forge     377kB
+  + rhash                     1.4.3  hd590300_2            conda-forge     185kB
+  + scipy                     1.2.1  py37h09a28d5_1        conda-forge      19MB
+  + setuptools               59.8.0  py37h89c1867_1        conda-forge       1MB
+  + sip                       6.5.1  py37hcd2ae1e_2        conda-forge     381kB
+  + six                      1.16.0  pyhd3eb1b0_1          pkgs/main        19kB
+  + sqlite                   3.51.1  he0a8d7e_0            pkgs/main         1MB
+  + suitesparse               4.5.6  h717dc36_1204         conda-forge       3MB
+  + tbb                      2020.3  hfd86e86_0            pkgs/main         1MB
+  + tk                       8.6.15  h54e0aa7_0            pkgs/main         4MB
+  + toml                     0.10.2  pyhd3eb1b0_1          pkgs/main        21kB
+  + tornado                     6.2  py37h5eee18b_0        pkgs/main       598kB
+  + typing_extensions         4.7.1  pyha770c72_0          conda-forge      36kB
+  + wheel                    0.42.0  pyhd8ed1ab_0          conda-forge      58kB
+  + xorg-libx11              1.8.14  h65de747_0            pkgs/main       840kB
+  + xorg-libxau              1.0.12  h7cc23a3_2            conda-forge      19kB
+  + xorg-libxdmcp             1.1.5  h7cc23a3_2            conda-forge      23kB
+  + xorg-xorgproto           2025.1  hebe6cf0_3            conda-forge     596kB
+  + xz                        5.8.5  h82af818_0            conda-forge      24kB
+  + xz-gpl-tools              5.8.5  h82af818_0            conda-forge      41kB
+  + xz-tools                  5.8.5  h7cc23a3_0            conda-forge      97kB
+  + zlib                     1.2.13  h4ab18f5_6            conda-forge      93kB
+  + zstd                      1.5.6  hc292b87_0            pkgs/main       680kB
+
+  Summary:
+
+  Install: 116 packages
+
+  Total download: 409MB
+
+──────────────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking libgfortran4-7.5.0-h14aa051_20
+Linking ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3
+Linking python_abi-3.7-4_cp37m
+Linking llvm-openmp-23.1.7-h7148c6a_0
+Linking libgfortran-ng-7.5.0-h14aa051_20
+Linking _openmp_mutex-4.5-52_llvm
+Linking ca-certificates-2026.12.3-h59cdc77_0
+Linking libgcc-16.2.0-ha9f2e26_10
+Linking xorg-xorgproto-2025.1-hebe6cf0_3
+Linking libuuid-2.42.4-hcfc3c73_1
+Linking xorg-libxdmcp-1.1.5-h7cc23a3_2
+Linking xorg-libxau-1.0.12-h7cc23a3_2
+Linking pthread-stubs-0.4-h7cc23a3_1004
+Linking libev-4.33-h280c20c_3
+Linking libuv-1.52.1-h280c20c_1
+Linking libexpat-2.11.0-hd2095e1_0
+Linking ncurses-6.6-hdb14827_1
+Linking bzip2-1.0.8-hda65f42_10
+Linking liblzma-5.8.5-h7cc23a3_0
+Linking libwebp-base-1.6.0-hd42ef1d_1
+Linking libgfortran5-16.2.0-h6b99dfc_10
+warning  libmamba [libgfortran5-16.2.0-h6b99dfc_10] The following files were already present in the environment:
+    - lib/libgfortran.so
+    - share/licenses/libgfortran/RUNTIME.LIBRARY.EXCEPTION
+Linking libstdcxx-16.2.0-h934c35e_10
+Linking libgcc-ng-16.2.0-h69a702a_10
+Linking libxcb-1.17.0-hb83e432_3
+Linking expat-2.11.0-hd2095e1_0
+Linking libedit-3.1.20260512-pl5321h373387f_0
+Linking readline-8.3-h45f7bd0_2
+Linking xz-tools-5.8.5-h7cc23a3_0
+Linking xz-gpl-tools-5.8.5-h82af818_0
+Linking liblzma-devel-5.8.5-h7cc23a3_0
+Linking metis-5.1.0-h86e3903_1008
+Linking lerc-4.3.0-he78707d_0
+Linking libstdcxx-ng-16.2.0-hdf11a46_10
+Linking rhash-1.4.3-hd590300_2
+Linking libzlib-1.2.13-h4ab18f5_6
+Linking libopenblas-0.3.25-pthreads_h413a1c8_0
+Linking xz-5.8.5-h82af818_0
+Linking libffi-3.3-h58526e2_2
+Linking icu-58.2-hf484d3e_1000
+Linking libllvm14-14.0.6-hcd5def8_4
+Linking zlib-1.2.13-h4ab18f5_6
+Linking openblas-0.3.25-pthreads_h7a3da1a_0
+Linking libblas-3.9.0-20_linux64_openblas
+Linking liblapack-3.9.0-20_linux64_openblas
+Linking libcblas-3.9.0-20_linux64_openblas
+Linking ipopt-3.13.1-hc6cf775_0
+Linking liblapacke-3.9.0-20_linux64_openblas
+Linking blas-devel-3.9.0-20_linux64_openblas
+Linking blas-2.120-openblas
+Linking jpeg-9f-he7e78df_1
+Linking pcre-8.45-h88a3db7_1
+Linking c-ares-1.34.9-h3bbf270_0
+Linking lz4-c-1.9.4-h7354ed3_5
+Linking openssl-1.1.1w-h7f8727e_0
+Linking libdeflate-1.22-h5eee18b_0
+Linking xorg-libx11-1.8.14-h65de747_0
+Linking tbb-2020.3-hfd86e86_0
+Linking libxml2-2.10.4-hcbfbd50_0
+Linking libclang13-14.0.6-default_he11475f_2
+Linking sqlite-3.51.1-he0a8d7e_0
+Linking libpng-1.6.54-hee55ce4_0
+Linking glib-2.69.1-h4ff587b_1
+Linking zstd-1.5.6-hc292b87_0
+Linking libcups-2.4.2-ha637b67_0
+Linking krb5-1.20.1-h568e23c_1
+Linking libnghttp2-1.52.0-ha637b67_1
+Linking dbus-1.16.4-h5098361_0
+Linking tk-8.6.15-h54e0aa7_0
+Linking libclang-14.0.6-default_hc6dbbc7_2
+Linking freetype-2.14.1-hf5b9546_0
+Linking gstreamer-1.14.1-h5eee18b_1
+Linking libtiff-4.5.1-hffd6297_1
+Linking libboost-1.73.0-h28710b8_12
+Linking cyrus-sasl-2.1.28-h9c0eb46_1
+Linking libpq-12.15-h37d81fd_1
+Linking gst-plugins-base-1.14.1-h6a678d5_1
+Linking lcms2-2.16-hb9589c4_0
+Linking mysql-5.7.24-he378463_2
+Linking libssh2-1.10.0-haa6b8db_3
+Linking suitesparse-4.5.6-h717dc36_1204
+Linking libxkbcommon-1.0.3-he3ba5ed_0
+Linking python-3.7.9-hffdb5ce_100_cpython
+Linking fontconfig-2.14.2-h14ed4e7_0
+Linking setuptools-59.8.0-py37h89c1867_1
+Linking libcurl-8.2.1-h91b91d3_0
+Linking qt-main-5.15.2-h5b8104b_9
+Linking wheel-0.42.0-pyhd8ed1ab_0
+Linking pip-20.3.4-pyhd8ed1ab_0
+Linking typing_extensions-4.7.1-pyha770c72_0
+Linking pyparsing-3.1.4-pyhd8ed1ab_0
+Linking certifi-2024.8.30-pyhd8ed1ab_0
+Linking packaging-23.2-pyhd8ed1ab_0
+Linking pytz-2024.2-pyhd8ed1ab_0
+Linking olefile-0.47-pyhd8ed1ab_0
+Linking cmake-3.18.2-h3f3948e_0
+Linking psutil-5.7.2-py37hb5d75c8_1
+Linking cycler-0.11.0-pyhd3eb1b0_0
+Linking toml-0.10.2-pyhd3eb1b0_1
+Linking six-1.16.0-pyhd3eb1b0_1
+Linking tornado-6.2-py37h5eee18b_0
+Linking future-0.18.3-py37h06a4308_0
+Linking numpy-base-1.19.2-py37h21a3de8_1
+Linking py-boost-1.73.0-py37h51133e4_12
+Linking kiwisolver-1.4.4-py37h6a678d5_0
+Linking pillow-8.0.1-py37he98fc37_0
+Linking numpy-1.19.2-py37hc896f84_1
+Linking boost-1.73.0-py37h06a4308_12
+Linking sip-6.5.1-py37hcd2ae1e_2
+Linking scipy-1.2.1-py37h09a28d5_1
+Linking pyqt5-sip-12.9.0-py37hd23a5d3_0
+Linking cyipopt-0.1.9-py37h03ebfcd_1003
+Linking pyqt-5.15.4-py37hd23a5d3_0
+Linking python-dateutil-2.9.0-pyhd8ed1ab_0
+Linking matplotlib-base-3.3.2-py37h4f6019d_1
+Linking pandas-1.1.3-py37hb33c840_2
+Linking matplotlib-3.3.2-py37h89c1867_1
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    mamba activate /tmp/ndr-py37
+
+Or to execute a single command in this environment, use:
+
+    mamba run -p /tmp/ndr-py37 mycommand
+

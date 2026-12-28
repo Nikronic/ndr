@@ -1,0 +1,3 @@
+method,source_grid,output_grid,sigma,status,oc_steps,compliance,best_logged_compliance,output_volume,volume_budget,wall_seconds,training_wall_seconds,sampling_wall_seconds,peak_host_gib,training_host_gib,sampling_host_gib,pytorch_peak_gpu_mib
+ENDR,300x100,900x300,13,sampled,0,290.8835250964204,,0.29870348386245305,0.3,682.49,672.73,9.76,5.313144683837891,4.119132995605469,5.313144683837891,598.7
+Voxel OC,900x300,900x300,,stopped_before_target,2824,328.702893,328.702893,,0.3,3045.51,,,1.8570327758789062,,,
