@@ -53,30 +53,29 @@ The sweep trains one design per σ and writes a summary CSV.
 
 ## Try your own 2D problem
 
-Start with a copy of the bundled MBB problem and its boundary conditions in your own directory. In this example you keep the supports and move the downward load to the midpoint of the left edge.
+The [off-center platform](examples/off_center_platform/) is a self-contained problem directory. Its JSON describes the domain, material, grid, and volume. Its boundary-condition file describes the supports and load. Copy the directory, edit those two files, and use the same command. You do not need to edit Python.
 
 ```bash
-mkdir -p experiments/midpoint-load
-cp -n src/ndr/problems/definitions/2d/mbb_beam.json experiments/midpoint-load/problem.json
-cp -n src/ndr/problems/bcs/2d/mbb_beam.bc experiments/midpoint-load/load.bc
+mkdir -p experiments/my-platform
+cp -n examples/off_center_platform/problem.json examples/off_center_platform/supports_and_load.bc experiments/my-platform/
 ```
 
-In your copy of `load.bc`, replace the existing `force` entry in `regions` with this object. The `box%` coordinates are relative to the design domain. This box selects the left edge at half the height on either quickstart grid.
+The platform pins both directions at the lower-left corner, allows horizontal motion at the lower-right corner, and spreads a downward load across 60% to 80% of the top edge. To move the load, edit the `box%` corners in `experiments/my-platform/supports_and_load.bc`. To change the domain or material budget, edit `experiments/my-platform/problem.json`.
 
-```json
-{
-  "type": "force",
-  "value": [0, -1, 0],
-  "box%": {
-    "minCorner": [-0.0001, 0.4999, 0],
-    "maxCorner": [0.0001, 0.5001, 0]
-  }
-}
+`BC_PATH` may be just the filename when the boundary-condition file sits beside the JSON. NDR resolves it relative to that JSON, even when you launch the command from another working directory. Absolute paths also work. The bundled `VoxelFEM/...` material path remains available for the supplied material.
+
+Run the copied problem with σ = 6 and the adaptive volume penalty cap.
+
+```bash
+/tmp/ndr-paper-cuda/bin/ndr train \
+  --prob experiments/my-platform/problem.json --sigma 6 \
+  --device cuda --mgl 0 --iter 5000 --lr 1e-5 --nn 256 --nl 4 --es 1024 \
+  --volume-cap paper --cs 5 --checkpoint-previews --output logs
 ```
 
-In your copy of `problem.json`, set `BC_PATH` to `experiments/midpoint-load/load.bc` and `problem_name` to `MidpointLoad`. Paths in this example are relative to the checkout where you launch the script. Use absolute paths if you keep the files elsewhere or launch from another directory.
+`--cs 5 --checkpoint-previews` writes five progress PNGs at steps 1,000 through 5,000, in increments of 1,000. Look in the new `logs/images/ff/expN/` directory for `progress-step-001000.png` through `progress-step-005000.png`. The usual final preview is saved in the same folder.
 
-In `examples/train_2d.py`, set `problem=Path("experiments/midpoint-load/problem.json")` and run the same command. The script's `GRID` and `VOLUME` values override `gridDimensions` and `maxVolume` in the JSON. Change `domainCorners` in the JSON if you want to change the physical domain.
+The same JSON can be passed to `ndr voxel --prob` when you want the native voxel baseline. Use the same `--grid` and `--v0` overrides for either optimizer.
 
 ## Use your results and other entry points
 

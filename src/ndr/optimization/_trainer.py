@@ -108,6 +108,8 @@ class _TrainingRun:
                     self.artifacts.save_checkpoint(self.model, title, step=step, optimizer=optimizer)
                     density = self.policy.physical_density(self.model(inputs))
                     self.artifacts.save_density(density, simulator, title, mesh_first=True)
+                    if config.checkpoint_previews:
+                        self.artifacts.save_checkpoint_preview(density, step + 1)
 
         grid_title = "x".join(map(str, self.grid))
         label = f"{config.run_id}_FF(HC{self.policy.hard}"

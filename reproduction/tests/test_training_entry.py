@@ -6,7 +6,7 @@ import subprocess
 import sys
 from types import SimpleNamespace
 import unittest
-from unittest.mock import Mock, patch
+from unittest.mock import Mock, call, patch
 
 from ndr.optimization.endr import ENDRConfig, train
 from ndr.fem.solver import configure_threads
@@ -47,6 +47,32 @@ class TrainingEntrypoint(unittest.TestCase):
         with patch.dict(sys.modules, {"ndr.optimization._trainer": SimpleNamespace(run_training=run_training)}):
             self.assertIs(train(config, "output"), run_training.return_value)
         run_training.assert_called_once_with(config, "output")
+
+    def test_opt_in_previews_follow_checkpoint_steps(self):
+        from ndr.optimization import _trainer
+
+        config = ENDRConfig(
+            Path("problem.json"), sigma=6, iterations=10, checkpoint_count=5,
+            checkpoint_previews=True,
+        )
+        density = object()
+        run = SimpleNamespace(
+            config=config, grid=(3, 2), history=[], started=0, log=Mock(),
+            problem={"problem_name": "test"}, model=Mock(),
+            artifacts=Mock(run_id="test"), policy=Mock(),
+            _model_input=Mock(), _new_compliance_problem=Mock(return_value=(None, None)),
+            _evaluate=Mock(),
+        )
+        run.policy.physical_density.return_value = density
+        with patch.object(_trainer.torch.optim, "Adam"), patch.object(
+            _trainer, "tqdm", side_effect=lambda steps, **kwargs: steps,
+        ):
+            _trainer._TrainingRun.run(run)
+
+        self.assertEqual(
+            run.artifacts.save_checkpoint_preview.call_args_list,
+            [call(density, step) for step in (2, 4, 6, 8, 10)],
+        )
 
     def test_cpu_selection_leaves_cuda_probe_in_place(self):
         import torch

@@ -2,15 +2,19 @@
 
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
+import json
 
 import torch
 
 from ndr.filters import GaussianSmoothingFilter, ProjectionFilter, SmoothingFilter, functional
+from ndr.problems import resolve_problem
 from ndr.problems._assets import voxelfem_root
 
 
@@ -18,6 +22,50 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class PackageLayout(unittest.TestCase):
+    def test_custom_problem_resolves_a_sidecar_from_any_working_directory(self):
+        with tempfile.TemporaryDirectory() as output:
+            copied = Path(output) / "platform"
+            shutil.copytree(ROOT / "examples/off_center_platform", copied)
+            config = SimpleNamespace(problem=copied / "problem.json", grid=None, volume=None)
+            previous = Path.cwd()
+            os.chdir(output)
+            try:
+                problem = resolve_problem(config)
+            finally:
+                os.chdir(previous)
+            self.assertEqual(Path(problem["BC_PATH"]), copied / "supports_and_load.bc")
+            self.assertEqual(problem["gridDimensions"], [300, 150])
+
+            material = copied / "platform.material"
+            material.write_text("material")
+            definition = json.loads((copied / "problem.json").read_text())
+            definition["MATERIAL_PATH"] = material.name
+            (copied / "problem.json").write_text(json.dumps(definition))
+            problem = resolve_problem(config)
+            self.assertEqual(Path(problem["MATERIAL_PATH"]), material)
+
+            (copied / "supports_and_load.bc").unlink()
+            with self.assertRaisesRegex(FileNotFoundError, "BC_PATH"):
+                resolve_problem(config)
+
+    def test_voxel_cli_accepts_a_custom_problem_and_overrides_mesh_settings(self):
+        from ndr.cli import main
+
+        with tempfile.TemporaryDirectory() as output:
+            copied = Path(output) / "platform"
+            shutil.copytree(ROOT / "examples/off_center_platform", copied)
+            with patch("ndr.cli.voxel.run_voxel") as run_voxel:
+                main([
+                    "voxel", "--prob", str(copied / "problem.json"),
+                    "--grid", "[320,160]", "--v0", ".35", "--iter", "7",
+                ])
+            config, destination = run_voxel.call_args[0]
+            self.assertEqual(config.problem, copied / "problem.json")
+            self.assertEqual(config.grid, (320, 160))
+            self.assertEqual(config.volume, .35)
+            self.assertEqual(config.iterations, 7)
+            self.assertEqual(destination, "logs")
+
     def test_bundled_problem_and_cli_from_another_working_directory(self):
         source = """
 import sys

@@ -36,6 +36,7 @@ class ENDRConfig:
     checkpoint_count: int = 100
     volume_cap: Optional[float] = 1500
     run_id: Optional[str] = None
+    checkpoint_previews: bool = False
 
     def __post_init__(self):
         if self.device not in ("cpu", "cuda"):

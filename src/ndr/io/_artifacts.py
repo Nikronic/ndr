@@ -65,6 +65,12 @@ class TrainingArtifacts(RunArtifacts):
     def __init__(self, output_dir, config, problem):
         super().__init__(output_dir, config, problem, "ff")
 
+    def save_checkpoint_preview(self, density, completed_steps):
+        if len(self.grid) == 2:
+            path = self.images / f"progress-step-{completed_steps:06d}.png"
+            field = density.detach().cpu().numpy().reshape(self.grid).T
+            plots.save_density_image(field, path)
+
     def save_density(self, density, simulator, title, *, mesh_first=False):
         value = density if len(self.grid) == 2 else simulator
         images = _legacy_directory(self.images)

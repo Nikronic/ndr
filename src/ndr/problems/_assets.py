@@ -33,13 +33,17 @@ def voxelfem_root():
     raise ImportError("Set NDR_VOXELFEM_ROOT to the built VoxelFEM directory from this repository")
 
 
-def resolve_asset(path):
-    """Resolve a material or boundary-condition path from a problem definition."""
+def resolve_asset(path, base_dir=None):
+    """Resolve an asset from a problem definition and its directory."""
     path = Path(path)
     if path.is_absolute():
         return path
     if path.parts[:1] == ("VoxelFEM",):
         return voxelfem_root().joinpath(*path.parts[1:])
+    if base_dir is not None:
+        beside_problem = Path(base_dir) / path
+        if beside_problem.is_file():
+            return beside_problem.resolve()
     if path.is_file():
         return path.resolve()
     if path.parts[:1] == ("bcs",):

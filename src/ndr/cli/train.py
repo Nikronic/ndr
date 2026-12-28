@@ -24,6 +24,7 @@ def configure_parser(parser):
     parser.add_argument('--lr', type=float, help='learning rate of Adam optim', default=3e-4)
     parser.add_argument('--iter', type=int, help='maximum number of iteration as a explicit stopping criterion', default=5000)
     parser.add_argument('--cs', type=int, help='checkpoint size (an instance will be saved by iter/cs)', default=100)
+    parser.add_argument("--checkpoint-previews", action="store_true", help="save a PNG at each 2D checkpoint")
     parser.add_argument('--sigma', type=float, required=True, help='Scale (sigma) of the Fourier features Gaussian distribution')
     parser.add_argument('--volume-cap', default='1500',
                         help='Soft volume penalty weight cap, or "paper" for the first-step estimate')
@@ -40,6 +41,7 @@ def run(args, parser):
             checkpoint=args.checkpoint, embedding_size=args.es, width=args.nn,
             layers=args.nl, learning_rate=args.lr, iterations=args.iter,
             checkpoint_count=args.cs, volume_cap=cap, run_id=args.jid,
+            checkpoint_previews=args.checkpoint_previews,
         )
     except ValueError as error:
         parser.error(str(error))

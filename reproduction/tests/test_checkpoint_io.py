@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 import numpy as np
+from PIL import Image
 import torch
 
 from ndr import load_result, mbb_quick
@@ -22,6 +23,18 @@ def small_model(sigma=2):
 
 
 class CheckpointIO(unittest.TestCase):
+    def test_checkpoint_preview_writes_image_order_with_a_fixed_density_scale(self):
+        config = replace(mbb_quick(), grid=(3, 2))
+        density = torch.tensor([0., .25, .5, .75, .85, 1.]).reshape(1, 3, 2, 1)
+        with tempfile.TemporaryDirectory() as directory:
+            output = TrainingArtifacts(directory, config, load_problem(config))
+            output.save_checkpoint_preview(density, 1000)
+            path = output.images / "progress-step-001000.png"
+            with Image.open(path) as image:
+                self.assertEqual(image.size, (3, 2))
+                expected = 255 * (1 - density.reshape(3, 2).numpy().T)
+                np.testing.assert_allclose(np.asarray(image)[:, :, 0], expected, atol=1)
+
     def test_round_trip_keeps_legacy_optimizer_and_step_payload(self):
         source = small_model()
         optimizer = torch.optim.Adam(source.parameters(), lr=1e-5)

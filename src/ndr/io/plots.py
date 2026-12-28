@@ -15,6 +15,11 @@ import glob
 from datetime import datetime
 
 
+def save_density_image(field, path):
+    """Write a 2D density in image order with a fixed grayscale range."""
+    plt.imsave(path, field, cmap="gray_r", vmin=0, vmax=1)
+
+
 def memory_usage_vis(csv_file, names=None):
     if names is None:
         names=['Dimensions', 'CPU-Mem', 'GPU-Mem']
